@@ -284,7 +284,7 @@
     const proy = D.proyectos.items, obras = D.obras.items, cont = D.contrataciones.items;
     const enEjec = proy.filter((p) => p.fase === "Ejecución").length;
     const paral = obras.filter((o) => o.estado === "Paralizada");
-    const contAnio = cont.filter((c) => c.anio === ultimo && c.estado !== "Desierto");
+    const contAnio = cont.filter((c) => c.anio === ultimo && (c.estado === "Contratado" || c.estado === "Adjudicado"));
     const kpis = D.indicadores.items.map(kpiCalculo);
     const hist = aniosP.filter((x) => x >= ultimo - 8).sort().map((x) => {
       const v = P.anios[x];
@@ -554,7 +554,7 @@
     const lista = enRango.filter((c) => !stCont.objeto || c.objeto === stCont.objeto)
       .filter((c) => !stCont.q || norm(c.descripcion + " " + c.proveedor + " " + c.id).includes(norm(stCont.q)))
       .sort((a, b) => b.fecha.localeCompare(a.fecha));
-    const ok = lista.filter((c) => c.estado !== "Desierto");
+    const ok = lista.filter((c) => c.estado === "Contratado" || c.estado === "Adjudicado");
     const total = sum(ok, (c) => c.monto);
     const porAnio = [];
     for (let a = d; a <= h; a++) { const xs = ok.filter((c) => c.anio === a); porAnio.push({ etiqueta: String(a), valor: sum(xs, (c) => c.monto), extra: `${xs.length} contratos`, destacar: a === h }); }
@@ -573,8 +573,8 @@
 
       <div class="grid grid-4">
         ${cifra({ label: "Procesos", valor: num(lista.length), nota: d === h ? "en " + d : `de ${d} a ${h}`, icono: "contrato", p: 100, color: C.verde, i: 0 })}
-        ${cifra({ label: "Monto contratado", valor: solesCorto(total), nota: "Sin procesos desiertos", icono: "monedas", p: 100, color: C.morado, i: 1 })}
-        ${cifra({ label: "Contrato más grande", valor: mayor ? solesCorto(mayor.monto) : "—", nota: mayor ? esc(mayor.descripcion) : "", icono: "tendencia", p: mayor && total ? (mayor.monto / total) * 100 : 0, color: C.verde, i: 2 })}
+        ${cifra({ label: "Monto contratado", valor: solesCorto(total), nota: "Solo adjudicados y contratados", icono: "monedas", p: 100, color: C.morado, i: 1 })}
+        ${cifra({ label: "Contrato más grande", valor: mayor ? solesCorto(mayor.monto) : "—", nota: mayor ? `<span title="${esc(mayor.descripcion)}">${esc(mayor.descripcion)}</span>` : "", icono: "tendencia", p: mayor && total ? (mayor.monto / total) * 100 : 0, color: C.verde, i: 2 })}
         ${cifra({ label: "Proveedores distintos", valor: num(provs.length), nota: "Empresas o personas", icono: "personas", p: 100, color: C.morado, i: 3 })}
       </div>
 
@@ -600,9 +600,9 @@
         <div class="card section">
           <h2>${ico("contrato")} Últimos procesos</h2>
           <p class="sub">Los más recientes primero.</p>
-          <div class="tbl-wrap"><table>
+          <div class="tbl-wrap"><table class="tabla-procesos">
             <thead><tr><th>Fecha</th><th>Qué se contrató</th><th>Tipo</th><th>Estado</th><th class="num">Monto</th></tr></thead>
-            <tbody>${lista.slice(0, stCont.ver).map((c) => `<tr data-tip="${esc(`${c.objeto} · ${c.proveedor}`)}"><td style="white-space:nowrap">${fechaCorta(c.fecha)}</td><td>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.descripcion)}</a>` : esc(c.descripcion)}<div class="item-meta">${esc(c.proveedor)}</div></td><td>${esc(c.objeto)}</td><td>${estadoChip(c.estado === "Desierto" ? "warn" : c.estado === "Contratado" ? "ok" : "neutral", c.estado)}</td><td class="num">${c.monto ? soles(c.monto) : '<span class="item-meta">Por definir</span>'}</td></tr>`).join("") || '<tr><td colspan="5" class="empty">Sin procesos con esos filtros.</td></tr>'}</tbody>
+            <tbody>${lista.slice(0, stCont.ver).map((c) => `<tr data-tip="${esc(`${c.objeto} · ${c.proveedor}`)}"><td style="white-space:nowrap">${fechaCorta(c.fecha)}</td><td><span class="clamp3" title="${esc(c.descripcion)}">${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.descripcion)}</a>` : esc(c.descripcion)}</span><div class="item-meta">${esc(c.proveedor)}</div></td><td>${esc(c.objeto)}</td><td>${estadoChip(c.estado === "Desierto" || c.estado === "Sin resultado publicado" ? "warn" : c.estado === "Contratado" ? "ok" : "neutral", c.estado)}</td><td class="num">${c.monto ? soles(c.monto) : '<span class="item-meta">Por definir</span>'}</td></tr>`).join("") || '<tr><td colspan="5" class="empty">Sin procesos con esos filtros.</td></tr>'}</tbody>
           </table></div>
           ${lista.length > stCont.ver ? `<div class="more"><button class="btn" data-accion="mas-cont">Ver 15 más (${num(lista.length - stCont.ver)} restantes)</button></div>` : ""}
         </div>

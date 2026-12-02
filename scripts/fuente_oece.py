@@ -206,10 +206,14 @@ def sincronizar(data_dir: Path, log=print) -> dict:
         raise RuntimeError("No se encontró ningún proceso de Independencia (Huaraz); revisar el filtro con el log")
 
     vistos, unicos = set(), []
+    hace_6_meses = date(hoy.year, hoy.month, 1).toordinal() - 182
     for it in sorted(todos, key=lambda x: x["fecha"], reverse=True):
-        if it["id"] in vistos or not it["anio"]:
+        if it["id"] in vistos or not it["anio"] or it["anio"] < DESDE:
             continue
         vistos.add(it["id"])
+        it["descripcion"] = _limpiar(it["descripcion"])  # también para años ya guardados
+        if it["estado"] == "En convocatoria" and it["fecha"] and date.fromisoformat(it["fecha"]).toordinal() < hace_6_meses:
+            it["estado"] = "Sin resultado publicado"
         unicos.append(it)
     corte = max((it["fecha"] for it in unicos), default="")
     return {"tipo": "real", "fuente": "OECE – datos OCDS (vía Open Contracting Partnership)", "corte": corte, "items": unicos}

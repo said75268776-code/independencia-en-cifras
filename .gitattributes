@@ -1,0 +1,2 @@
+# Mantener saltos de línea LF en todo el proyecto (evita cambios falsos en Windows)
+* text=auto eol=lf
