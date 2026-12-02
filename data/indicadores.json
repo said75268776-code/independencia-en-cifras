@@ -1,0 +1,69 @@
+{
+ "tipo": "ejemplo",
+ "items": [
+  {
+   "id": "KPI-01",
+   "antes": "KPI-04",
+   "area": "Gerencia Municipal y OGPP",
+   "icono": "billetera",
+   "nombre": "Ejecución del presupuesto",
+   "queMide": "Cuánto del presupuesto del año ya se gastó en bienes, servicios u obras recibidos.",
+   "num": 75436911,
+   "den": 117870174,
+   "meta": 88,
+   "unidad": "%",
+   "etiquetaNum": "Devengado (S/)",
+   "etiquetaDen": "PIM (S/)",
+   "fuente": "MEF – Consulta Amigable",
+   "calculo": "devengado ÷ PIM × 100"
+  },
+  {
+   "id": "KPI-02",
+   "antes": "KPI-05",
+   "area": "Gerencia Municipal y OGPP",
+   "icono": "check",
+   "nombre": "Metas cumplidas del Programa de Incentivos (MEF)",
+   "queMide": "De las metas que el MEF le pide cumplir a la municipalidad para recibir dinero extra, cuántas cumplió.",
+   "num": 4,
+   "den": 5,
+   "meta": 100,
+   "unidad": "%",
+   "etiquetaNum": "Metas cumplidas",
+   "etiquetaDen": "Metas evaluadas",
+   "fuente": "MEF – Resultados del Programa de Incentivos (PI)",
+   "calculo": "cumplidas ÷ evaluadas × 100"
+  },
+  {
+   "id": "KPI-03",
+   "antes": "KPI-23",
+   "area": "Desarrollo Económico y Social",
+   "icono": "corazon",
+   "nombre": "Prevención de la anemia infantil",
+   "queMide": "Cuántos niños y niñas de hasta 12 meses recibieron a tiempo las visitas a su casa para prevenir la anemia.",
+   "num": 312,
+   "den": 400,
+   "meta": 94,
+   "unidad": "%",
+   "etiquetaNum": "Niños con visita oportuna",
+   "etiquetaDen": "Niños programados",
+   "fuente": "MEF – PI 2026, Compromiso 1 (MINSA)",
+   "calculo": "visitados a tiempo ÷ programados × 100"
+  },
+  {
+   "id": "KPI-04",
+   "antes": "KPI-19 (reemplazado) / KPI-10",
+   "area": "Administración Tributaria",
+   "icono": "casa",
+   "nombre": "Recaudación del impuesto predial",
+   "queMide": "Qué parte del impuesto predial que se debía cobrar en el año ya se cobró.",
+   "num": 1640000,
+   "den": 2150000,
+   "meta": 82,
+   "unidad": "%",
+   "etiquetaNum": "Recaudado (S/)",
+   "etiquetaDen": "Por cobrar en el año (S/)",
+   "fuente": "MEF – PI 2026, Compromiso 2 (recaudación predial)",
+   "calculo": "recaudado ÷ por cobrar × 100"
+  }
+ ]
+}

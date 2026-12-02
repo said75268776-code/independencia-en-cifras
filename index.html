@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050507">
+  <title>Independencia en cifras · Demo académica</title>
+  <meta name="description" content="Resumen ciudadano del presupuesto, proyectos, obras y contrataciones de la Municipalidad Distrital de Independencia (Huaraz). Demo académica, no es un sitio oficial.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23d4f06f'/%3E%3Ctext x='16' y='21' font-family='sans-serif' font-size='13' font-weight='700' text-anchor='middle' fill='%2315171b'%3EIC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- Pantalla de entrada: dura ~1.8 s, solo la primera vez por sesión. Toca para saltar. -->
+  <div class="splash" id="splash" aria-hidden="true">
+    <div class="splash-box">
+      <div class="splash-logo">
+        <svg viewBox="0 0 120 120"><circle class="trk" cx="60" cy="60" r="52" stroke-width="8" fill="none"/><circle class="arc1" cx="60" cy="60" r="52" stroke-width="8" fill="none" pathLength="100" stroke-linecap="round"/><circle class="arc2" cx="60" cy="60" r="40" stroke-width="6" fill="none" pathLength="100" stroke-linecap="round"/></svg>
+        <b>IC</b>
+      </div>
+      <div class="splash-title">Independencia en cifras</div>
+      <div class="splash-sub">Demo académica · Huaraz, Áncash</div>
+    </div>
+  </div>
+
+  <a class="skip" href="#vista">Saltar al contenido</a>
+
+  <div class="demo-banner" role="note">
+    <strong>Demo académica</strong> · No es un sitio oficial de la municipalidad. Los datos marcados como <em>ejemplo</em> son inventados.
+  </div>
+
+  <div class="shell">
+    <aside class="sidebar" aria-label="Menú principal">
+      <div class="sidebar-inner">
+        <a class="brand" href="#inicio">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" stroke="#1c1c26" stroke-width="4" fill="none"/><circle cx="20" cy="20" r="17" stroke="#2cb67d" stroke-width="4" fill="none" pathLength="100" stroke-dasharray="62 100" stroke-linecap="round"/><circle cx="20" cy="20" r="11" stroke="#7f5af0" stroke-width="3" fill="none" pathLength="100" stroke-dasharray="30 100" stroke-linecap="round"/></svg>IC</span>
+          <span>
+            <span class="brand-title" style="display:block">Independencia en cifras</span>
+            <span class="brand-sub">Huaraz · Áncash</span>
+          </span>
+        </a>
+        <nav>
+          <ul class="nav" id="nav">
+            <li style="--i:0"><a href="#inicio" data-ruta="inicio"><span data-ico="casa"></span>Inicio</a></li>
+            <li style="--i:1"><a href="#presupuesto" data-ruta="presupuesto"><span data-ico="billetera"></span>Presupuesto y gasto</a></li>
+            <li style="--i:2"><a href="#proyectos" data-ruta="proyectos"><span data-ico="carpeta"></span>Proyectos de inversión</a></li>
+            <li style="--i:3"><a href="#obras" data-ruta="obras"><span data-ico="obra"></span>Obras</a></li>
+            <li style="--i:4"><a href="#contrataciones" data-ruta="contrataciones"><span data-ico="contrato"></span>Contrataciones</a></li>
+            <li style="--i:5"><a href="#indicadores" data-ruta="indicadores"><span data-ico="medidor"></span>Indicadores</a></li>
+            <li style="--i:6"><a href="#verificalo" data-ruta="verificalo"><span data-ico="enlace"></span>Verifícalo tú mismo</a></li>
+            <li style="--i:7"><a href="#glosario" data-ruta="glosario"><span data-ico="libro"></span>Glosario</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-foot" id="actualizacion-lateral"></div>
+        <button class="icon-btn menu-btn" id="abrir-menu" aria-expanded="false" aria-controls="menu-movil">
+          <span data-ico="menu"></span> Menú
+        </button>
+      </div>
+    </aside>
+
+    <main class="main" id="vista" tabindex="-1">
+      <div class="cargando" role="status">Cargando datos…</div>
+    </main>
+  </div>
+
+  <!-- Menú de pantalla completa para celular: los módulos entran uno por uno -->
+  <div class="menu-overlay" id="menu-movil" role="dialog" aria-modal="true" aria-label="Módulos">
+    <div class="menu-top">
+      <span class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" stroke="#1c1c26" stroke-width="4" fill="none"/><circle cx="20" cy="20" r="17" stroke="#2cb67d" stroke-width="4" fill="none" pathLength="100" stroke-dasharray="62 100" stroke-linecap="round"/><circle cx="20" cy="20" r="11" stroke="#7f5af0" stroke-width="3" fill="none" pathLength="100" stroke-dasharray="30 100" stroke-linecap="round"/></svg>IC</span><span class="brand-title">Módulos</span></span>
+      <button class="icon-btn" id="cerrar-menu"><span data-ico="x"></span> Cerrar</button>
+    </div>
+    <nav><ul class="nav" id="nav-movil"></ul></nav>
+    <div class="menu-foot" id="actualizacion-menu"></div>
+  </div>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

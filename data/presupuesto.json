@@ -1,0 +1,769 @@
+{
+ "tipo": "ejemplo",
+ "anios": {
+  "2012": {
+   "pia": 40858877,
+   "pim": 60313099,
+   "devengado": 43625090,
+   "meses": [
+    1731154,
+    2077385,
+    2769847,
+    2769847,
+    3116078,
+    3116078,
+    3462309,
+    3462309,
+    3808540,
+    4154770,
+    4847232,
+    8309541
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 16887668,
+     "devengado": 14938980
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 2412524,
+     "devengado": 1407259
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 15681406,
+     "devengado": 9899828
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1206262,
+     "devengado": 942797
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 1809393,
+     "devengado": 1382183
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 22315847,
+     "devengado": 12913027
+    }
+   ]
+  },
+  "2013": {
+   "pia": 52681899,
+   "pim": 83171155,
+   "devengado": 66127081,
+   "meses": [
+    2624091,
+    3148909,
+    4198545,
+    4198545,
+    4723363,
+    4723363,
+    5248181,
+    5248181,
+    5772999,
+    6297817,
+    7347453,
+    12595634
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 23287923,
+     "devengado": 21534812
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 3326846,
+     "devengado": 2837080
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 21624500,
+     "devengado": 15163639
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1663423,
+     "devengado": 1438677
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 2495135,
+     "devengado": 1608684
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 30773327,
+     "devengado": 19573616
+    }
+   ]
+  },
+  "2014": {
+   "pia": 51719219,
+   "pim": 83611524,
+   "devengado": 64535542,
+   "meses": [
+    2560934,
+    3073121,
+    4097495,
+    4097495,
+    4609682,
+    4609682,
+    5121868,
+    5121868,
+    5634055,
+    6146242,
+    7170616,
+    12292484
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 23411227,
+     "devengado": 20304553
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 3344461,
+     "devengado": 2234539
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 21738996,
+     "devengado": 14905540
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1672230,
+     "devengado": 1655508
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 2508346,
+     "devengado": 2441621
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 30936264,
+     "devengado": 19102521
+    }
+   ]
+  },
+  "2015": {
+   "pia": 67571004,
+   "pim": 100080387,
+   "devengado": 60185301,
+   "meses": [
+    2388306,
+    2865967,
+    3821289,
+    3821289,
+    4298950,
+    4298950,
+    4776611,
+    4776611,
+    5254272,
+    5731933,
+    6687256,
+    11463867
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 28022508,
+     "devengado": 15793872
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 4003215,
+     "devengado": 2543666
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 26020901,
+     "devengado": 14250280
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 2001608,
+     "devengado": 1205628
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 3002412,
+     "devengado": 2224559
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 37029743,
+     "devengado": 17814849
+    }
+   ]
+  },
+  "2016": {
+   "pia": 58081140,
+   "pim": 73248024,
+   "devengado": 57063246,
+   "meses": [
+    2264415,
+    2717297,
+    3623063,
+    3623063,
+    4075946,
+    4075946,
+    4528829,
+    4528829,
+    4981712,
+    5434595,
+    6340361,
+    10869190
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 20509447,
+     "devengado": 15177997
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 2929921,
+     "devengado": 2241946
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 19044486,
+     "devengado": 14381341
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1464960,
+     "devengado": 1223601
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 2197441,
+     "devengado": 1753240
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 27101769,
+     "devengado": 16890721
+    }
+   ]
+  },
+  "2017": {
+   "pia": 57675501,
+   "pim": 91563668,
+   "devengado": 68493863,
+   "meses": [
+    2718010,
+    3261612,
+    4348817,
+    4348817,
+    4892419,
+    4892419,
+    5436021,
+    5436021,
+    5979623,
+    6523225,
+    7610429,
+    13046450
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 25637827,
+     "devengado": 19563129
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 3662547,
+     "devengado": 3436241
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 23806554,
+     "devengado": 15889618
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1831273,
+     "devengado": 1343824
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 2746910,
+     "devengado": 2587893
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 33878557,
+     "devengado": 20274183
+    }
+   ]
+  },
+  "2018": {
+   "pia": 59509398,
+   "pim": 75066301,
+   "devengado": 48257645,
+   "meses": [
+    1914986,
+    2297983,
+    3063977,
+    3063977,
+    3446975,
+    3446975,
+    3829972,
+    3829972,
+    4212969,
+    4595966,
+    5361961,
+    9191932
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 21018564,
+     "devengado": 11092783
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 3002652,
+     "devengado": 1499632
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 19517238,
+     "devengado": 14273007
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1501326,
+     "devengado": 1194621
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 2251989,
+     "devengado": 1167474
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 27774531,
+     "devengado": 14284263
+    }
+   ]
+  },
+  "2019": {
+   "pia": 59629971,
+   "pim": 87474240,
+   "devengado": 56342127,
+   "meses": [
+    2235799,
+    2682958,
+    3577278,
+    3577278,
+    4024438,
+    4024438,
+    4471597,
+    4471597,
+    4918757,
+    5365917,
+    6260236,
+    10731834
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 24492787,
+     "devengado": 19518708
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 3498970,
+     "devengado": 2467039
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 22743302,
+     "devengado": 14667088
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1749485,
+     "devengado": 1136053
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 2624227,
+     "devengado": 2131770
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 32365469,
+     "devengado": 16677269
+    }
+   ]
+  },
+  "2020": {
+   "pia": 63358016,
+   "pim": 95157925,
+   "devengado": 73036668,
+   "meses": [
+    2898280,
+    3477937,
+    4637249,
+    4637249,
+    5216905,
+    5216905,
+    5796561,
+    5796561,
+    6376217,
+    6955873,
+    8115185,
+    13911746
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 26644219,
+     "devengado": 18797783
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 3806317,
+     "devengado": 3476227
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 24741060,
+     "devengado": 19484111
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1903158,
+     "devengado": 1480294
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 2854738,
+     "devengado": 2709180
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 35208432,
+     "devengado": 21618853
+    }
+   ]
+  },
+  "2021": {
+   "pia": 57232524,
+   "pim": 78469578,
+   "devengado": 46239815,
+   "meses": [
+    1834913,
+    2201896,
+    2935861,
+    2935861,
+    3302844,
+    3302844,
+    3669827,
+    3669827,
+    4036809,
+    4403792,
+    5137757,
+    8807584
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 21971482,
+     "devengado": 14379148
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 3138783,
+     "devengado": 1994786
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 20402090,
+     "devengado": 12046698
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1569392,
+     "devengado": 959559
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 2354087,
+     "devengado": 1413876
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 29033744,
+     "devengado": 13686985
+    }
+   ]
+  },
+  "2022": {
+   "pia": 57515448,
+   "pim": 84461787,
+   "devengado": 61078938,
+   "meses": [
+    2423767,
+    2908521,
+    3878028,
+    3878028,
+    4362781,
+    4362781,
+    4847535,
+    4847535,
+    5332288,
+    5817042,
+    6786549,
+    11634083
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 23649300,
+     "devengado": 20597694
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 3378471,
+     "devengado": 2918052
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 21960065,
+     "devengado": 16782711
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1689236,
+     "devengado": 1525748
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 2533854,
+     "devengado": 2212166
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 31250861,
+     "devengado": 18079366
+    }
+   ]
+  },
+  "2023": {
+   "pia": 79804629,
+   "pim": 103288601,
+   "devengado": 79843461,
+   "meses": [
+    3168391,
+    3802070,
+    5069426,
+    5069426,
+    5703104,
+    5703104,
+    6336783,
+    6336783,
+    6970461,
+    7604139,
+    8871496,
+    15208278
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 28920808,
+     "devengado": 26420435
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 4131544,
+     "devengado": 3300235
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 26855036,
+     "devengado": 20740749
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 2065772,
+     "devengado": 2045114
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 3098658,
+     "devengado": 3067671
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 38216782,
+     "devengado": 23633664
+    }
+   ]
+  },
+  "2024": {
+   "pia": 67319334,
+   "pim": 86096906,
+   "devengado": 56359941,
+   "meses": [
+    2236506,
+    2683807,
+    3578409,
+    3578409,
+    4025710,
+    4025710,
+    4473011,
+    4473011,
+    4920312,
+    5367613,
+    6262216,
+    10735227
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 24107134,
+     "devengado": 16161596
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 3443876,
+     "devengado": 1810652
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 22385196,
+     "devengado": 17015057
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1721938,
+     "devengado": 1100395
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 2582907,
+     "devengado": 1686008
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 31855855,
+     "devengado": 16682542
+    }
+   ]
+  },
+  "2025": {
+   "pia": 52827138,
+   "pim": 79837020,
+   "devengado": 67143728,
+   "meses": [
+    2664434,
+    3197320,
+    4263094,
+    4263094,
+    4795981,
+    4795981,
+    5328867,
+    5328867,
+    5861754,
+    6394641,
+    7460414,
+    12789281
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 22354366,
+     "devengado": 14959092
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 3193481,
+     "devengado": 3161546
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 20757625,
+     "devengado": 15472653
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 1596740,
+     "devengado": 1465869
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 2395111,
+     "devengado": 2343693
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 29539697,
+     "devengado": 19874543
+    }
+   ]
+  },
+  "2026": {
+   "pia": 76741701,
+   "pim": 117870174,
+   "devengado": 75436911,
+   "meses": [
+    3697888,
+    4437465,
+    5916620,
+    5916620,
+    6656198,
+    6656198,
+    7395776,
+    7395776,
+    8135353,
+    8874931,
+    10354086
+   ],
+   "porGenerica": [
+    {
+     "nombre": "Personal y obligaciones sociales",
+     "pim": 33003649,
+     "devengado": 17639653
+    },
+    {
+     "nombre": "Pensiones y otras prestaciones",
+     "pim": 4714807,
+     "devengado": 2783301
+    },
+    {
+     "nombre": "Bienes y servicios",
+     "pim": 30646245,
+     "devengado": 21000003
+    },
+    {
+     "nombre": "Donaciones y transferencias",
+     "pim": 2357403,
+     "devengado": 1770112
+    },
+    {
+     "nombre": "Otros gastos",
+     "pim": 3536105,
+     "devengado": 2879724
+    },
+    {
+     "nombre": "Adquisición de activos no financieros",
+     "pim": 43611964,
+     "devengado": 22329326
+    }
+   ]
+  }
+ }
+}

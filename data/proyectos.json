@@ -1,0 +1,485 @@
+{
+ "tipo": "ejemplo",
+ "items": [
+  {
+   "cui": "EJ-0001",
+   "nombre": "Mejoramiento del servicio educativo en la I.E. del centro poblado E (ejemplo)",
+   "funcion": "Educación",
+   "anio": 2025,
+   "fase": "Formulación y evaluación",
+   "costo": 8355000.0,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0
+  },
+  {
+   "cui": "EJ-0002",
+   "nombre": "Creación del servicio de agua potable y saneamiento en el centro poblado E (ejemplo)",
+   "funcion": "Saneamiento",
+   "anio": 2023,
+   "fase": "Ejecución",
+   "costo": 13110000.0,
+   "devengadoAcum": 9596500.0,
+   "avanceFinanciero": 73.2
+  },
+  {
+   "cui": "EJ-0003",
+   "nombre": "Mejoramiento del canal de riego en el sector A (ejemplo)",
+   "funcion": "Agropecuaria",
+   "anio": 2023,
+   "fase": "Funcionamiento",
+   "costo": 7424000.0,
+   "devengadoAcum": 7008300.0,
+   "avanceFinanciero": 94.4
+  },
+  {
+   "cui": "EJ-0004",
+   "nombre": "Creación del servicio de agua potable y saneamiento en el sector F (ejemplo)",
+   "funcion": "Saneamiento",
+   "anio": 2023,
+   "fase": "Funcionamiento",
+   "costo": 1004000.0,
+   "devengadoAcum": 957800.0,
+   "avanceFinanciero": 95.4
+  },
+  {
+   "cui": "EJ-0005",
+   "nombre": "Mejoramiento del servicio de transitabilidad vehicular y peatonal en el sector F (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2017,
+   "fase": "Funcionamiento",
+   "costo": 4790000.0,
+   "devengadoAcum": 4555300.0,
+   "avanceFinanciero": 95.1
+  },
+  {
+   "cui": "EJ-0006",
+   "nombre": "Creación del servicio de agua potable y saneamiento en el caserío C (ejemplo)",
+   "funcion": "Saneamiento",
+   "anio": 2024,
+   "fase": "Funcionamiento",
+   "costo": 8131000.0,
+   "devengadoAcum": 8017200.0,
+   "avanceFinanciero": 98.6
+  },
+  {
+   "cui": "EJ-0007",
+   "nombre": "Creación del servicio de espacios públicos recreativos en el sector B (ejemplo)",
+   "funcion": "Cultura y deporte",
+   "anio": 2023,
+   "fase": "Ejecución",
+   "costo": 6586000.0,
+   "devengadoAcum": 1666300.0,
+   "avanceFinanciero": 25.3
+  },
+  {
+   "cui": "EJ-0008",
+   "nombre": "Mejoramiento del canal de riego en el sector A (ejemplo)",
+   "funcion": "Agropecuaria",
+   "anio": 2017,
+   "fase": "Ejecución",
+   "costo": 12924000.0,
+   "devengadoAcum": 1150200.0,
+   "avanceFinanciero": 8.9
+  },
+  {
+   "cui": "EJ-0009",
+   "nombre": "Renovación de pistas y veredas en el barrio D (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2020,
+   "fase": "Funcionamiento",
+   "costo": 9597000.0,
+   "devengadoAcum": 8934800.0,
+   "avanceFinanciero": 93.1
+  },
+  {
+   "cui": "EJ-0010",
+   "nombre": "Mejoramiento del servicio educativo en la I.E. del barrio G (ejemplo)",
+   "funcion": "Educación",
+   "anio": 2019,
+   "fase": "Funcionamiento",
+   "costo": 2848000.0,
+   "devengadoAcum": 2702800.0,
+   "avanceFinanciero": 94.9
+  },
+  {
+   "cui": "EJ-0011",
+   "nombre": "Creación del servicio de agua potable y saneamiento en el centro poblado E (ejemplo)",
+   "funcion": "Saneamiento",
+   "anio": 2023,
+   "fase": "Formulación y evaluación",
+   "costo": 5014000.0,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0
+  },
+  {
+   "cui": "EJ-0012",
+   "nombre": "Renovación de pistas y veredas en el caserío C (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2024,
+   "fase": "Funcionamiento",
+   "costo": 11465000.0,
+   "devengadoAcum": 10891800.0,
+   "avanceFinanciero": 95.0
+  },
+  {
+   "cui": "EJ-0013",
+   "nombre": "Creación de muro de contención en el centro poblado E (ejemplo)",
+   "funcion": "Orden público y seguridad",
+   "anio": 2025,
+   "fase": "Ejecución",
+   "costo": 1945000.0,
+   "devengadoAcum": 1445100.0,
+   "avanceFinanciero": 74.3
+  },
+  {
+   "cui": "EJ-0014",
+   "nombre": "Creación del servicio de agua potable y saneamiento en el sector F (ejemplo)",
+   "funcion": "Saneamiento",
+   "anio": 2020,
+   "fase": "Ejecución",
+   "costo": 13365000.0,
+   "devengadoAcum": 10879100.0,
+   "avanceFinanciero": 81.4
+  },
+  {
+   "cui": "EJ-0015",
+   "nombre": "Mejoramiento del canal de riego en el sector A (ejemplo)",
+   "funcion": "Agropecuaria",
+   "anio": 2025,
+   "fase": "Funcionamiento",
+   "costo": 11938000.0,
+   "devengadoAcum": 11663400.0,
+   "avanceFinanciero": 97.7
+  },
+  {
+   "cui": "EJ-0016",
+   "nombre": "Creación de muro de contención en el barrio D (ejemplo)",
+   "funcion": "Orden público y seguridad",
+   "anio": 2019,
+   "fase": "Ejecución",
+   "costo": 9714000.0,
+   "devengadoAcum": 7178600.0,
+   "avanceFinanciero": 73.9
+  },
+  {
+   "cui": "EJ-0017",
+   "nombre": "Creación del servicio de agua potable y saneamiento en el barrio D (ejemplo)",
+   "funcion": "Saneamiento",
+   "anio": 2026,
+   "fase": "Ejecución",
+   "costo": 7914000.0,
+   "devengadoAcum": 4305200.0,
+   "avanceFinanciero": 54.4
+  },
+  {
+   "cui": "EJ-0018",
+   "nombre": "Mejoramiento del servicio de limpieza pública en el sector B (ejemplo)",
+   "funcion": "Ambiente",
+   "anio": 2026,
+   "fase": "Formulación y evaluación",
+   "costo": 7914000.0,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0
+  },
+  {
+   "cui": "EJ-0019",
+   "nombre": "Mejoramiento del servicio de limpieza pública en el sector F (ejemplo)",
+   "funcion": "Ambiente",
+   "anio": 2018,
+   "fase": "Funcionamiento",
+   "costo": 2646000.0,
+   "devengadoAcum": 2587800.0,
+   "avanceFinanciero": 97.8
+  },
+  {
+   "cui": "EJ-0020",
+   "nombre": "Mejoramiento del servicio educativo en la I.E. del centro poblado E (ejemplo)",
+   "funcion": "Educación",
+   "anio": 2018,
+   "fase": "Funcionamiento",
+   "costo": 4092000.0,
+   "devengadoAcum": 4047000.0,
+   "avanceFinanciero": 98.9
+  },
+  {
+   "cui": "EJ-0021",
+   "nombre": "Creación de muro de contención en el centro poblado E (ejemplo)",
+   "funcion": "Orden público y seguridad",
+   "anio": 2019,
+   "fase": "Ejecución",
+   "costo": 1161000.0,
+   "devengadoAcum": 473700.0,
+   "avanceFinanciero": 40.8
+  },
+  {
+   "cui": "EJ-0022",
+   "nombre": "Mejoramiento del canal de riego en el centro poblado E (ejemplo)",
+   "funcion": "Agropecuaria",
+   "anio": 2017,
+   "fase": "Formulación y evaluación",
+   "costo": 3523000.0,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0
+  },
+  {
+   "cui": "EJ-0023",
+   "nombre": "Creación del servicio de agua potable y saneamiento en el sector F (ejemplo)",
+   "funcion": "Saneamiento",
+   "anio": 2018,
+   "fase": "Funcionamiento",
+   "costo": 8198000.0,
+   "devengadoAcum": 8165200.0,
+   "avanceFinanciero": 99.6
+  },
+  {
+   "cui": "EJ-0024",
+   "nombre": "Creación de muro de contención en el barrio G (ejemplo)",
+   "funcion": "Orden público y seguridad",
+   "anio": 2024,
+   "fase": "Ejecución",
+   "costo": 9270000.0,
+   "devengadoAcum": 5423000.0,
+   "avanceFinanciero": 58.5
+  },
+  {
+   "cui": "EJ-0025",
+   "nombre": "Creación de muro de contención en el sector B (ejemplo)",
+   "funcion": "Orden público y seguridad",
+   "anio": 2026,
+   "fase": "Formulación y evaluación",
+   "costo": 6639000.0,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0
+  },
+  {
+   "cui": "EJ-0026",
+   "nombre": "Creación de muro de contención en el sector F (ejemplo)",
+   "funcion": "Orden público y seguridad",
+   "anio": 2025,
+   "fase": "Ejecución",
+   "costo": 12955000.0,
+   "devengadoAcum": 5026500.0,
+   "avanceFinanciero": 38.8
+  },
+  {
+   "cui": "EJ-0027",
+   "nombre": "Mejoramiento del servicio de transitabilidad vehicular y peatonal en el sector B (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2023,
+   "fase": "Funcionamiento",
+   "costo": 4156000.0,
+   "devengadoAcum": 3960700.0,
+   "avanceFinanciero": 95.3
+  },
+  {
+   "cui": "EJ-0028",
+   "nombre": "Mejoramiento del servicio de limpieza pública en el sector F (ejemplo)",
+   "funcion": "Ambiente",
+   "anio": 2023,
+   "fase": "Formulación y evaluación",
+   "costo": 12671000.0,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0
+  },
+  {
+   "cui": "EJ-0029",
+   "nombre": "Creación del servicio de espacios públicos recreativos en el caserío C (ejemplo)",
+   "funcion": "Cultura y deporte",
+   "anio": 2025,
+   "fase": "Formulación y evaluación",
+   "costo": 13961000.0,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0
+  },
+  {
+   "cui": "EJ-0030",
+   "nombre": "Creación del servicio de agua potable y saneamiento en el centro poblado E (ejemplo)",
+   "funcion": "Saneamiento",
+   "anio": 2018,
+   "fase": "Formulación y evaluación",
+   "costo": 7459000.0,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0
+  },
+  {
+   "cui": "EJ-0031",
+   "nombre": "Mejoramiento del servicio de transitabilidad vehicular y peatonal en el barrio D (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2023,
+   "fase": "Ejecución",
+   "costo": 5177000.0,
+   "devengadoAcum": 1988000.0,
+   "avanceFinanciero": 38.4
+  },
+  {
+   "cui": "EJ-0032",
+   "nombre": "Mejoramiento del canal de riego en el barrio G (ejemplo)",
+   "funcion": "Agropecuaria",
+   "anio": 2020,
+   "fase": "Funcionamiento",
+   "costo": 2813000.0,
+   "devengadoAcum": 2621700.0,
+   "avanceFinanciero": 93.2
+  },
+  {
+   "cui": "EJ-0033",
+   "nombre": "Mejoramiento del servicio de limpieza pública en el barrio G (ejemplo)",
+   "funcion": "Ambiente",
+   "anio": 2019,
+   "fase": "Ejecución",
+   "costo": 527000.0,
+   "devengadoAcum": 274600.0,
+   "avanceFinanciero": 52.1
+  },
+  {
+   "cui": "EJ-0034",
+   "nombre": "Mejoramiento del servicio de limpieza pública en el caserío C (ejemplo)",
+   "funcion": "Ambiente",
+   "anio": 2022,
+   "fase": "Ejecución",
+   "costo": 8887000.0,
+   "devengadoAcum": 1137500.0,
+   "avanceFinanciero": 12.8
+  },
+  {
+   "cui": "EJ-0035",
+   "nombre": "Mejoramiento del servicio de transitabilidad vehicular y peatonal en el sector F (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2025,
+   "fase": "Funcionamiento",
+   "costo": 4968000.0,
+   "devengadoAcum": 4799100.0,
+   "avanceFinanciero": 96.6
+  },
+  {
+   "cui": "EJ-0036",
+   "nombre": "Mejoramiento del servicio de transitabilidad vehicular y peatonal en el barrio D (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2017,
+   "fase": "Funcionamiento",
+   "costo": 3626000.0,
+   "devengadoAcum": 3386700.0,
+   "avanceFinanciero": 93.4
+  },
+  {
+   "cui": "EJ-0037",
+   "nombre": "Mejoramiento del servicio educativo en la I.E. del centro poblado E (ejemplo)",
+   "funcion": "Educación",
+   "anio": 2023,
+   "fase": "Ejecución",
+   "costo": 5231000.0,
+   "devengadoAcum": 3855200.0,
+   "avanceFinanciero": 73.7
+  },
+  {
+   "cui": "EJ-0038",
+   "nombre": "Creación de muro de contención en el caserío H (ejemplo)",
+   "funcion": "Orden público y seguridad",
+   "anio": 2020,
+   "fase": "Ejecución",
+   "costo": 6592000.0,
+   "devengadoAcum": 2953200.0,
+   "avanceFinanciero": 44.8
+  },
+  {
+   "cui": "EJ-0039",
+   "nombre": "Mejoramiento del servicio de limpieza pública en el sector A (ejemplo)",
+   "funcion": "Ambiente",
+   "anio": 2020,
+   "fase": "Ejecución",
+   "costo": 5924000.0,
+   "devengadoAcum": 2796100.0,
+   "avanceFinanciero": 47.2
+  },
+  {
+   "cui": "EJ-0040",
+   "nombre": "Creación de muro de contención en el sector B (ejemplo)",
+   "funcion": "Orden público y seguridad",
+   "anio": 2025,
+   "fase": "Ejecución",
+   "costo": 11197000.0,
+   "devengadoAcum": 6785400.0,
+   "avanceFinanciero": 60.6
+  },
+  {
+   "cui": "EJ-0041",
+   "nombre": "Mejoramiento del servicio de limpieza pública en el sector B (ejemplo)",
+   "funcion": "Ambiente",
+   "anio": 2022,
+   "fase": "Funcionamiento",
+   "costo": 3931000.0,
+   "devengadoAcum": 3852400.0,
+   "avanceFinanciero": 98.0
+  },
+  {
+   "cui": "EJ-0042",
+   "nombre": "Mejoramiento del servicio de transitabilidad vehicular y peatonal en el centro poblado E (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2025,
+   "fase": "Formulación y evaluación",
+   "costo": 11927000.0,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0
+  },
+  {
+   "cui": "EJ-0043",
+   "nombre": "Mejoramiento del servicio de transitabilidad vehicular y peatonal en el caserío C (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2023,
+   "fase": "Ejecución",
+   "costo": 13495000.0,
+   "devengadoAcum": 6734000.0,
+   "avanceFinanciero": 49.9
+  },
+  {
+   "cui": "EJ-0044",
+   "nombre": "Creación del servicio de agua potable y saneamiento en el centro poblado E (ejemplo)",
+   "funcion": "Saneamiento",
+   "anio": 2018,
+   "fase": "Ejecución",
+   "costo": 5632000.0,
+   "devengadoAcum": 2962400.0,
+   "avanceFinanciero": 52.6
+  },
+  {
+   "cui": "EJ-0045",
+   "nombre": "Mejoramiento del servicio de transitabilidad vehicular y peatonal en el centro poblado E (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2026,
+   "fase": "Ejecución",
+   "costo": 2900000.0,
+   "devengadoAcum": 2412800.0,
+   "avanceFinanciero": 83.2
+  },
+  {
+   "cui": "EJ-0046",
+   "nombre": "Mejoramiento del servicio de limpieza pública en el sector A (ejemplo)",
+   "funcion": "Ambiente",
+   "anio": 2022,
+   "fase": "Ejecución",
+   "costo": 5624000.0,
+   "devengadoAcum": 5056000.0,
+   "avanceFinanciero": 89.9
+  },
+  {
+   "cui": "EJ-0047",
+   "nombre": "Renovación de pistas y veredas en el caserío C (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2023,
+   "fase": "Ejecución",
+   "costo": 10881000.0,
+   "devengadoAcum": 7899600.0,
+   "avanceFinanciero": 72.6
+  },
+  {
+   "cui": "EJ-0048",
+   "nombre": "Mejoramiento del servicio de transitabilidad vehicular y peatonal en el sector B (ejemplo)",
+   "funcion": "Transporte",
+   "anio": 2019,
+   "fase": "Ejecución",
+   "costo": 2283000.0,
+   "devengadoAcum": 171200.0,
+   "avanceFinanciero": 7.5
+  }
+ ]
+}

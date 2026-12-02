@@ -1,0 +1,138 @@
+"""
+Sincronización automática de datos públicos -> data/*.json
+
+La ejecuta GitHub Actions una vez por semana (.github/workflows/sync.yml).
+Si una fuente falla, se CONSERVA el archivo anterior (no se borra nada) y la
+página sigue mostrando la última fecha de corte buena de esa fuente.
+
+Estado de cada fuente (ir completando y probando una por una):
+  [ ] contrataciones  OECE / SEACE – datos abiertos u OCDS (API)
+  [ ] presupuesto     MEF – Consulta Amigable (sin API: lectura de la página)
+  [ ] proyectos       MEF – Invierte.pe, consulta avanzada (sin API: lectura)
+  [ ] obras           Contraloría – Infobras (por revisar si permite lectura)
+  [ ] indicadores     Se calculan con presupuesto + resultados del Programa de Incentivos
+
+Uso local:  python scripts/sync.py            (todas las fuentes)
+            python scripts/sync.py presupuesto (solo una)
+Requiere:   pip install requests beautifulsoup4
+"""
+from __future__ import annotations
+
+import json
+import sys
+import traceback
+from datetime import date, timedelta
+from pathlib import Path
+
+DATA = Path(__file__).resolve().parent.parent / "data"
+FRECUENCIA_DIAS = 7  # cambiar a 14 o 21 si se quiere cada 2 o 3 semanas (y ajustar el cron)
+
+ENTIDAD = {
+    "nombre": "Municipalidad Distrital de Independencia",
+    "ubigeo": "020105",          # Áncash (02) · Huaraz (01) · Independencia (05) — verificar
+    "departamento": "ANCASH",
+    "provincia": "HUARAZ",
+    "distrito": "INDEPENDENCIA",
+}
+UA = {"User-Agent": "Independencia-en-cifras/1.0 (demo academica UNASAM; contacto en el repositorio)"}
+
+
+def leer(nombre):
+    p = DATA / f"{nombre}.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
+def guardar(nombre, obj):
+    (DATA / f"{nombre}.json").write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- helpers
+def ckan_buscar(texto: str, filas: int = 10):
+    """Busca datasets en la Plataforma Nacional de Datos Abiertos (API CKAN)."""
+    import requests
+    r = requests.get(
+        "https://www.datosabiertos.gob.pe/api/3/action/package_search",
+        params={"q": texto, "rows": filas}, headers=UA, timeout=60,
+    )
+    r.raise_for_status()
+    return r.json()["result"]["results"]
+
+
+# ---------------------------------------------------------------- fuentes
+def sync_contrataciones():
+    """OECE: datos abiertos desde 2018. Salida esperada:
+    {"tipo":"real","items":[{id, anio, fecha, objeto, descripcion, monto, proveedor, estado}]}
+    TODO: fijar el endpoint (API OCDS o CSV de datos abiertos), filtrar por la entidad
+    y mapear los campos. Probar primero a mano y anotar aquí la URL exacta."""
+    raise NotImplementedError("Falta definir el endpoint del OECE")
+
+
+def sync_presupuesto():
+    """MEF Consulta Amigable (actualización diaria). Salida esperada:
+    {"tipo":"real","anios":{"2026":{pia, pim, devengado, meses:[...], porGenerica:[{nombre,pim,devengado}]}}}
+    TODO: leer la tabla de Gobiernos Locales -> Áncash -> Huaraz -> Independencia
+    para cada año, y por genérica de gasto. Alternativa: dataset del MEF en datosabiertos.gob.pe."""
+    raise NotImplementedError("Falta implementar la lectura de Consulta Amigable")
+
+
+def sync_proyectos():
+    """Invierte.pe. Salida: {"tipo":"real","items":[{cui,nombre,funcion,anio,fase,costo,devengadoAcum,avanceFinanciero}]}"""
+    raise NotImplementedError("Falta implementar la consulta de Invierte.pe")
+
+
+def sync_obras():
+    """Infobras. Salida: {"tipo":"real","items":[{codigo,cui,nombre,anio,estado,modalidad,monto,avanceFisico,ultimoRegistro}]}"""
+    raise NotImplementedError("Falta revisar si Infobras permite lectura automática")
+
+
+def sync_indicadores():
+    """Recalcula KPI-01 con el presupuesto real; KPI-02/03/04 con los resultados del Programa de Incentivos."""
+    pres = leer("presupuesto")
+    ind = leer("indicadores")
+    if not pres or pres.get("tipo") != "real" or not ind:
+        raise NotImplementedError("KPI-01 espera presupuesto real")
+    ultimo = max(pres["anios"], key=int)
+    for k in ind["items"]:
+        if k["id"] == "KPI-01":
+            k["num"] = pres["anios"][ultimo]["devengado"]
+            k["den"] = pres["anios"][ultimo]["pim"]
+    guardar("indicadores", ind)
+
+
+FUENTES = {
+    "contrataciones": sync_contrataciones,
+    "presupuesto": sync_presupuesto,
+    "proyectos": sync_proyectos,
+    "obras": sync_obras,
+    "indicadores": sync_indicadores,  # al final: usa presupuesto
+}
+
+
+def main(solo: list[str]):
+    hoy = date.today()
+    meta = leer("meta")
+    resumen = {}
+    for nombre, fn in FUENTES.items():
+        if solo and nombre not in solo:
+            continue
+        try:
+            fn()
+            meta["fuentes"][nombre]["tipo"] = "real"
+            meta["fuentes"][nombre]["corte"] = hoy.isoformat()
+            resumen[nombre] = "ok"
+        except NotImplementedError as e:
+            resumen[nombre] = f"pendiente: {e}"
+        except Exception:
+            resumen[nombre] = "ERROR (se conserva el archivo anterior)"
+            traceback.print_exc()
+
+    meta["ultimaActualizacion"] = hoy.isoformat()
+    meta["frecuenciaDias"] = FRECUENCIA_DIAS
+    meta["proximaActualizacion"] = (hoy + timedelta(days=FRECUENCIA_DIAS)).isoformat()
+    guardar("meta", meta)
+    for k, v in resumen.items():
+        print(f"{k:15} {v}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

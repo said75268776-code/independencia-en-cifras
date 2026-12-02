@@ -1,0 +1,40 @@
+{
+ "entidad": "Municipalidad Distrital de Independencia",
+ "ubicacion": "Huaraz, Áncash",
+ "ubigeo": "020105",
+ "ultimaActualizacion": "2026-11-30",
+ "frecuenciaDias": 7,
+ "proximaActualizacion": "2026-12-07",
+ "fuentes": {
+  "presupuesto": {
+   "nombre": "MEF – Consulta Amigable",
+   "desde": 2012,
+   "tipo": "ejemplo",
+   "corte": "2026-11-30"
+  },
+  "proyectos": {
+   "nombre": "MEF – Invierte.pe (Banco de Inversiones)",
+   "desde": 2017,
+   "tipo": "ejemplo",
+   "corte": "2026-11-30"
+  },
+  "obras": {
+   "nombre": "Contraloría – Infobras",
+   "desde": 2012,
+   "tipo": "ejemplo",
+   "corte": "2026-11-30"
+  },
+  "contrataciones": {
+   "nombre": "OECE – SEACE (datos abiertos)",
+   "desde": 2018,
+   "tipo": "ejemplo",
+   "corte": "2026-11-30"
+  },
+  "indicadores": {
+   "nombre": "Calculados con MEF (Consulta Amigable y Programa de Incentivos)",
+   "desde": 2018,
+   "tipo": "ejemplo",
+   "corte": "2026-11-30"
+  }
+ }
+}

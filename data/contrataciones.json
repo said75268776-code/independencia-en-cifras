@@ -1,0 +1,2365 @@
+{
+ "tipo": "ejemplo",
+ "items": [
+  {
+   "id": "CP-EJ-0001",
+   "anio": 2018,
+   "fecha": "2018-04-15",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 116100.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0002",
+   "anio": 2018,
+   "fecha": "2018-07-23",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 127500.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0003",
+   "anio": 2018,
+   "fecha": "2018-07-02",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 107600.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0004",
+   "anio": 2018,
+   "fecha": "2018-08-22",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Elaboración de expediente técnico (ejemplo)",
+   "monto": 333500.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0005",
+   "anio": 2018,
+   "fecha": "2018-06-27",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 29600.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0006",
+   "anio": 2018,
+   "fecha": "2018-06-09",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 81300.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0007",
+   "anio": 2018,
+   "fecha": "2018-05-07",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 221800.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0008",
+   "anio": 2018,
+   "fecha": "2018-09-22",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 259700.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0009",
+   "anio": 2018,
+   "fecha": "2018-09-20",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 147500.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0010",
+   "anio": 2018,
+   "fecha": "2018-09-28",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 139400.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0011",
+   "anio": 2018,
+   "fecha": "2018-02-20",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 28400.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0012",
+   "anio": 2018,
+   "fecha": "2018-09-05",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 216500.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0013",
+   "anio": 2018,
+   "fecha": "2018-03-18",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 118900.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0014",
+   "anio": 2018,
+   "fecha": "2018-09-07",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 174300.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0015",
+   "anio": 2018,
+   "fecha": "2018-03-26",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 218800.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0016",
+   "anio": 2018,
+   "fecha": "2018-03-05",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 170400.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0017",
+   "anio": 2018,
+   "fecha": "2018-03-23",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 207300.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0018",
+   "anio": 2018,
+   "fecha": "2018-08-18",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 104500.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0019",
+   "anio": 2018,
+   "fecha": "2018-08-22",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 71300.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0020",
+   "anio": 2018,
+   "fecha": "2018-08-01",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 57600.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0021",
+   "anio": 2018,
+   "fecha": "2018-05-11",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 73300.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0022",
+   "anio": 2018,
+   "fecha": "2018-11-14",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 150600.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0023",
+   "anio": 2019,
+   "fecha": "2019-03-18",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 133600.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0024",
+   "anio": 2019,
+   "fecha": "2019-05-21",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 249200.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0025",
+   "anio": 2019,
+   "fecha": "2019-04-24",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 41600.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0026",
+   "anio": 2019,
+   "fecha": "2019-12-06",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 75200.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0027",
+   "anio": 2019,
+   "fecha": "2019-07-01",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Supervisión de obra (ejemplo)",
+   "monto": 536000.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0028",
+   "anio": 2019,
+   "fecha": "2019-06-13",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 96400.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0029",
+   "anio": 2019,
+   "fecha": "2019-08-05",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 4518300.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0030",
+   "anio": 2019,
+   "fecha": "2019-07-20",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 31300.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0031",
+   "anio": 2019,
+   "fecha": "2019-05-22",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 94100.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0032",
+   "anio": 2019,
+   "fecha": "2019-09-04",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 2159600.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0033",
+   "anio": 2019,
+   "fecha": "2019-08-19",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 82700.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0034",
+   "anio": 2019,
+   "fecha": "2019-10-16",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Supervisión de obra (ejemplo)",
+   "monto": 206800.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0035",
+   "anio": 2019,
+   "fecha": "2019-02-06",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 154800.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0036",
+   "anio": 2019,
+   "fecha": "2019-02-25",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 203000.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0037",
+   "anio": 2019,
+   "fecha": "2019-08-08",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 133000.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0038",
+   "anio": 2019,
+   "fecha": "2019-09-28",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 87700.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0039",
+   "anio": 2019,
+   "fecha": "2019-04-25",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 113400.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0040",
+   "anio": 2019,
+   "fecha": "2019-08-07",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 202500.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0041",
+   "anio": 2019,
+   "fecha": "2019-04-28",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 71700.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0042",
+   "anio": 2019,
+   "fecha": "2019-06-20",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 253300.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0043",
+   "anio": 2019,
+   "fecha": "2019-10-03",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 2922100.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0044",
+   "anio": 2019,
+   "fecha": "2019-07-13",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 1910500.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0045",
+   "anio": 2019,
+   "fecha": "2019-09-09",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 1151600.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0046",
+   "anio": 2019,
+   "fecha": "2019-12-27",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 41600.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0047",
+   "anio": 2019,
+   "fecha": "2019-12-15",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 119800.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0048",
+   "anio": 2019,
+   "fecha": "2019-04-21",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Elaboración de expediente técnico (ejemplo)",
+   "monto": 136300.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0049",
+   "anio": 2019,
+   "fecha": "2019-04-01",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 117900.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0050",
+   "anio": 2019,
+   "fecha": "2019-12-24",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 49500.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0051",
+   "anio": 2019,
+   "fecha": "2019-08-27",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 159500.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0052",
+   "anio": 2019,
+   "fecha": "2019-04-02",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 130300.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0053",
+   "anio": 2019,
+   "fecha": "2019-03-06",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 73500.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0054",
+   "anio": 2019,
+   "fecha": "2019-05-21",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 95200.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0055",
+   "anio": 2019,
+   "fecha": "2019-03-19",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 223600.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0056",
+   "anio": 2020,
+   "fecha": "2020-06-06",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 161400.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0057",
+   "anio": 2020,
+   "fecha": "2020-12-16",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 126000.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0058",
+   "anio": 2020,
+   "fecha": "2020-12-22",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 27200.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0059",
+   "anio": 2020,
+   "fecha": "2020-04-10",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 126700.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0060",
+   "anio": 2020,
+   "fecha": "2020-12-18",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 171800.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0061",
+   "anio": 2020,
+   "fecha": "2020-08-19",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 60900.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0062",
+   "anio": 2020,
+   "fecha": "2020-09-22",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 41200.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0063",
+   "anio": 2020,
+   "fecha": "2020-03-14",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 40600.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0064",
+   "anio": 2020,
+   "fecha": "2020-11-21",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 91500.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0065",
+   "anio": 2020,
+   "fecha": "2020-08-26",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 4767400.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0066",
+   "anio": 2020,
+   "fecha": "2020-05-09",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 204600.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0067",
+   "anio": 2020,
+   "fecha": "2020-03-04",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 1721700.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0068",
+   "anio": 2020,
+   "fecha": "2020-07-08",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Elaboración de expediente técnico (ejemplo)",
+   "monto": 215300.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0069",
+   "anio": 2020,
+   "fecha": "2020-06-21",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 84000.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0070",
+   "anio": 2020,
+   "fecha": "2020-09-13",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Elaboración de expediente técnico (ejemplo)",
+   "monto": 336200.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0071",
+   "anio": 2020,
+   "fecha": "2020-01-24",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 104500.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0072",
+   "anio": 2020,
+   "fecha": "2020-07-21",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 127500.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0073",
+   "anio": 2020,
+   "fecha": "2020-10-17",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 109400.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0074",
+   "anio": 2020,
+   "fecha": "2020-09-27",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 218600.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0075",
+   "anio": 2020,
+   "fecha": "2020-06-25",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 3247300.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0076",
+   "anio": 2020,
+   "fecha": "2020-10-12",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 109000.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0077",
+   "anio": 2020,
+   "fecha": "2020-01-04",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 85100.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0078",
+   "anio": 2021,
+   "fecha": "2021-03-14",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Supervisión de obra (ejemplo)",
+   "monto": 353700.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0079",
+   "anio": 2021,
+   "fecha": "2021-04-13",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 93500.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0080",
+   "anio": 2021,
+   "fecha": "2021-11-04",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Elaboración de expediente técnico (ejemplo)",
+   "monto": 261300.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0081",
+   "anio": 2021,
+   "fecha": "2021-02-25",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 124100.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0082",
+   "anio": 2021,
+   "fecha": "2021-02-27",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 156900.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0083",
+   "anio": 2021,
+   "fecha": "2021-03-04",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 76700.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0084",
+   "anio": 2021,
+   "fecha": "2021-02-18",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Elaboración de expediente técnico (ejemplo)",
+   "monto": 606100.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0085",
+   "anio": 2021,
+   "fecha": "2021-07-03",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 149500.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0086",
+   "anio": 2021,
+   "fecha": "2021-01-14",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 133600.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0087",
+   "anio": 2021,
+   "fecha": "2021-04-14",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 115800.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0088",
+   "anio": 2021,
+   "fecha": "2021-10-26",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 63200.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0089",
+   "anio": 2021,
+   "fecha": "2021-06-25",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 129600.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0090",
+   "anio": 2021,
+   "fecha": "2021-05-11",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 231600.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0091",
+   "anio": 2021,
+   "fecha": "2021-10-17",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 156300.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0092",
+   "anio": 2021,
+   "fecha": "2021-09-15",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 130300.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0093",
+   "anio": 2021,
+   "fecha": "2021-12-19",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Elaboración de expediente técnico (ejemplo)",
+   "monto": 213400.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0094",
+   "anio": 2021,
+   "fecha": "2021-02-28",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 61500.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0095",
+   "anio": 2021,
+   "fecha": "2021-06-24",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 124500.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0096",
+   "anio": 2021,
+   "fecha": "2021-10-13",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 258500.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0097",
+   "anio": 2021,
+   "fecha": "2021-06-19",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 117700.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0098",
+   "anio": 2021,
+   "fecha": "2021-05-26",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 25500.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0099",
+   "anio": 2021,
+   "fecha": "2021-12-10",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 62500.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0100",
+   "anio": 2021,
+   "fecha": "2021-12-09",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 55300.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0101",
+   "anio": 2021,
+   "fecha": "2021-12-12",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 106000.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0102",
+   "anio": 2021,
+   "fecha": "2021-11-20",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 101900.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0103",
+   "anio": 2021,
+   "fecha": "2021-12-03",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 144700.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0104",
+   "anio": 2021,
+   "fecha": "2021-12-13",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 1400400.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0105",
+   "anio": 2021,
+   "fecha": "2021-05-14",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 162900.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0106",
+   "anio": 2021,
+   "fecha": "2021-05-05",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 121200.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0107",
+   "anio": 2021,
+   "fecha": "2021-01-03",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 170800.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0108",
+   "anio": 2021,
+   "fecha": "2021-11-05",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 101500.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0109",
+   "anio": 2021,
+   "fecha": "2021-05-24",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 103600.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0110",
+   "anio": 2021,
+   "fecha": "2021-12-10",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 158800.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0111",
+   "anio": 2022,
+   "fecha": "2022-02-28",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 79800.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0112",
+   "anio": 2022,
+   "fecha": "2022-04-11",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 57200.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0113",
+   "anio": 2022,
+   "fecha": "2022-02-23",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 2953900.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0114",
+   "anio": 2022,
+   "fecha": "2022-03-05",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 3373400.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0115",
+   "anio": 2022,
+   "fecha": "2022-11-16",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 53000.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0116",
+   "anio": 2022,
+   "fecha": "2022-11-20",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 178100.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0117",
+   "anio": 2022,
+   "fecha": "2022-01-18",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 4775600.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0118",
+   "anio": 2022,
+   "fecha": "2022-01-10",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 97200.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0119",
+   "anio": 2022,
+   "fecha": "2022-12-04",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Supervisión de obra (ejemplo)",
+   "monto": 309100.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0120",
+   "anio": 2022,
+   "fecha": "2022-02-16",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 2098800.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0121",
+   "anio": 2022,
+   "fecha": "2022-01-03",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 208500.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0122",
+   "anio": 2022,
+   "fecha": "2022-09-01",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 260500.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0123",
+   "anio": 2022,
+   "fecha": "2022-02-09",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 5398800.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0124",
+   "anio": 2022,
+   "fecha": "2022-10-08",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 117600.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0125",
+   "anio": 2022,
+   "fecha": "2022-11-16",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 50200.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0126",
+   "anio": 2022,
+   "fecha": "2022-09-09",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 120400.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0127",
+   "anio": 2022,
+   "fecha": "2022-02-21",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 134800.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0128",
+   "anio": 2022,
+   "fecha": "2022-08-05",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 128000.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0129",
+   "anio": 2022,
+   "fecha": "2022-02-09",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 1904000.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0130",
+   "anio": 2022,
+   "fecha": "2022-04-15",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 42400.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0131",
+   "anio": 2023,
+   "fecha": "2023-07-26",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 147800.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0132",
+   "anio": 2023,
+   "fecha": "2023-07-10",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 148800.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0133",
+   "anio": 2023,
+   "fecha": "2023-07-28",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 156900.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0134",
+   "anio": 2023,
+   "fecha": "2023-12-16",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 212100.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0135",
+   "anio": 2023,
+   "fecha": "2023-12-28",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 3362100.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0136",
+   "anio": 2023,
+   "fecha": "2023-08-06",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 133700.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0137",
+   "anio": 2023,
+   "fecha": "2023-08-27",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 45800.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0138",
+   "anio": 2023,
+   "fecha": "2023-05-23",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 179800.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0139",
+   "anio": 2023,
+   "fecha": "2023-06-23",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 4363900.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0140",
+   "anio": 2023,
+   "fecha": "2023-07-03",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 195400.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0141",
+   "anio": 2023,
+   "fecha": "2023-03-08",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 147100.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0142",
+   "anio": 2023,
+   "fecha": "2023-11-09",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 127300.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0143",
+   "anio": 2023,
+   "fecha": "2023-08-09",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 173600.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0144",
+   "anio": 2023,
+   "fecha": "2023-09-05",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 146200.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0145",
+   "anio": 2023,
+   "fecha": "2023-02-20",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 85400.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0146",
+   "anio": 2023,
+   "fecha": "2023-01-03",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 237500.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0147",
+   "anio": 2023,
+   "fecha": "2023-03-01",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 98400.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0148",
+   "anio": 2023,
+   "fecha": "2023-01-07",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 47700.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0149",
+   "anio": 2023,
+   "fecha": "2023-08-02",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 29500.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0150",
+   "anio": 2023,
+   "fecha": "2023-12-17",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 240400.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0151",
+   "anio": 2023,
+   "fecha": "2023-02-10",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 60200.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0152",
+   "anio": 2023,
+   "fecha": "2023-04-17",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 168000.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0153",
+   "anio": 2023,
+   "fecha": "2023-04-01",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 71000.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0154",
+   "anio": 2023,
+   "fecha": "2023-02-14",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 58500.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0155",
+   "anio": 2023,
+   "fecha": "2023-01-03",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 131500.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0156",
+   "anio": 2023,
+   "fecha": "2023-03-25",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 155100.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0157",
+   "anio": 2023,
+   "fecha": "2023-08-20",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 3526700.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0158",
+   "anio": 2023,
+   "fecha": "2023-09-03",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 80800.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0159",
+   "anio": 2023,
+   "fecha": "2023-11-28",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Supervisión de obra (ejemplo)",
+   "monto": 445600.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0160",
+   "anio": 2023,
+   "fecha": "2023-03-27",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 5096200.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0161",
+   "anio": 2023,
+   "fecha": "2023-08-27",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 107600.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0162",
+   "anio": 2023,
+   "fecha": "2023-07-08",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 38700.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0163",
+   "anio": 2023,
+   "fecha": "2023-03-27",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 3513400.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0164",
+   "anio": 2024,
+   "fecha": "2024-02-15",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 81200.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0165",
+   "anio": 2024,
+   "fecha": "2024-07-13",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 153900.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0166",
+   "anio": 2024,
+   "fecha": "2024-10-26",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Supervisión de obra (ejemplo)",
+   "monto": 114900.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0167",
+   "anio": 2024,
+   "fecha": "2024-12-24",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Elaboración de expediente técnico (ejemplo)",
+   "monto": 207600.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0168",
+   "anio": 2024,
+   "fecha": "2024-07-06",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 58000.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0169",
+   "anio": 2024,
+   "fecha": "2024-11-26",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 120300.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0170",
+   "anio": 2024,
+   "fecha": "2024-11-04",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 173800.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0171",
+   "anio": 2024,
+   "fecha": "2024-05-04",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 63500.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0172",
+   "anio": 2024,
+   "fecha": "2024-04-24",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 76100.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0173",
+   "anio": 2024,
+   "fecha": "2024-12-14",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 174100.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0174",
+   "anio": 2024,
+   "fecha": "2024-03-15",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 4051300.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0175",
+   "anio": 2024,
+   "fecha": "2024-10-13",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 50600.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0176",
+   "anio": 2024,
+   "fecha": "2024-01-15",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 27000.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0177",
+   "anio": 2024,
+   "fecha": "2024-12-19",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 115400.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0178",
+   "anio": 2024,
+   "fecha": "2024-08-10",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 156400.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0179",
+   "anio": 2024,
+   "fecha": "2024-12-12",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 31900.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0180",
+   "anio": 2024,
+   "fecha": "2024-04-24",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 170900.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0181",
+   "anio": 2024,
+   "fecha": "2024-08-03",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de pistas y veredas (ejemplo)",
+   "monto": 1553000.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0182",
+   "anio": 2024,
+   "fecha": "2024-02-14",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 162300.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0183",
+   "anio": 2024,
+   "fecha": "2024-07-18",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 212100.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0184",
+   "anio": 2025,
+   "fecha": "2025-01-07",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 46000.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0185",
+   "anio": 2025,
+   "fecha": "2025-03-01",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 172600.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0186",
+   "anio": 2025,
+   "fecha": "2025-03-20",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 223200.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0187",
+   "anio": 2025,
+   "fecha": "2025-10-01",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 44300.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0188",
+   "anio": 2025,
+   "fecha": "2025-11-03",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 81000.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0189",
+   "anio": 2025,
+   "fecha": "2025-03-06",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Supervisión de obra (ejemplo)",
+   "monto": 731200.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0190",
+   "anio": 2025,
+   "fecha": "2025-11-23",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 82700.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0191",
+   "anio": 2025,
+   "fecha": "2025-05-23",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 78700.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0192",
+   "anio": 2025,
+   "fecha": "2025-12-11",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 127300.0,
+   "proveedor": "Proveedor de ejemplo E S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0193",
+   "anio": 2025,
+   "fecha": "2025-05-27",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 180800.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0194",
+   "anio": 2025,
+   "fecha": "2025-11-16",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Elaboración de expediente técnico (ejemplo)",
+   "monto": 274600.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0195",
+   "anio": 2025,
+   "fecha": "2025-05-27",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 37400.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0196",
+   "anio": 2025,
+   "fecha": "2025-11-12",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 40800.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0197",
+   "anio": 2025,
+   "fecha": "2025-01-19",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Elaboración de expediente técnico (ejemplo)",
+   "monto": 137000.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0198",
+   "anio": 2025,
+   "fecha": "2025-04-17",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 164800.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0199",
+   "anio": 2025,
+   "fecha": "2025-08-15",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 25500.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0200",
+   "anio": 2025,
+   "fecha": "2025-07-27",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 70400.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0201",
+   "anio": 2025,
+   "fecha": "2025-01-11",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 159000.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0202",
+   "anio": 2025,
+   "fecha": "2025-11-01",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 75500.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0203",
+   "anio": 2025,
+   "fecha": "2025-02-14",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 107000.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0204",
+   "anio": 2025,
+   "fecha": "2025-11-08",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 89500.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0205",
+   "anio": 2026,
+   "fecha": "2026-06-08",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 99700.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0206",
+   "anio": 2026,
+   "fecha": "2026-09-20",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 2686100.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0207",
+   "anio": 2026,
+   "fecha": "2026-03-06",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 230400.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0208",
+   "anio": 2026,
+   "fecha": "2026-07-20",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 261400.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0209",
+   "anio": 2026,
+   "fecha": "2026-08-17",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 31800.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0210",
+   "anio": 2026,
+   "fecha": "2026-05-28",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 1782200.0,
+   "proveedor": "Proveedor de ejemplo H S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0211",
+   "anio": 2026,
+   "fecha": "2026-07-09",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 49200.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0212",
+   "anio": 2026,
+   "fecha": "2026-08-15",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 55300.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0213",
+   "anio": 2026,
+   "fecha": "2026-04-28",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 2172400.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0214",
+   "anio": 2026,
+   "fecha": "2026-07-15",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Supervisión de obra (ejemplo)",
+   "monto": 531600.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0215",
+   "anio": 2026,
+   "fecha": "2026-10-02",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Supervisión de obra (ejemplo)",
+   "monto": 248900.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0216",
+   "anio": 2026,
+   "fecha": "2026-07-17",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de seguridad (ejemplo)",
+   "monto": 251500.0,
+   "proveedor": "Proveedor de ejemplo C S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0217",
+   "anio": 2026,
+   "fecha": "2026-02-08",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 52700.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0218",
+   "anio": 2026,
+   "fecha": "2026-08-03",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 187600.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0219",
+   "anio": 2026,
+   "fecha": "2026-10-12",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de mantenimiento vehicular (ejemplo)",
+   "monto": 176400.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0220",
+   "anio": 2026,
+   "fecha": "2026-07-11",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de útiles de oficina (ejemplo)",
+   "monto": 110500.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0221",
+   "anio": 2026,
+   "fecha": "2026-07-07",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 110400.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0222",
+   "anio": 2026,
+   "fecha": "2026-07-24",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 71800.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0223",
+   "anio": 2026,
+   "fecha": "2026-05-14",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 149900.0,
+   "proveedor": "Proveedor de ejemplo J S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0224",
+   "anio": 2026,
+   "fecha": "2026-11-18",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 74000.0,
+   "proveedor": "Proveedor de ejemplo A S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0225",
+   "anio": 2026,
+   "fecha": "2026-09-11",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 242300.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0226",
+   "anio": 2026,
+   "fecha": "2026-04-26",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 33700.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0227",
+   "anio": 2026,
+   "fecha": "2026-11-01",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de insumos para Vaso de Leche (ejemplo)",
+   "monto": 132200.0,
+   "proveedor": "Proveedor de ejemplo D S.A.C.",
+   "estado": "En convocatoria"
+  },
+  {
+   "id": "CP-EJ-0228",
+   "anio": 2026,
+   "fecha": "2026-02-20",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de limpieza (ejemplo)",
+   "monto": 225000.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0229",
+   "anio": 2026,
+   "fecha": "2026-01-03",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de combustible (ejemplo)",
+   "monto": 41400.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Desierto"
+  },
+  {
+   "id": "CP-EJ-0230",
+   "anio": 2026,
+   "fecha": "2026-05-09",
+   "objeto": "Obra",
+   "descripcion": "Ejecución de obra de saneamiento (ejemplo)",
+   "monto": 2549500.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0231",
+   "anio": 2026,
+   "fecha": "2026-08-12",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 118000.0,
+   "proveedor": "Proveedor de ejemplo K S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0232",
+   "anio": 2026,
+   "fecha": "2026-11-06",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de agregados (ejemplo)",
+   "monto": 68200.0,
+   "proveedor": "Proveedor de ejemplo L S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0233",
+   "anio": 2026,
+   "fecha": "2026-03-21",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 161400.0,
+   "proveedor": "Proveedor de ejemplo I S.A.C.",
+   "estado": "Contratado"
+  },
+  {
+   "id": "CP-EJ-0234",
+   "anio": 2026,
+   "fecha": "2026-01-10",
+   "objeto": "Consultoría de obra",
+   "descripcion": "Elaboración de expediente técnico (ejemplo)",
+   "monto": 271000.0,
+   "proveedor": "Proveedor de ejemplo B S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0235",
+   "anio": 2026,
+   "fecha": "2026-08-21",
+   "objeto": "Bien",
+   "descripcion": "Adquisición de cemento (ejemplo)",
+   "monto": 56800.0,
+   "proveedor": "Proveedor de ejemplo G S.A.C.",
+   "estado": "Adjudicado"
+  },
+  {
+   "id": "CP-EJ-0236",
+   "anio": 2026,
+   "fecha": "2026-10-11",
+   "objeto": "Servicio",
+   "descripcion": "Servicio de alquiler de maquinaria (ejemplo)",
+   "monto": 131200.0,
+   "proveedor": "Proveedor de ejemplo F S.A.C.",
+   "estado": "En convocatoria"
+  }
+ ]
+}
