@@ -7,10 +7,10 @@ página sigue mostrando la última fecha de corte buena de esa fuente.
 
 Estado de cada fuente (ir completando y probando una por una):
   [x] contrataciones  OECE / SEACE – OCDS por año (scripts/fuente_oece.py)
-  [ ] presupuesto     MEF – Consulta Amigable (sin API: lectura de la página)
+  [x] presupuesto     MEF – Consulta Amigable, CSV de datos abiertos (scripts/fuente_mef.py)
   [ ] proyectos       MEF – Invierte.pe, consulta avanzada (sin API: lectura)
   [ ] obras           Contraloría – Infobras (por revisar si permite lectura)
-  [ ] indicadores     Se calculan con presupuesto + resultados del Programa de Incentivos
+  [~] indicadores     KPI-01 real (presupuesto); KPI-02/03/04 pendientes (Programa de Incentivos)
 
 Uso local:  python scripts/sync.py            (todas las fuentes)
             python scripts/sync.py presupuesto (solo una)
@@ -69,11 +69,11 @@ def sync_contrataciones():
 
 
 def sync_presupuesto():
-    """MEF Consulta Amigable (actualización diaria). Salida esperada:
-    {"tipo":"real","anios":{"2026":{pia, pim, devengado, meses:[...], porGenerica:[{nombre,pim,devengado}]}}}
-    TODO: leer la tabla de Gobiernos Locales -> Áncash -> Huaraz -> Independencia
-    para cada año, y por genérica de gasto. Alternativa: dataset del MEF en datosabiertos.gob.pe."""
-    raise NotImplementedError("Falta implementar la lectura de Consulta Amigable")
+    """MEF – Consulta Amigable (datos abiertos), desde 2018. Ver scripts/fuente_mef.py."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import fuente_mef
+    guardar("presupuesto", fuente_mef.sincronizar(DATA))
+    return {"desde": fuente_mef.DESDE}
 
 
 def sync_proyectos():
@@ -87,7 +87,8 @@ def sync_obras():
 
 
 def sync_indicadores():
-    """Recalcula KPI-01 con el presupuesto real; KPI-02/03/04 con los resultados del Programa de Incentivos."""
+    """KPI-01 se recalcula con el presupuesto real. KPI-02/03/04 siguen de ejemplo
+    hasta conectar los resultados del Programa de Incentivos."""
     pres = leer("presupuesto")
     ind = leer("indicadores")
     if not pres or pres.get("tipo") != "real" or not ind:
@@ -97,7 +98,11 @@ def sync_indicadores():
         if k["id"] == "KPI-01":
             k["num"] = pres["anios"][ultimo]["devengado"]
             k["den"] = pres["anios"][ultimo]["pim"]
+            k["tipo"] = "real"
+            k["periodo"] = ultimo
+    ind["tipo"] = "mixto" if any(k.get("tipo") != "real" for k in ind["items"]) else "real"
     guardar("indicadores", ind)
+    return {"tipo": ind["tipo"]}
 
 
 FUENTES = {
@@ -117,9 +122,14 @@ def main(solo: list[str]):
         if solo and nombre not in solo:
             continue
         try:
-            corte = fn()
-            meta["fuentes"][nombre]["tipo"] = "real"
-            meta["fuentes"][nombre]["corte"] = corte if isinstance(corte, str) and corte else hoy.isoformat()
+            res = fn()
+            f = meta["fuentes"][nombre]
+            f["tipo"] = "real"
+            f["corte"] = hoy.isoformat()
+            if isinstance(res, str) and res:      # fecha de corte real
+                f["corte"] = res
+            elif isinstance(res, dict):           # otros datos (desde, tipo, corte)
+                f.update(res)
             resumen[nombre] = "ok"
         except NotImplementedError as e:
             resumen[nombre] = f"pendiente: {e}"

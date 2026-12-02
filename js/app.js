@@ -97,7 +97,7 @@
     </div>`;
   }
   const encabezado = (titulo, bajada) => `<header class="page-head"><div><h1>${titulo}</h1><p>${bajada}</p></div>${chipActualizacion()}</header>`;
-  const tagTipo = (tipo) => tipo === "real" ? `<span class="tag tag-real">${ico("check")} Datos reales</span>` : `<span class="tag tag-ejemplo">◇ Datos de ejemplo</span>`;
+  const tagTipo = (tipo) => tipo === "real" ? `<span class="tag tag-real">${ico("check")} Datos reales</span>` : tipo === "mixto" ? `<span class="tag tag-real">${ico("check")} Algunos reales</span><span class="tag tag-ejemplo">◇ Otros de ejemplo</span>` : `<span class="tag tag-ejemplo">◇ Datos de ejemplo</span>`;
 
   function fuente(clave) {
     const f = D.meta?.fuentes?.[clave];
@@ -331,7 +331,7 @@
           <p class="sub">Avance frente a la meta. La rayita blanca del anillo marca la meta.</p>
           <div class="grid grid-2">
             ${kpis.map((k, i) => `<div class="kpi-mini">${anillo({ pct: k.avance, tam: 72, grosor: 9, color: C[k.estado.tipo] || C.azul, meta: k.meta, i, dentro: `<span style="font-weight:600;font-size:14px;color:var(--ink)">${num(k.avance)}%</span>`, etiqueta: `${k.nombre}: ${pct(k.avance, 1)}, meta ${pct(k.meta)}` })}
-              <div><div class="kpi-id">${k.id}</div><div class="n">${esc(k.nombre)}</div>${estadoChip(k.estado.tipo, k.estado.texto)}</div></div>`).join("")}
+              <div><div class="kpi-id">${k.id}${k.tipo === "real" ? ' <span style="color:var(--ink-3);font-weight:500">· real</span>' : ' <span style="color:#f7c768;font-weight:500">· ejemplo</span>'}</div><div class="n">${esc(k.nombre)}</div>${estadoChip(k.estado.tipo, k.estado.texto)}</div></div>`).join("")}
           </div>
           <div class="tags">${tagTipo(D.indicadores.tipo)}</div>
         </div>
@@ -649,6 +649,7 @@
                 <p class="kpi-what" style="margin-top:8px"><strong>Qué mide:</strong> ${esc(k.queMide)}</p>
               </div>
             </div>
+            <div class="tags" style="margin-top:0">${tagTipo(k.tipo || "ejemplo")}${k.periodo ? `<span class="tag">Año ${esc(k.periodo)}</span>` : ""}</div>
             <div class="kpi-calc">${esc(k.etiquetaNum)}: ${fmt(k, k.num)} · ${esc(k.etiquetaDen)}: ${fmt(k, k.den)}<br>Cálculo: ${esc(k.calculo)} · Fuente: ${esc(k.fuente)}</div>
           </article>`).join("")}
       </div>
