@@ -76,6 +76,14 @@ def _release(obj: dict) -> dict | None:
     return None
 
 
+def _limpiar(txt: str) -> str:
+    """El SEACE guarda las comillas como «¿»: si no hay «?», se cambian por comillas."""
+    txt = re.sub(r"\s+", " ", txt or "").strip()
+    if "¿" in txt and "?" not in txt:
+        txt = txt.replace("¿", '"')
+    return txt
+
+
 def _monto(*valores) -> float:
     for v in valores:
         try:
@@ -119,7 +127,7 @@ def a_item(rel: dict) -> dict:
         "anio": anio,
         "fecha": fecha,
         "objeto": objeto,
-        "descripcion": (t.get("description") or t.get("title") or "").strip()[:220],
+        "descripcion": _limpiar(t.get("description") or t.get("title") or "")[:220],
         "monto": round(monto, 2),
         "proveedor": "; ".join(proveedores) if proveedores else "—",
         "estado": estado,
@@ -203,7 +211,8 @@ def sincronizar(data_dir: Path, log=print) -> dict:
             continue
         vistos.add(it["id"])
         unicos.append(it)
-    return {"tipo": "real", "fuente": "OECE – datos OCDS (vía Open Contracting Partnership)", "items": unicos}
+    corte = max((it["fecha"] for it in unicos), default="")
+    return {"tipo": "real", "fuente": "OECE – datos OCDS (vía Open Contracting Partnership)", "corte": corte, "items": unicos}
 
 
 if __name__ == "__main__":

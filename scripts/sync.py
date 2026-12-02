@@ -63,7 +63,9 @@ def sync_contrataciones():
     """OECE (SEACE) en estándar OCDS, desde 2018. Ver scripts/fuente_oece.py."""
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import fuente_oece
-    guardar("contrataciones", fuente_oece.sincronizar(DATA))
+    datos = fuente_oece.sincronizar(DATA)
+    guardar("contrataciones", datos)
+    return datos.get("corte")  # fecha del proceso más reciente = fecha real de corte
 
 
 def sync_presupuesto():
@@ -115,9 +117,9 @@ def main(solo: list[str]):
         if solo and nombre not in solo:
             continue
         try:
-            fn()
+            corte = fn()
             meta["fuentes"][nombre]["tipo"] = "real"
-            meta["fuentes"][nombre]["corte"] = hoy.isoformat()
+            meta["fuentes"][nombre]["corte"] = corte if isinstance(corte, str) and corte else hoy.isoformat()
             resumen[nombre] = "ok"
         except NotImplementedError as e:
             resumen[nombre] = f"pendiente: {e}"
