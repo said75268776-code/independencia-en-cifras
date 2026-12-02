@@ -2,8 +2,10 @@ name: Actualizar datos (semanal)
 
 on:
   schedule:
+    # Lunes 06:00 hora de Perú (11:00 UTC). Cada 2 semanas no es posible solo con cron;
+    # para eso, cambiar FRECUENCIA_DIAS en sync.py y saltar semanas dentro del script.
     - cron: "0 11 * * 1"
-  workflow_dispatch: {}
+  workflow_dispatch: {}   # permite ejecutarlo a mano desde la pestaña Actions
 
 permissions:
   contents: write
@@ -18,7 +20,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4
       - run: python scripts/sync.py
-      - name: Guardar cambios
+      - name: Guardar cambios (Vercel vuelve a publicar solo)
         run: |
           git config user.name "actualizador-automatico"
           git config user.email "actions@users.noreply.github.com"

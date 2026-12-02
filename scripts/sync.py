@@ -6,7 +6,7 @@ Si una fuente falla, se CONSERVA el archivo anterior (no se borra nada) y la
 página sigue mostrando la última fecha de corte buena de esa fuente.
 
 Estado de cada fuente (ir completando y probando una por una):
-  [ ] contrataciones  OECE / SEACE – datos abiertos u OCDS (API)
+  [x] contrataciones  OECE / SEACE – OCDS por año (scripts/fuente_oece.py)
   [ ] presupuesto     MEF – Consulta Amigable (sin API: lectura de la página)
   [ ] proyectos       MEF – Invierte.pe, consulta avanzada (sin API: lectura)
   [ ] obras           Contraloría – Infobras (por revisar si permite lectura)
@@ -60,11 +60,10 @@ def ckan_buscar(texto: str, filas: int = 10):
 
 # ---------------------------------------------------------------- fuentes
 def sync_contrataciones():
-    """OECE: datos abiertos desde 2018. Salida esperada:
-    {"tipo":"real","items":[{id, anio, fecha, objeto, descripcion, monto, proveedor, estado}]}
-    TODO: fijar el endpoint (API OCDS o CSV de datos abiertos), filtrar por la entidad
-    y mapear los campos. Probar primero a mano y anotar aquí la URL exacta."""
-    raise NotImplementedError("Falta definir el endpoint del OECE")
+    """OECE (SEACE) en estándar OCDS, desde 2018. Ver scripts/fuente_oece.py."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import fuente_oece
+    guardar("contrataciones", fuente_oece.sincronizar(DATA))
 
 
 def sync_presupuesto():
