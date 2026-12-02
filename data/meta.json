@@ -28,7 +28,7 @@
    "nombre": "OECE – SEACE (datos abiertos)",
    "desde": 2018,
    "tipo": "real",
-   "corte": "2026-12-02"
+   "corte": "2026-10-01"
   },
   "indicadores": {
    "nombre": "Calculados con MEF (Consulta Amigable y Programa de Incentivos)",
