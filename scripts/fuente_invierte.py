@@ -124,10 +124,12 @@ def fase_de(fila: dict, col: dict, costo: float, dev: float) -> str:
 def obra_de(p: dict, fila: dict, hoy: str) -> dict | None:
     """Una inversión cuenta como obra si ya tiene ejecución física (avance o fechas de obra)."""
     fisico = _num(fila.get("AVANCE_FISICO"))
-    ini = _fecha(fila.get("FEC_INI_EJEC_FISICA")) or _fecha(fila.get("FEC_INI_EJECUCION"))
-    fin = _fecha(fila.get("FEC_FIN_EJEC_FISICA")) or _fecha(fila.get("FEC_FIN_EJECUCION"))
-    if not (fisico > 0 or _si(fila.get("TIENE_AVAN_FISICO")) or ini):
+    ini_fis = _fecha(fila.get("FEC_INI_EJEC_FISICA"))
+    # Solo cuenta como obra si hay evidencia de ejecución FÍSICA (no basta la fecha financiera)
+    if p["fase"] == "Formulación y evaluación" or not (fisico > 0 or _si(fila.get("TIENE_AVAN_FISICO")) or ini_fis):
         return None
+    ini = ini_fis or _fecha(fila.get("FEC_INI_EJECUCION"))
+    fin = _fecha(fila.get("FEC_FIN_EJEC_FISICA")) or _fecha(fila.get("FEC_FIN_EJECUCION"))
     if p["fase"] == "Funcionamiento" or fisico >= 100:
         estado = "Culminada"
     elif fin and fin < hoy:
