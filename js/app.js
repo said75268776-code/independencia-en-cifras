@@ -138,7 +138,8 @@
   }
 
   /* ---------- tarjeta de cifra con ícono en anillo ---------- */
-  function cifra({ label, valor, nota = "", icono, p = 100, color = C.verde, i = 0 }) {
+  function cifra({ label, valor, nota = "", icono, p = 100, color = C.verde, i = 0, ejemplo = false }) {
+    if (ejemplo) nota += ` <span style="color:#f7c768">· ejemplo</span>`;
     return `<div class="card"><div class="stat">${anillo({ pct: p, color, tam: 56, grosor: 7, dentro: ico(icono), i, etiqueta: label })}
       <div><div class="stat-label">${label}</div><div class="stat-value">${valor}</div>${nota ? `<div class="stat-note">${nota}</div>` : ""}</div></div></div>`;
   }
@@ -321,8 +322,8 @@
       <div class="grid grid-4 section">
         ${cifra({ label: `Presupuesto ${ultimo}`, valor: solesCorto(a.pim), nota: "Presupuesto actual (PIM)", icono: "billetera", p: 100, color: C.verde, i: 0 })}
         ${cifra({ label: "Ya gastado", valor: solesCorto(a.devengado), nota: `${pct(avance)} del presupuesto`, icono: "monedas", p: avance, color: C.morado, i: 1 })}
-        ${cifra({ label: "Proyectos en ejecución", valor: num(enEjec), nota: `de ${num(proy.length)} registrados`, icono: "carpeta", p: (enEjec / proy.length) * 100, color: C.verde, i: 2 })}
-        ${cifra({ label: "Obras paralizadas", valor: num(paral.length), nota: paral.length ? `Suman ${solesCorto(sum(paral, (o) => o.monto))}` : "Ninguna", icono: "pausa", p: (paral.length / obras.length) * 100, color: C.crit, i: 3 })}
+        ${cifra({ label: "Proyectos en ejecución", valor: num(enEjec), nota: `de ${num(proy.length)} registrados`, icono: "carpeta", p: (enEjec / proy.length) * 100, color: C.verde, i: 2, ejemplo: D.proyectos.tipo !== "real" })}
+        ${cifra({ label: "Obras paralizadas", valor: num(paral.length), nota: paral.length ? `Suman ${solesCorto(sum(paral, (o) => o.monto))}` : "Ninguna", icono: "pausa", p: (paral.length / obras.length) * 100, color: C.crit, i: 3, ejemplo: D.obras.tipo !== "real" })}
       </div>
 
       <div class="grid grid-2 section">
@@ -355,7 +356,11 @@
     const a = P.anios[stPres.anio], avance = (a.devengado / a.pim) * 100;
     const enCurso = stPres.anio === ANIO_ACTUAL, porGastar = a.pim - a.devengado;
     let acum = 0;
-    const meses = a.meses.map((v, i) => ({ etiqueta: MESES[i], etiquetaLarga: MESES_LARGOS[i] + " " + stPres.anio, valor: v, extra: `Acumulado: ${solesCorto((acum += v))}`, destacar: i === a.meses.length - 1 }));
+    const mesEnCurso = enCurso && a.meses.length === new Date().getMonth() + 1;
+    const meses = a.meses.map((v, i) => {
+      const enCursoMes = mesEnCurso && i === a.meses.length - 1;
+      return { etiqueta: MESES[i], etiquetaLarga: MESES_LARGOS[i] + " " + stPres.anio + (enCursoMes ? " (mes en curso)" : ""), valor: v, extra: `Acumulado: ${solesCorto((acum += v))}`, destacar: mesEnCurso ? i === a.meses.length - 2 : i === a.meses.length - 1 };
+    });
     const gen = [...a.porGenerica].sort((x, y) => y.pim - x.pim);
     const [d, h] = rangoEfectivo("presupuesto", stPres);
     const hist = anios.filter((x) => x >= d && x <= h).sort().map((x) => ({ etiqueta: String(x), valor: P.anios[x].pim, destacar: x === stPres.anio, extra: `Gastado: ${pct((P.anios[x].devengado / P.anios[x].pim) * 100)}` }));
@@ -384,7 +389,7 @@
       <div class="grid grid-2 section">
         <div class="card card-purple">
           <h2>${ico("tendencia")} Gasto de cada mes</h2>
-          <p class="sub">Monto devengado por mes en ${stPres.anio}. Pasa el cursor o toca un punto.</p>
+          <p class="sub">Monto devengado por mes en ${stPres.anio}.${mesEnCurso ? ` ${MESES_LARGOS[a.meses.length - 1][0].toUpperCase() + MESES_LARGOS[a.meses.length - 1].slice(1)} recién empieza, por eso su monto es bajo.` : ""} Pasa el cursor o toca un punto.</p>
           ${grafico({ tipo: "area", datos: meses, formato: soles, formatoEje: solesCorto, colEtiqueta: "Mes", colValor: "Gastado", aria: "Gasto mensual " + stPres.anio, ejeAncho: 66 })}
         </div>
         <div class="card">
