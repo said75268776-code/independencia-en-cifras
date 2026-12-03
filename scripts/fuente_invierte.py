@@ -72,6 +72,30 @@ def _anio(texto: str) -> int | None:
     return int(m.group(0)) if m else None
 
 
+def _fecha(texto: str) -> str:
+    """Devuelve AAAA-MM-DD a partir de 2026-03-15, 15/03/2026 o 20260315 (y con hora)."""
+    t = str(texto or "").strip()
+    m = re.search(r"((?:19|20)\d{2})[-/](\d{1,2})[-/](\d{1,2})", t)
+    if m:
+        return f"{m.group(1)}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+    m = re.search(r"(\d{1,2})[-/](\d{1,2})[-/]((?:19|20)\d{2})", t)
+    if m:
+        return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
+    m = re.fullmatch(r"((?:19|20)\d{2})(\d{2})(\d{2})", t)
+    if m:
+        return f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+    return ""
+
+
+def _si(v) -> bool:
+    return _norm(v) in ("SI", "S", "1", "TRUE", "X", "Y", "YES")
+
+
+EXTRAS = ["DEV_ANIO_ACTUAL", "AVANCE_FISICO", "INFORME_CIERRE", "TIENE_F9", "EXPEDIENTE_TECNICO", "TIENE_F8",
+          "TIENE_AVAN_FISICO", "FEC_INI_EJEC_FISICA", "FEC_FIN_EJEC_FISICA", "FEC_INI_EJECUCION", "FEC_FIN_EJECUCION",
+          "NUM_HABITANTES_BENEF", "PIM_ANIO_ACTUAL", "DES_MODALIDAD", "PRIMER_DEVENGADO"]
+
+
 def _funcion_bonita(f: str) -> str:
     f = _norm(f).capitalize()
     for a, b in [("Educacion", "Educación"), ("Proteccion", "Protección"), ("Prevision", "Previsión"),
@@ -83,15 +107,42 @@ def _funcion_bonita(f: str) -> str:
 
 
 def fase_de(fila: dict, col: dict, costo: float, dev: float) -> str:
-    """Traduce los datos del MEF a las 3 fases que entiende la página."""
+    """Traduce los datos del MEF a las 3 fases que entiende la página.
+    Terminada: tiene informe de cierre (Formato 9), avance físico 100 % o gastó ≥ 95 % del costo.
+    En ejecución: ya tiene gasto, expediente técnico o Formato 8.
+    En formulación: viable/aprobada pero sin gasto ni expediente."""
     txt = " ".join(_norm(fila.get(col[k]) or "") for k in ("fase", "estado", "situacion") if col.get(k))
-    if "CERRAD" in txt or "FUNCIONAMIENTO" in txt or "CULMINAD" in txt or "TERMINAD" in txt:
+    fisico = _num(fila.get("AVANCE_FISICO"))
+    if ("CERRAD" in txt or _si(fila.get("INFORME_CIERRE")) or _si(fila.get("TIENE_F9")) or fisico >= 100
+            or (costo and dev / costo >= 0.95)):
         return "Funcionamiento"
-    if "EJECUCION" in txt or (dev > 0 and costo and dev / costo < 0.95):
+    if dev > 0 or _si(fila.get("EXPEDIENTE_TECNICO")) or _si(fila.get("TIENE_F8")) or "EJECUCION" in txt:
         return "Ejecución"
-    if dev > 0 and costo and dev / costo >= 0.95:
-        return "Funcionamiento"
     return "Formulación y evaluación"
+
+
+def obra_de(p: dict, fila: dict, hoy: str) -> dict | None:
+    """Una inversión cuenta como obra si ya tiene ejecución física (avance o fechas de obra)."""
+    fisico = _num(fila.get("AVANCE_FISICO"))
+    ini = _fecha(fila.get("FEC_INI_EJEC_FISICA")) or _fecha(fila.get("FEC_INI_EJECUCION"))
+    fin = _fecha(fila.get("FEC_FIN_EJEC_FISICA")) or _fecha(fila.get("FEC_FIN_EJECUCION"))
+    if not (fisico > 0 or _si(fila.get("TIENE_AVAN_FISICO")) or ini):
+        return None
+    if p["fase"] == "Funcionamiento" or fisico >= 100:
+        estado = "Culminada"
+    elif fin and fin < hoy:
+        estado = "Plazo vencido"
+    else:
+        estado = "En ejecución"
+    return {
+        "codigo": p["cui"], "cui": p["cui"], "nombre": p["nombre"],
+        "anio": int(ini[:4]) if ini else p["anio"],
+        "estado": estado,
+        "modalidad": (re.sub(r"\s+", " ", str(fila.get("DES_MODALIDAD") or "")).strip().capitalize()
+                      .replace("Administracion", "Administración").replace("ejecucion", "ejecución")) or "—",
+        "monto": p["costo"], "avanceFisico": round(min(100.0, fisico), 1),
+        "inicio": ini, "fin": fin,
+    }
 
 
 def es_independencia(fila: dict, col: dict) -> bool:
@@ -114,7 +165,13 @@ def leer_lineas(lineas, log=print) -> dict:
     if not col["entidad"] or not col["cui"]:
         raise RuntimeError("No se encontraron las columnas de entidad o código único; revisar la cabecera en el log")
 
-    items, entidades, valores_estado, descartados = [], Counter(), Counter(), Counter()
+    from datetime import date
+    hoy = date.today().isoformat()
+    faltan = [c for c in EXTRAS if c not in cabecera]
+    if faltan:
+        log(f"  aviso: no están las columnas {faltan}")
+    items, obras, entidades, valores_estado, descartados = [], [], Counter(), Counter(), Counter()
+    banderas = Counter()
     for linea in it:
         if "INDEPENDENCIA" not in linea.upper():
             continue
@@ -130,12 +187,14 @@ def leer_lineas(lineas, log=print) -> dict:
             descartados["desactivada/anulada"] += 1
             continue
         costo = _num(fila.get(col["costo"])) if col.get("costo") else 0.0
-        dev = _num(fila.get(col["devengado"])) if col.get("devengado") else 0.0
+        dev = (_num(fila.get(col["devengado"])) if col.get("devengado") else 0.0) + _num(fila.get("DEV_ANIO_ACTUAL"))
+        for c in ("EXPEDIENTE_TECNICO", "INFORME_CIERRE", "TIENE_F9", "TIENE_AVAN_FISICO"):
+            banderas[f"{c}={_norm(fila.get(c))}"] += 1
         anio = _anio(fila.get(col["fecha"])) if col.get("fecha") else None
         if not anio:
             descartados["sin fecha"] += 1
             continue
-        items.append({
+        p = {
             "cui": str(fila.get(col["cui"], "")).strip(),
             "nombre": re.sub(r"\s+", " ", str(fila.get(col["nombre"], "") if col.get("nombre") else "")).strip()[:300],
             "funcion": _funcion_bonita(fila.get(col["funcion"])) if col.get("funcion") else "Sin función",
@@ -145,7 +204,13 @@ def leer_lineas(lineas, log=print) -> dict:
             "devengadoAcum": round(dev, 2),
             "avanceFinanciero": round(min(100.0, dev / costo * 100), 1) if costo else 0.0,
             "tipo": _norm(fila.get(col["tipo"])).capitalize() if col.get("tipo") else "",
-        })
+            "devengadoAnio": round(_num(fila.get("DEV_ANIO_ACTUAL")), 2),
+            "beneficiarios": int(_num(fila.get("NUM_HABITANTES_BENEF"))),
+        }
+        items.append(p)
+        o = obra_de(p, fila, hoy)
+        if o:
+            obras.append(o)
 
     log("  Entidades con 'INDEPENDENCIA' (nombre, ¿se tomó?):")
     for (n, ok), c in entidades.most_common(15):
@@ -153,9 +218,10 @@ def leer_lineas(lineas, log=print) -> dict:
     log("  Estados encontrados en las inversiones tomadas:")
     for v, c in valores_estado.most_common(20):
         log(f"    {c:5d}  {v}")
+    log("  Valores de banderas: " + ", ".join(f"{k} ({v})" for k, v in sorted(banderas.items())))
     if descartados:
         log(f"  Descartadas: {dict(descartados)}")
-    return {"items": items}
+    return {"items": items, "obras": obras}
 
 
 def sincronizar(data_dir: Path, log=print) -> dict:
@@ -174,8 +240,12 @@ def sincronizar(data_dir: Path, log=print) -> dict:
         if it["cui"] not in por_cui or it["costo"] > por_cui[it["cui"]]["costo"]:
             por_cui[it["cui"]] = it
     items = sorted(por_cui.values(), key=lambda x: (x["anio"], x["costo"]), reverse=True)
+    obras = {o["cui"]: o for o in res["obras"] if o["cui"] in por_cui}
+    obras = sorted(obras.values(), key=lambda x: (x["anio"], x["monto"]), reverse=True)
     log(f"  {len(items)} inversiones de Independencia (Huaraz); fases: {dict(Counter(i['fase'] for i in items))}")
-    return {"tipo": "real", "fuente": "MEF – Banco de Inversiones (datos abiertos)", "items": items}
+    log(f"  {len(obras)} con ejecución física (obras); estados: {dict(Counter(o['estado'] for o in obras))}")
+    return {"tipo": "real", "fuente": "MEF – Banco de Inversiones (datos abiertos)", "items": items,
+            "obras": {"tipo": "real", "fuente": "MEF – Banco de Inversiones (avance físico)", "items": obras}}
 
 
 if __name__ == "__main__":

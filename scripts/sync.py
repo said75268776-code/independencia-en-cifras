@@ -9,7 +9,7 @@ Estado de cada fuente (ir completando y probando una por una):
   [x] contrataciones  OECE / SEACE – OCDS por año (scripts/fuente_oece.py)
   [x] presupuesto     MEF – Consulta Amigable, CSV de datos abiertos (scripts/fuente_mef.py)
   [x] proyectos       MEF – Banco de Inversiones, CSV de datos abiertos (scripts/fuente_invierte.py)
-  [ ] obras           Contraloría – Infobras (por revisar si permite lectura)
+  [x] obras           MEF – Banco de Inversiones: avance físico y plazos (Infobras solo como enlace)
   [~] indicadores     KPI-01 real (presupuesto); KPI-02/03/04 pendientes (Programa de Incentivos)
 
 Uso local:  python scripts/sync.py            (todas las fuentes)
@@ -81,13 +81,21 @@ def sync_proyectos():
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import fuente_invierte
     datos = fuente_invierte.sincronizar(DATA)
+    obras = datos.pop("obras")
     guardar("proyectos", datos)
+    if obras["items"]:
+        guardar("obras", obras)
+        RESULTADOS_EXTRA["obras"] = {"tipo": "real", "nombre": "MEF – Banco de Inversiones (avance físico)",
+                                     "desde": min(o["anio"] for o in obras["items"])}
     return {"desde": min(i["anio"] for i in datos["items"])}
 
 
 def sync_obras():
-    """Infobras. Salida: {"tipo":"real","items":[{codigo,cui,nombre,anio,estado,modalidad,monto,avanceFisico,ultimoRegistro}]}"""
-    raise NotImplementedError("Falta revisar si Infobras permite lectura automática")
+    """Las obras salen del mismo archivo del Banco de Inversiones (ver sync_proyectos).
+    Infobras no tiene datos abiertos descargables: queda como enlace en "Verifícalo"."""
+    if "obras" in RESULTADOS_EXTRA:
+        return RESULTADOS_EXTRA["obras"]
+    raise NotImplementedError("Las obras se generan junto con proyectos")
 
 
 def sync_indicadores():
@@ -108,6 +116,8 @@ def sync_indicadores():
     guardar("indicadores", ind)
     return {"tipo": ind["tipo"]}
 
+
+RESULTADOS_EXTRA: dict = {}
 
 FUENTES = {
     "contrataciones": sync_contrataciones,

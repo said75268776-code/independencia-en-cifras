@@ -102,7 +102,7 @@
   function fuente(clave) {
     const f = D.meta?.fuentes?.[clave];
     if (!f) return "";
-    const enlace = ENLACES.find((e) => e.clave === clave);
+    const enlace = ENLACES.find((e) => e.clave === (clave === "obras" && f.tipo === "real" ? "proyectos" : clave));
     return `<div class="fuente-line">Fuente: ${enlace ? `<a href="${enlace.url}" target="_blank" rel="noopener">${esc(f.nombre)}</a>` : esc(f.nombre)} · datos al ${fechaCorta(f.corte)} · disponible desde ${f.desde}</div>`;
   }
   const pie = () => `<p class="foot">Demo académica elaborada en prácticas preprofesionales (UNASAM · DITT). No es un sitio oficial ni representa a la Municipalidad Distrital de Independencia. Toda la información proviene de portales públicos del Estado peruano; revisa siempre la fuente oficial en <a href="#verificalo">Verifícalo tú mismo</a>.</p>`;
@@ -284,7 +284,7 @@
     const avance = (a.devengado / a.pim) * 100;
     const proy = D.proyectos.items, obras = D.obras.items, cont = D.contrataciones.items;
     const enEjec = proy.filter((p) => p.fase === "Ejecución").length;
-    const paral = obras.filter((o) => o.estado === "Paralizada");
+    const paral = obras.filter((o) => estadoObra(o) === "Plazo vencido");
     const contAnio = cont.filter((c) => c.anio === ultimo && (c.estado === "Contratado" || c.estado === "Adjudicado"));
     const kpis = D.indicadores.items.map(kpiCalculo);
     const hist = aniosP.filter((x) => x >= ultimo - 8).sort().map((x) => {
@@ -323,7 +323,7 @@
         ${cifra({ label: `Presupuesto ${ultimo}`, valor: solesCorto(a.pim), nota: "Presupuesto actual (PIM)", icono: "billetera", p: 100, color: C.verde, i: 0 })}
         ${cifra({ label: "Ya gastado", valor: solesCorto(a.devengado), nota: `${pct(avance)} del presupuesto`, icono: "monedas", p: avance, color: C.morado, i: 1 })}
         ${cifra({ label: "Proyectos en ejecución", valor: num(enEjec), nota: `de ${num(proy.length)} registrados`, icono: "carpeta", p: (enEjec / proy.length) * 100, color: C.verde, i: 2, ejemplo: D.proyectos.tipo !== "real" })}
-        ${cifra({ label: "Obras paralizadas", valor: num(paral.length), nota: paral.length ? `Suman ${solesCorto(sum(paral, (o) => o.monto))}` : "Ninguna", icono: "pausa", p: (paral.length / obras.length) * 100, color: C.crit, i: 3, ejemplo: D.obras.tipo !== "real" })}
+        ${cifra({ label: "Obras con plazo vencido", valor: num(paral.length), nota: paral.length ? `Suman ${solesCorto(sum(paral, (o) => o.monto))}` : "Ninguna", icono: "reloj", p: (paral.length / obras.length) * 100, color: C.crit, i: 3, ejemplo: D.obras.tipo !== "real" })}
       </div>
 
       <div class="grid grid-2 section">
@@ -489,22 +489,24 @@
   const stObras = { desde: 2017, hasta: ANIO_ACTUAL, estado: "", q: "", ver: 10 };
   const ESTADOS_OBRA = [
     { n: "En ejecución", color: C.azul, est: "neutral", ic: "obra" },
-    { n: "Paralizada", color: C.crit, est: "crit", ic: "pausa" },
-    { n: "Finalizada", color: C.verde, est: "ok", ic: "check" },
+    { n: "Plazo vencido", color: C.crit, est: "crit", ic: "reloj" },
+    { n: "Culminada", color: C.verde, est: "ok", ic: "check" },
   ];
+  // compatibilidad con los datos de ejemplo antiguos
+  const ESTADO_ALIAS = { Paralizada: "Plazo vencido", Finalizada: "Culminada" };
+  const estadoObra = (o) => ESTADO_ALIAS[o.estado] || o.estado;
   function vObras() {
     const [d, h] = rangoEfectivo("obras", stObras);
-    const corte = D.meta.fuentes.obras.corte;
-    const enRango = D.obras.items.filter((o) => o.anio >= d && o.anio <= h);
+    const enRango = D.obras.items.map((o) => ({ ...o, estado: estadoObra(o) })).filter((o) => o.anio >= d && o.anio <= h);
     const lista = enRango.filter((o) => !stObras.estado || o.estado === stObras.estado)
       .filter((o) => !stObras.q || norm(o.nombre + " " + o.codigo).includes(norm(stObras.q)))
-      .sort((a, b) => (b.estado === "Paralizada") - (a.estado === "Paralizada") || b.anio - a.anio);
+      .sort((a, b) => (b.estado === "Plazo vencido") - (a.estado === "Plazo vencido") || b.anio - a.anio);
     const de = (e) => enRango.filter((o) => o.estado === e);
-    const paral = de("Paralizada");
+    const paral = de("Plazo vencido");
     const fisicoProm = enRango.length ? sum(enRango, (o) => o.avanceFisico) / enRango.length : 0;
 
     return `
-      ${encabezado("Obras", "Las obras que la municipalidad reporta a la Contraloría en Infobras: cuánto avanzaron y cuáles están paralizadas.")}
+      ${encabezado("Obras", "Las inversiones que ya se están construyendo: cuánto avanzaron físicamente y cuáles pasaron su fecha de término sin terminar.")}
       <div class="filters">
         ${filtroAnios(stObras)}
         <div class="field">Estado<div class="seg" role="group" aria-label="Filtrar por estado">
@@ -523,7 +525,7 @@
         <div class="card ${paral.length ? "card-alert" : ""}">
           <div class="hero">
             ${anillo({ pct: fisicoProm, tam: 130, grosor: 10, color: C.morado, dentro: `<span class="big">${pct(fisicoProm)}</span><span class="small">avance físico<br>promedio</span>` })}
-            <div><p class="plain">${paral.length ? `Hay <b class="r">${paral.length} obra(s) paralizada(s)</b> en este periodo, por <b class="r">S/ ${millones(sum(paral, (o) => o.monto))}</b>. Aparecen primero en la lista.` : "No hay obras paralizadas en este periodo."}</p>
+            <div><p class="plain">${paral.length ? `Hay <b class="r">${paral.length} obra(s) con plazo vencido</b>: su fecha de término ya pasó y no llegan al 100 %. Suman <b class="r">S/ ${millones(sum(paral, (o) => o.monto))}</b> y aparecen primero en la lista.` : "No hay obras con plazo vencido en este periodo."}</p>
             <div class="tags">${tagTipo(D.obras.tipo)}</div></div>
           </div>
         </div>
@@ -534,13 +536,14 @@
         <p class="sub">La barra muestra el avance físico: cuánto de la obra está construido.</p>
         <div class="list">
           ${lista.slice(0, stObras.ver).map((o) => {
-            const e = ESTADOS_OBRA.find((x) => x.n === o.estado), dias = diasEntre(o.ultimoRegistro, corte);
+            const e = ESTADOS_OBRA.find((x) => x.n === o.estado) || ESTADOS_OBRA[0];
+            const dias = o.fin ? diasEntre(o.fin, hoyISO()) : 0;
             return `<div class="item">
               <span class="item-ico" style="color:${e.color};border-color:${e.color}55">${ico(e.ic)}</span>
               <div><div class="item-title">${esc(o.nombre)}</div>
-                <div class="item-meta"><span>${esc(o.codigo)}</span><span>${esc(o.modalidad)}</span><span>Inicio ${o.anio}</span><span>Último reporte: ${fechaCorta(o.ultimoRegistro)}${o.estado !== "Finalizada" && dias > 90 ? ` · <span class="aviso">sin reportar hace ${dias} días</span>` : ""}</span></div></div>
+                <div class="item-meta"><span>CUI ${esc(o.cui || o.codigo)}</span><span>${esc(o.modalidad)}</span>${o.inicio ? `<span>Inicio ${fechaCorta(o.inicio)}</span>` : `<span>Inicio ${o.anio}</span>`}${o.fin ? `<span>Fin previsto ${fechaCorta(o.fin)}${o.estado === "Plazo vencido" && dias > 0 ? ` · <span class="aviso">vencido hace ${num(dias)} días</span>` : ""}</span>` : ""}</div></div>
               <div class="item-side"><div class="big">${solesCorto(o.monto)}</div>${estadoChip(e.est, o.estado)}</div>
-              <div class="prog-row"><div class="prog-track"><div class="prog-fill ${o.estado === "En ejecución" ? "p" : ""}" style="width:${o.avanceFisico}%;${o.estado === "Paralizada" ? "background:var(--crit);box-shadow:none" : ""}"></div></div><span>${pct(o.avanceFisico)}</span></div>
+              <div class="prog-row"><div class="prog-track"><div class="prog-fill ${o.estado === "En ejecución" ? "p" : ""}" style="width:${o.avanceFisico}%;${o.estado === "Plazo vencido" ? "background:var(--crit);box-shadow:none" : ""}"></div></div><span>${pct(o.avanceFisico)}</span></div>
             </div>`;
           }).join("") || '<p class="empty">No hay obras con esos filtros.</p>'}
         </div>
@@ -671,7 +674,7 @@
   const ENLACES = [
     { clave: "presupuesto", ic: "billetera", nombre: "Consulta Amigable (MEF)", url: "https://www.mef.gob.pe/es/seguimiento-de-la-ejecucion-presupuestal-consulta-amigable", que: "Presupuesto y gasto de todas las entidades públicas, actualizado a diario.", ruta: ["Consulta de ejecución del gasto", "Nivel de gobierno: Gobiernos locales", "Áncash → Huaraz → M.D. de Independencia"] },
     { clave: "proyectos", ic: "carpeta", nombre: "Invierte.pe – Consulta de inversiones (MEF)", url: "https://www.gob.pe/917-consultar-las-inversiones-registradas-por-entidades-publicas", que: "Todos los proyectos de inversión, con su costo, fase y avance.", ruta: ["Consulta avanzada de inversiones", "Ubicación: Áncash → Huaraz → Independencia", "Filtra por año o estado"] },
-    { clave: "obras", ic: "obra", nombre: "Infobras (Contraloría)", url: "https://infobras.contraloria.gob.pe/", que: "Ficha de cada obra pública: avance físico, fotos, residente y supervisor.", ruta: ["Buscar obras", "Áncash, Huaraz, Independencia"] },
+    { clave: "obras", ic: "obra", nombre: "Infobras (Contraloría)", url: "https://infobras.contraloria.gob.pe/", que: "Ficha de cada obra pública con fotos, residente, supervisor y si está paralizada. Aquí las obras salen del MEF; en Infobras puedes ver el detalle.", ruta: ["Buscar obras", "Áncash, Huaraz, Independencia"] },
     { clave: "contrataciones", ic: "contrato", nombre: "Datos abiertos del OECE (SEACE)", url: "https://www.gob.pe/14272-acceder-al-portal-de-datos-abiertos-del-oece", que: "Contrataciones públicas desde 2018, descargables.", ruta: ["Portal de datos abiertos", "Entidad: Municipalidad Distrital de Independencia - Huaraz"] },
     { clave: "indicadores", ic: "medidor", nombre: "Programa de Incentivos (MEF)", url: "https://www.mef.gob.pe/es/incentivos-para-gobiernos-locales-y-regionales/programa-de-incentivos-a-la-mejora-de-la-gestion-municipal?id=3489", que: "Compromisos del año y resultados de cada municipalidad.", ruta: ["Comunicados y resultados", "Busca la municipalidad en los anexos"] },
     { clave: "datosabiertos", ic: "enlace", nombre: "Plataforma Nacional de Datos Abiertos", url: "https://www.datosabiertos.gob.pe/", que: "Conjuntos de datos del Estado en CSV (MEF, OECE y otros).", ruta: ["Busca por tema o institución", "Descarga el CSV"] },
@@ -703,7 +706,8 @@
     ["Fase de funcionamiento", "El proyecto terminó y el servicio ya está en uso."],
     ["Expediente técnico", "El documento con los planos, costos y especificaciones para construir una obra."],
     ["Avance físico", "Qué porcentaje de la obra está construido. Es distinto del avance financiero (cuánto dinero se gastó)."],
-    ["Obra paralizada", "Una obra que dejó de avanzar, por ejemplo por problemas con el contratista, falta de presupuesto o arbitrajes."],
+    ["Plazo vencido", "Obra cuya fecha prevista de término ya pasó y todavía no llega al 100 % de avance físico. Puede estar atrasada o paralizada; el detalle está en Infobras."],
+    ["Obra paralizada", "Una obra que dejó de avanzar, por ejemplo por problemas con el contratista, falta de presupuesto o arbitrajes. La Contraloría lo reporta en Infobras."],
     ["Infobras", "Sistema de la Contraloría donde las entidades deben reportar el avance de sus obras."],
     ["SEACE / OECE", "El SEACE es el sistema donde se registran las compras del Estado. Lo administra el OECE (antes OSCE)."],
     ["Proceso desierto", "Un proceso de compra en el que nadie se presentó o ninguna oferta cumplió; hay que convocarlo de nuevo."],
@@ -823,6 +827,10 @@
     const faltan = ARCHIVOS.filter((n) => !D[n]);
     if (faltan.length) { vista.innerHTML = `<p class="empty">No se pudieron cargar los datos (${faltan.join(", ")}). Si abriste el archivo directamente, usa un servidor local: <code>python -m http.server</code>.</p>`; return; }
     pieLateral();
+    // que el filtro "Desde" empiece en el primer año que tiene cada fuente (sin aviso innecesario)
+    stProy.desde = Math.max(stProy.desde, desdeDe("proyectos"));
+    stObras.desde = Math.max(stObras.desde, desdeDe("obras"));
+    stCont.desde = Math.max(stCont.desde, desdeDe("contrataciones"));
     setTimeout(() => render({ animar: true }), document.getElementById("splash") ? 1500 : 0);
   });
 })();
