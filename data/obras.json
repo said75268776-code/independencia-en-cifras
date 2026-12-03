@@ -3,366 +3,6 @@
  "fuente": "MEF – Banco de Inversiones (avance físico)",
  "items": [
   {
-   "codigo": "2697363",
-   "cui": "2697363",
-   "nombre": "REPARACION DE COLECTOR PRIMARIO Y COLECTOR SECUNDARIO RENOVACION DE BUZON Y PASE AEREO EN TRES SISTEMA DE DISPOSICION SANITARIA DE EXCRETAS DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2029,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 649317.11,
-   "avanceFisico": 0.0,
-   "inicio": "2029-01-19",
-   "fin": "2030-05-31"
-  },
-  {
-   "codigo": "2535665",
-   "cui": "2535665",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DE SERVICIO DE RIEGO PARCELARIO DEL SISTEMA DE RIEGO TECNIFICADO EN LOS SECTORES DE PARIACO, CHONTAYOC Y CHICNEY DEL CENTRO POBLADO DE CHONTAYOC, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2028,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 5964001.82,
-   "avanceFisico": 0.0,
-   "inicio": "2028-01-05",
-   "fin": "2030-08-21"
-  },
-  {
-   "codigo": "2674794",
-   "cui": "2674794",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS OPERATIVOS O MISIONALES INSTITUCIONALES EN EL PALACIO MUNICIPAL DEL DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 44845330.83,
-   "avanceFisico": 0.0,
-   "inicio": "2027-02-01",
-   "fin": "2032-08-01"
-  },
-  {
-   "codigo": "2724527",
-   "cui": "2724527",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE LIMPIEZA PUBLICA EN EL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - obras por impuestos",
-   "monto": 40773579.95,
-   "avanceFisico": 0.0,
-   "inicio": "2027-01-01",
-   "fin": "2032-02-01"
-  },
-  {
-   "codigo": "2671796",
-   "cui": "2671796",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE EDUCACION PRIMARIA Y SERVICIO DE EDUCACIÓN SECUNDARIA EN I.E. 86029 ROSA MARIA RAMIREZ ARIAS DE CENTRO POBLADO HUANCHAC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 15012101.28,
-   "avanceFisico": 0.0,
-   "inicio": "2027-01-01",
-   "fin": "2030-07-01"
-  },
-  {
-   "codigo": "2321673",
-   "cui": "2321673",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL EN LA URBANIZACIÓN SIERRA HERMOSA, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 7502737.17,
-   "avanceFisico": 0.0,
-   "inicio": "2027-06-16",
-   "fin": "2028-05-17"
-  },
-  {
-   "codigo": "2688261",
-   "cui": "2688261",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL SECTOR DE JUPERURI EN EL CASERÍO EL MILAGRO DEL C.P. DE ATIPAYÁN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL ",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 5292623.0,
-   "avanceFisico": 0.0,
-   "inicio": "2027-03-01",
-   "fin": "2029-06-01"
-  },
-  {
-   "codigo": "2352045",
-   "cui": "2352045",
-   "nombre": "MEJORAMIENTO Y AMPLIACIÓN DEL SERVICIO DE AGUA Y DESAGÜE EN EL ASENTAMIENTO HUMANO NUEVO PROGRESO DEL CENTRO POBLADO DE CHAVÍN, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
-   "anio": 2027,
-   "estado": "Culminada",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 5129523.47,
-   "avanceFisico": 100.0,
-   "inicio": "2027-05-06",
-   "fin": "2030-05-08"
-  },
-  {
-   "codigo": "2712986",
-   "cui": "2712986",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LA VÍA LOCAL AV. PANORÁMICA DESDE LA INTERSECCIÓN CL. RATAQUENUA (URBANIZACIÓN EL MIRADOR) HASTA EL CRUCE JR. MEXICO DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - obras por impuestos",
-   "monto": 4431321.66,
-   "avanceFisico": 0.0,
-   "inicio": "2027-01-01",
-   "fin": "2032-08-01"
-  },
-  {
-   "codigo": "2671339",
-   "cui": "2671339",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL SISTEMA DE SANEAMIENTO BASICO DE LOS SECTORES CONCHIPUCRO Y SHECTA DEL CASERIO DE SHECTA DE CENTRO POBLADO JATUN PONGOR DISTRITO DE INDEPENDENCIA DE",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración directa,administración indirecta - por contrata",
-   "monto": 4427413.0,
-   "avanceFisico": 0.0,
-   "inicio": "2027-01-04",
-   "fin": "2030-09-13"
-  },
-  {
-   "codigo": "2650356",
-   "cui": "2650356",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN EL JR SANTO TOMAS,PJES SAN MARTIN, ADONIS,SR DE LOS MILAGROS,JR SANTA CATALINA,PJE CAMINO REAL, JR SAN ANTONIO Y PJES ALPAMAYO,CARMELITA,SANTA ROSA,SAN ANTONIO Y MARIANO DEL SECT SANTA ISABEL-ANTAOCO, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DE",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 4282424.24,
-   "avanceFisico": 0.0,
-   "inicio": "2027-02-01",
-   "fin": "2029-05-01"
-  },
-  {
-   "codigo": "2531404",
-   "cui": "2531404",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE RIEGO TECNIFICADO EN LOS SECTORES DE HUECHO CUTA - TINAJA RURI Y EL CASERIO DE SAN ANTONIO DEL CENTRO POBLADO DE MARCAC, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración directa,administración indirecta - asociación pública privada (app),administración indirecta - por contrata",
-   "monto": 3618301.26,
-   "avanceFisico": 0.0,
-   "inicio": "2027-01-22",
-   "fin": "2028-12-21"
-  },
-  {
-   "codigo": "2481733",
-   "cui": "2481733",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS EDUCATIVOS DE LA I.E. Nº 86040 SUIZA PERUANA DEL BARRIO VICHAY DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2969850.76,
-   "avanceFisico": 0.0,
-   "inicio": "2027-04-08",
-   "fin": "2027-11-18"
-  },
-  {
-   "codigo": "2662207",
-   "cui": "2662207",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL CASERIO DE MATARAPAMPA DEL CENTRO POBLADO DE SANTA ROSA DE CANSHAN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2908096.56,
-   "avanceFisico": 0.0,
-   "inicio": "2027-02-01",
-   "fin": "2030-04-01"
-  },
-  {
-   "codigo": "2715601",
-   "cui": "2715601",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LA AV. BUENOS AIRES DEL SECTOR NUEVO AMANECER EN EL CENTRO POBLADO HUANCHAC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2048555.66,
-   "avanceFisico": 0.0,
-   "inicio": "2027-01-01",
-   "fin": "2028-05-01"
-  },
-  {
-   "codigo": "2586295",
-   "cui": "2586295",
-   "nombre": "ADQUISICION DE UNIDADES BÁSICAS DE SANEAMIENTO (UBS) EN EL(LA) EL SECTOR DE SHINUACANCHA , CENTRO POBLADO DE LLUPA DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1861212.97,
-   "avanceFisico": 0.0,
-   "inicio": "2027-06-10",
-   "fin": "2028-05-10"
-  },
-  {
-   "codigo": "2694366",
-   "cui": "2694366",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) CAMINO VECINAL AN-740 PROGRESIVA 17+380 EMP. PE-3N PUENTE LLACA EN LOS CASERIOS DE UQUIA - ZEGZE PAMPA - MATASHPAMPA DEL DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1430080.6,
-   "avanceFisico": 0.0,
-   "inicio": "2027-01-06",
-   "fin": "2029-08-15"
-  },
-  {
-   "codigo": "2697473",
-   "cui": "2697473",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) CAMINO VECINAL AN - 1121 - PUENTE MIRAFLORES DEL SECTOR MIRAFLORES EN EL CENTRO POBLADO MARCAC, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1389183.71,
-   "avanceFisico": 0.0,
-   "inicio": "2027-02-10",
-   "fin": "2027-09-09"
-  },
-  {
-   "codigo": "2697532",
-   "cui": "2697532",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) EN EL(LA) CAIMINO VECINAL AN - 1121 PUENTE MASKAPU EN EL CENTRO POBLADO DE MARCAC DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1388643.71,
-   "avanceFisico": 0.0,
-   "inicio": "2027-02-16",
-   "fin": "2028-03-16"
-  },
-  {
-   "codigo": "2668608",
-   "cui": "2668608",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE RURAL Y CREACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL SISTEMA DE SANEAMIENTO BASICO DEL SECTOR CARAHUAIN DEL CENTRO POBLADO ATIPAYAN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE A",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1387714.09,
-   "avanceFisico": 0.0,
-   "inicio": "2027-02-01",
-   "fin": "2029-06-01"
-  },
-  {
-   "codigo": "2071805",
-   "cui": "2071805",
-   "nombre": "MEJORAMIENTO DEL SISTEMA DE IRRIGACIÓN PITEC EN EL CENTRO POBLADO DE LLUPA ,, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
-   "anio": 2027,
-   "estado": "Culminada",
-   "modalidad": "—",
-   "monto": 1212927.0,
-   "avanceFisico": 0.0,
-   "inicio": "2027-01-01",
-   "fin": "2028-05-01"
-  },
-  {
-   "codigo": "2711993",
-   "cui": "2711993",
-   "nombre": "MEJORAMIENTO DE LOS SERVICIOS OPERATIVOS O MISIONALES INSTITUCIONALES EN EL LOCAL MULTIUSO DEL CENTRO POBLADO DE HUANCHAC DEL DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1201126.81,
-   "avanceFisico": 0.0,
-   "inicio": "2027-01-01",
-   "fin": "2027-04-01"
-  },
-  {
-   "codigo": "2721989",
-   "cui": "2721989",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO EN EL PJE. LAS FLORES, PJE. LAS ROSAS, PJE. LAS MARGARITAS Y PJE. LOS CLAVELES DEL SECTOR EMILIANO SALAZAR DEL BARRIO CHEQUIO, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ ",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1195459.17,
-   "avanceFisico": 0.0,
-   "inicio": "2027-01-01",
-   "fin": "2027-03-17"
-  },
-  {
-   "codigo": "2645550",
-   "cui": "2645550",
-   "nombre": "AMPLIACION DEL SERVICIO DE MOVILIDAD URBANA EN EL JR. NEMESIO MATATOLEDO, JR. FÈLIX ROQUE Y PJE. LAS ROSAS, A TRAVÉS DE PISTAS Y VEREDAS EN EL CASERIO DE CHICNEY DEL CENTRO POBLADO DE CHONTAYOC, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1189148.36,
-   "avanceFisico": 0.0,
-   "inicio": "2027-02-01",
-   "fin": "2030-05-01"
-  },
-  {
-   "codigo": "2694649",
-   "cui": "2694649",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) JIRÓN LAS PERLAS KM 0+300 - PUENTE CASCA II EN EL BARRIO ACOVICHAY, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1180645.15,
-   "avanceFisico": 0.0,
-   "inicio": "2027-05-12",
-   "fin": "2028-09-13"
-  },
-  {
-   "codigo": "2729731",
-   "cui": "2729731",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VÍAS LOCALES DEL PASAJE ARTESONRAJU, HUAYHUASH Y CHACRARAJU DEL BARRIO LOS OLIVOS DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 948916.91,
-   "avanceFisico": 0.0,
-   "inicio": "2027-06-01",
-   "fin": "2032-08-01"
-  },
-  {
-   "codigo": "2697577",
-   "cui": "2697577",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) CAMINO VECINAL AN - 748 EMP PE-3N PUENTE PURUSH RURY EN EL CASERIO DE CHURAP DEL CENTRO POBLADO DE MONTERREY DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 872854.37,
-   "avanceFisico": 0.0,
-   "inicio": "2027-02-16",
-   "fin": "2028-03-16"
-  },
-  {
-   "codigo": "2669792",
-   "cui": "2669792",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VIAS LOCALES JR. LOS NOGALES Y PSJ. COMUN DE LA URBANIZACION QUINUACOCHA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 596964.36,
-   "avanceFisico": 0.0,
-   "inicio": "2027-01-01",
-   "fin": "2027-07-01"
-  },
-  {
-   "codigo": "2704169",
-   "cui": "2704169",
-   "nombre": "CONSTRUCCION DE COLECTOR PRIMARIO, CONEXION DOMICILIARIA DE ALCANTARILLADO Y BUZON EN EL(LA) LA AV. MANCO CAPAC, ENTRE EL JR. BOTON DE ORO HASTA EL JR. PALMA REAL, DE LA URB. NUEVA ESPERANZA DEL BARRIO DE NICRUPAMPA, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2027,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 339800.61,
-   "avanceFisico": 1.0,
-   "inicio": "2027-01-05",
-   "fin": "2029-11-14"
-  },
-  {
-   "codigo": "2689701",
-   "cui": "2689701",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL CENTRO POBLADO DE UNCHUS DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 12683140.33,
-   "avanceFisico": 0.0,
-   "inicio": "2026-04-12",
-   "fin": "2029-02-08"
-  },
-  {
    "codigo": "2321543",
    "cui": "2321543",
    "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL EN EL PASAJE NIÑO JESUS, JR LLANGANUCO, JIRON PUSACCOCHA EN EL BARRIO DE CHUA Y PICUP, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
@@ -373,174 +13,6 @@
    "avanceFisico": 60.4,
    "inicio": "2026-04-04",
    "fin": "2031-09-25"
-  },
-  {
-   "codigo": "2695382",
-   "cui": "2695382",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VÍAS LOCALES DE CENTRO POBLADO SANTA CASA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 8296705.69,
-   "avanceFisico": 0.0,
-   "inicio": "2026-07-01",
-   "fin": "2031-09-17"
-  },
-  {
-   "codigo": "2470049",
-   "cui": "2470049",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE Y SANEAMIENTO EN LAS LOCALIDADES DE SAN NICOLAS, COCHAPAMPA, JECANA Y PONGOR DEL CENTRO POBLADO DE JATUN PONGOR DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 7291674.27,
-   "avanceFisico": 0.0,
-   "inicio": "2026-11-21",
-   "fin": "2028-12-21"
-  },
-  {
-   "codigo": "2431722",
-   "cui": "2431722",
-   "nombre": "MEJORAMIENTO DEL SERVICIO VIAL URBANO EN EL BARRIO DE ACOVICHAY DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 6583770.68,
-   "avanceFisico": 0.0,
-   "inicio": "2026-12-23",
-   "fin": "2029-11-06"
-  },
-  {
-   "codigo": "2654130",
-   "cui": "2654130",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE MOVILIDAD URBANA EN LAS VIAS LOCALES DE JR. COMERCIO Y LAS CA. JUAN VELASCO ALVARADO, M. LUZURIAGA, SAN MARTIN, YUNGAY, BOLOGNESI, TUPAC AMARU, GRAU, JOSÉ CARRIÓN, PEDRO PABLO ATUSPARIA, CORDILLERA NEGRA Y JOSÉ OLAYA DE CENTRO POBLADO PACCHA DISTRITO DE INDEPENDENCIA DE ",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 6565624.96,
-   "avanceFisico": 0.0,
-   "inicio": "2026-12-29",
-   "fin": "2029-03-07"
-  },
-  {
-   "codigo": "2631870",
-   "cui": "2631870",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE URBANO EN LOS SECTORES DE ACOVICHAY MEDIO, ACOVICHAY BAJO, CASCANUECES, JAMANCA JIRCA, LIRIO, SIERRA HERMOSA ALTA, SIERRA HERMOSA BAJA Y QUINUACOCHA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 6323213.93,
-   "avanceFisico": 0.0,
-   "inicio": "2026-05-11",
-   "fin": "2029-08-08"
-  },
-  {
-   "codigo": "2665561",
-   "cui": "2665561",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL CASERIO DE SAN FRANCISCO DE CASHACANCHA DEL CENTRO POBLADO DE QUENUAYOC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARA",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 5687237.71,
-   "avanceFisico": 0.0,
-   "inicio": "2026-11-02",
-   "fin": "2030-08-02"
-  },
-  {
-   "codigo": "2600325",
-   "cui": "2600325",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE SISTEMA DE AGUA POTABLE Y ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL CASERIO DE CARIANPAMPA, DEL CENTRO POBLADO DE CHAVIN, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 5351494.36,
-   "avanceFisico": 0.0,
-   "inicio": "2026-08-01",
-   "fin": "2027-11-17"
-  },
-  {
-   "codigo": "2571456",
-   "cui": "2571456",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y ALCANTARILLADO U OTRAS FORMAS DE DISPOSICION SANITARIA DE EXCRETAS EN EL CASERIO DE RODEO CORRAL DEL C.P. DE SANTA ROSA DE CANSHAN DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 4977577.45,
-   "avanceFisico": 0.0,
-   "inicio": "2026-10-07",
-   "fin": "2026-11-19"
-  },
-  {
-   "codigo": "2532284",
-   "cui": "2532284",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DEL SISTEMA DE AGUA POTABLE Y ALCANTARRILLADO U OTRAS FORMAS DE DISPOSICION SANITARIA DE EXCRETAS EN ELCASERIO DE RIVAS Y EL SECTOR CANTU ALTO DEL CASERIO DE CANTU, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 4458879.59,
-   "avanceFisico": 0.0,
-   "inicio": "2026-11-12",
-   "fin": "2029-01-10"
-  },
-  {
-   "codigo": "2676465",
-   "cui": "2676465",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS OPERATIVOS O MISIONALES INSTITUCIONALES EN LA UNIDAD DE MAESTRANZA DE LA MUNICIPALIDAD DISTRITAL DE INDEPENDENCIA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3864983.39,
-   "avanceFisico": 0.0,
-   "inicio": "2026-12-09",
-   "fin": "2030-08-14"
-  },
-  {
-   "codigo": "2697542",
-   "cui": "2697542",
-   "nombre": "RENOVACION DE PTAR REPARACION DE CAPTACION DE AGUA , DESARENADOR Y LINEA DE CONDUCCION EN EL(LA) SISTEMA DE AGUA POTABLE Y PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES DE LA JASS CHAVIN EN EL CENTRO POBLADO CHAVIN, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3560973.95,
-   "avanceFisico": 0.0,
-   "inicio": "2026-07-29",
-   "fin": "2031-09-11"
-  },
-  {
-   "codigo": "2676554",
-   "cui": "2676554",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN LOS SECTORES CULLANCO, CANCHAJIRCA, TORNAYOC, MISHIRUMI, SHILCUPAMPA Y ERAPAMPA DEL CASERÍO DE CHICNEY EN EL CENTRO POBLADO DE CHONTAYOC, , DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUA",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3551961.66,
-   "avanceFisico": 0.0,
-   "inicio": "2026-04-29",
-   "fin": "2028-05-25"
-  },
-  {
-   "codigo": "2507008",
-   "cui": "2507008",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS DE EDUCACION INICIAL Y PRIMARIA EN LA I.E. Nº86095 DE COCHAC DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3343114.53,
-   "avanceFisico": 0.0,
-   "inicio": "2026-10-01",
-   "fin": "2028-05-17"
-  },
-  {
-   "codigo": "2655641",
-   "cui": "2655641",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LA URBANIZACION MARIO VARGAS LLOSA DEL BARRIO CHEQUIO DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3160804.6,
-   "avanceFisico": 0.0,
-   "inicio": "2026-06-01",
-   "fin": "2029-02-01"
   },
   {
    "codigo": "2666447",
@@ -555,30 +27,6 @@
    "fin": "2026-05-21"
   },
   {
-   "codigo": "2670757",
-   "cui": "2670757",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE EDUCACIÓN INICIAL EN I.E. 349 DE CENTRO POBLADO HUANCHAC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3102492.82,
-   "avanceFisico": 0.0,
-   "inicio": "2026-12-01",
-   "fin": "2027-08-01"
-  },
-  {
-   "codigo": "2717880",
-   "cui": "2717880",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VÍAS LOCALES DEL JR. NIÑO JESUS DE PRAGA Y EL JR 11 DE JUNIO DE CENTRO POBLADO ATIPAYAN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2800351.09,
-   "avanceFisico": 0.0,
-   "inicio": "2026-05-01",
-   "fin": "2029-08-15"
-  },
-  {
    "codigo": "2729386",
    "cui": "2729386",
    "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VIAS LOCALES PJE. MISTI, PJE. ALPAMAYO, PJE. SABANCAYA, PJE. ANDINO, PJE. ACONCAGUA Y AV. TUPAC AMARU (PROG. 0+000 A 0+096.62) DE LA URB. ACOVICHAY BAJO DEL DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCAS",
@@ -591,42 +39,6 @@
    "fin": "2030-05-15"
   },
   {
-   "codigo": "2717827",
-   "cui": "2717827",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL EN SECTOR KUTAPAMPA DE CENTRO POBLADO MARIAN ALTO (MARIAN) DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2484645.26,
-   "avanceFisico": 0.0,
-   "inicio": "2026-11-01",
-   "fin": "2027-03-31"
-  },
-  {
-   "codigo": "2623120",
-   "cui": "2623120",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE EDUCACION PRIMARIA EN I.E. 86035 SAN CRISTOBAL DE CENTRO POBLADO PARIA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2433964.16,
-   "avanceFisico": 0.0,
-   "inicio": "2026-10-02",
-   "fin": "2027-08-31"
-  },
-  {
-   "codigo": "2705886",
-   "cui": "2705886",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VIAS LOCALES JR. VIRGEN DE LA CANDELARIA, JR. VIRGEN DE FATIMA, JR. LOS CEDROS, PSJ. 30 DE AGOSTO, PSJ. LOS TRIGALES Y PSJ. LOS PINOS EN EL BARRIO DE PALMIRA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2341249.9,
-   "avanceFisico": 0.0,
-   "inicio": "2026-10-01",
-   "fin": "2026-12-25"
-  },
-  {
    "codigo": "2535785",
    "cui": "2535785",
    "nombre": "MEJORAMIENTO DE LA INFRAESTRUCTURA EN LA INSTITUCION EDUCATIVA N°86094 DEL CENTRO POBLADO DE QUENUAYOC DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
@@ -637,114 +49,6 @@
    "avanceFisico": 20.7,
    "inicio": "2026-03-24",
    "fin": "2026-11-24"
-  },
-  {
-   "codigo": "2614262",
-   "cui": "2614262",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VIAS LOCALES DEL PJE. PUCA RAJU, PJE. CARRUASH JIRCA Y PJE. MARIA LOS ANGELES A TRAVÉS DE PISTAS Y VEREDAS EN EL SECTOR CHUA BAJO HIGO RURI - BARRIO LOS OLIVOS, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2175761.6,
-   "avanceFisico": 0.0,
-   "inicio": "2026-05-29",
-   "fin": "2030-08-22"
-  },
-  {
-   "codigo": "2673088",
-   "cui": "2673088",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL SISTEMA DE SANEAMIENTO BASICO DE LA URBANIZACION MARIA SOLEDAD - CHUA ALTO DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HU",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2136361.59,
-   "avanceFisico": 0.0,
-   "inicio": "2026-09-01",
-   "fin": "2032-06-01"
-  },
-  {
-   "codigo": "2698562",
-   "cui": "2698562",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE PROVISIÓN DE AGUA PARA RIEGO EN EL SECTOR PAKANA EN EL CASERÍO DE CHINCAY DEL C.P. DE ATIPAYÁN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2117686.59,
-   "avanceFisico": 0.0,
-   "inicio": "2026-06-24",
-   "fin": "2030-05-01"
-  },
-  {
-   "codigo": "2710261",
-   "cui": "2710261",
-   "nombre": "CREACION DE LOS SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN LA PLAZA DEL CENTRO POBLADO HUANCHAC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2110517.72,
-   "avanceFisico": 0.0,
-   "inicio": "2026-05-01",
-   "fin": "2031-08-01"
-  },
-  {
-   "codigo": "2650702",
-   "cui": "2650702",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE EDUCACIÓN INICIAL EN I.E. 361 DE CENTRO POBLADO PARIA - WILCAHUAIN (PARIA) DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2092233.04,
-   "avanceFisico": 0.0,
-   "inicio": "2026-12-01",
-   "fin": "2027-03-31"
-  },
-  {
-   "codigo": "2624576",
-   "cui": "2624576",
-   "nombre": "AMPLIACION DEL SERVICIO DE MOVILIDAD URBANA EN LOS PJES. LA RECOLETA, FONTANA, BUENAVENTURA, MARIANO RAMÍREZ, CESAR CANEVARO, PITÁGORAS, DEMOCRITO Y EUCLIDES EN EL BARRIO DE ANTAOCO DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2002841.64,
-   "avanceFisico": 0.0,
-   "inicio": "2026-05-27",
-   "fin": "2026-12-23"
-  },
-  {
-   "codigo": "2632971",
-   "cui": "2632971",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN LOS SECTORES DE UCRUMARAN Y CRUZ RURI-PUMPAC DE CENTRO POBLADO HUANCHAC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1926581.28,
-   "avanceFisico": 0.0,
-   "inicio": "2026-11-30",
-   "fin": "2027-09-01"
-  },
-  {
-   "codigo": "2694396",
-   "cui": "2694396",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) CAMINO VECINAL HACIA LOS SECTORES DE UCRUMARAN, PUMPAC Y SHINARURI EN EL CENTRO POBLADO HUANCHAC, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1925800.08,
-   "avanceFisico": 0.0,
-   "inicio": "2026-09-16",
-   "fin": "2028-12-08"
-  },
-  {
-   "codigo": "2697083",
-   "cui": "2697083",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) CAMINO VECINAL AN - 749 PUENTE HUACAMOLLO EN EL CENTRO POBLADO CHAVIN, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1869600.76,
-   "avanceFisico": 0.0,
-   "inicio": "2026-07-25",
-   "fin": "2027-10-14"
   },
   {
    "codigo": "2577450",
@@ -771,42 +75,6 @@
    "fin": "2026-08-25"
   },
   {
-   "codigo": "2570410",
-   "cui": "2570410",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DEL SISTEMA DE AGUA POTABLE RURAL Y CREACIÓN DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL CASERÍO DE OCSHAROTUNA DEL CENTRO POBLADO DE SANTA CASA, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1722185.66,
-   "avanceFisico": 0.0,
-   "inicio": "2026-01-08",
-   "fin": "2027-05-12"
-  },
-  {
-   "codigo": "2713234",
-   "cui": "2713234",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN LOS SECTORES NUEVA ESPERANZA Y CHINCAY CENTRAL DEL CASERÍO DE CHINCHAY EN EL CENTRO POBLADO DE ATIPAYAN, DISTRITO DE INDEPEND",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1711225.71,
-   "avanceFisico": 0.0,
-   "inicio": "2026-06-17",
-   "fin": "2027-02-18"
-  },
-  {
-   "codigo": "2692329",
-   "cui": "2692329",
-   "nombre": "AMPLIACION DEL SERVICIO DE MOVILIDAD URBANA EN EL PJE. TAULLIRAJU, PJE. JIRISHANCA, PJE. CAHUISH, PJE. JACHILLA Y EL PJE. HIRISHANCA, DE LA URB. NUEVO PARAÍSO PARTE ALTA DEL BARRIO DE LOS OLIVOS DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1628855.16,
-   "avanceFisico": 0.0,
-   "inicio": "2026-07-03",
-   "fin": "2032-08-11"
-  },
-  {
    "codigo": "2668291",
    "cui": "2668291",
    "nombre": "CONSTRUCCION DE RESERVORIO REPARACION DE RESERVORIO EN EL(LA) SISTEMA DE RIEGO TECNIFICADO DEL CASERIO DE SHECTA DEL CENTRO POBLADO DE JATUN PONGOR DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
@@ -817,54 +85,6 @@
    "avanceFisico": 100.0,
    "inicio": "2026-01-05",
    "fin": "2026-05-08"
-  },
-  {
-   "codigo": "2660201",
-   "cui": "2660201",
-   "nombre": "MEJORAMIENTO DE LOS SERVICIOS OPERATIVOS O MISIONALES INSTITUCIONALES EN EL LOCAL MULTIUSO DEL CASERIO DE ACOPAMPA DE CENTRO POBLADO ATIPAYAN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1602225.05,
-   "avanceFisico": 0.0,
-   "inicio": "2026-06-01",
-   "fin": "2031-09-18"
-  },
-  {
-   "codigo": "2658832",
-   "cui": "2658832",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE TRÁNSITO PEATONAL INTERURBANO O RURAL EN LOS CAMINOS DE HERRADURA HUARAZ-PARIA WILLCAHUAIN DE CENTRO POBLADO DE PARIA - WILCAHUAIN (PARIA) DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1521975.65,
-   "avanceFisico": 0.0,
-   "inicio": "2026-11-20",
-   "fin": "2026-12-31"
-  },
-  {
-   "codigo": "2694355",
-   "cui": "2694355",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) CAMINO VECINAL AN-744 PROGRESIVA KM 0+000 PUENTE LIRIO EN EL CENTRO POBLADO PARIA - WILCAHUAIN (PARIA), DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1517013.96,
-   "avanceFisico": 0.0,
-   "inicio": "2026-05-07",
-   "fin": "2028-09-14"
-  },
-  {
-   "codigo": "2670315",
-   "cui": "2670315",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL SISTEMA DE SANEAMIENTO BASICO DEL CASERIO DE SAN JUAN DE PISCO DE CENTRO POBLADO CHONTAYOC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL D",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1473604.35,
-   "avanceFisico": 0.0,
-   "inicio": "2026-11-10",
-   "fin": "2029-08-01"
   },
   {
    "codigo": "2639873",
@@ -879,18 +99,6 @@
    "fin": "2026-05-31"
   },
   {
-   "codigo": "2729213",
-   "cui": "2729213",
-   "nombre": "AMPLIACION DE LOS SERVICIOS DE PROTECCIÓN EN RIBERAS DE RÍO VULNERABLES ANTE EL PELIGRO EN LA MARGEN DERECHA DEL RÍO SANTA DESDE EL JR. LOS LIBERTADORES HASTA EL PASAJE BELÉN EN EL BARRIO PATAY BAJO, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1326437.23,
-   "avanceFisico": 0.0,
-   "inicio": "2026-06-23",
-   "fin": "2030-04-01"
-  },
-  {
    "codigo": "2695794",
    "cui": "2695794",
    "nombre": "CONSTRUCCION DE COBERTURA EN EL(LA) LOSA DEPORTIVA VIRGEN DEL ROSARIO DEL BARRIO DE NICRUPAMPA DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
@@ -901,30 +109,6 @@
    "avanceFisico": 100.0,
    "inicio": "2026-02-16",
    "fin": "2026-08-20"
-  },
-  {
-   "codigo": "2592831",
-   "cui": "2592831",
-   "nombre": "CREACION DE LOS SERVICIOS OPERATIVOS O MISIONALES INSTITUCIONALES EN EL CASERIO DE SANTA ROSA DE PACUASH DEL CENTRO POBLADO DE PONGOR DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1275955.92,
-   "avanceFisico": 0.0,
-   "inicio": "2026-08-01",
-   "fin": "2030-07-02"
-  },
-  {
-   "codigo": "2694400",
-   "cui": "2694400",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) KM 0+250 DEL CAMINO VECINAL HACIA LA URB. LA COLINA DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1181762.21,
-   "avanceFisico": 0.0,
-   "inicio": "2026-10-10",
-   "fin": "2028-12-13"
   },
   {
    "codigo": "2564173",
@@ -951,18 +135,6 @@
    "fin": "2026-08-13"
   },
   {
-   "codigo": "2636642",
-   "cui": "2636642",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE PROVISIÓN DE AGUA PARA RIEGO EN SECTOR HUAYO RURI DEL CENTRO POBLADO DE CHAVIN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1066772.39,
-   "avanceFisico": 0.0,
-   "inicio": "2026-12-01",
-   "fin": "2027-02-14"
-  },
-  {
    "codigo": "2692113",
    "cui": "2692113",
    "nombre": "CONSTRUCCION DE COBERTURA Y SERVICIOS HIGIENICOS Y/O VESTIDORES EN EL(LA) I.E. 86031 NUESTRA SEÑORA DE LA ASUNCION DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
@@ -973,162 +145,6 @@
    "avanceFisico": 99.8,
    "inicio": "2026-03-12",
    "fin": "2026-08-13"
-  },
-  {
-   "codigo": "2670762",
-   "cui": "2670762",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO Y CREACION DEL SERVICIO DE TRATAMIENTO DE AGUAS RESIDUALES PARA DISPOSICIÓN FINAL EN EL AA.HH SAN PEDRO DEL BARRIO DE PATAY BAJO DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARA",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1058902.98,
-   "avanceFisico": 0.0,
-   "inicio": "2026-09-01",
-   "fin": "2031-09-27"
-  },
-  {
-   "codigo": "2664618",
-   "cui": "2664618",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL PASAJE VIRGEN DEL CARMEN DEL BARRIO DE SANTA ROSA BAJA DE CENTRO POBLADO PARIA - WILCAHUAIN (PARIA) DISTRITO DE INDEPENDEN",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1049940.44,
-   "avanceFisico": 0.0,
-   "inicio": "2026-05-15",
-   "fin": "2027-05-13"
-  },
-  {
-   "codigo": "2734111",
-   "cui": "2734111",
-   "nombre": "RENOVACION DE RED DE DISTRIBUCION, CONEXIONES DOMICILIARIAS DE AGUA POTABLE, COLECTOR PRIMARIO Y BUZON ADEMÁS DE OTROS ACTIVOS EN EL(LA) SISTEMA DE SANEAMIENTO BASICO DE LA AV. NUEVA ALIANZA Y JR. SANTA ROSA DEL BARRIO NUEVA ALIANZA DEL CENTRO POBLADO DE HUANCHAC, DISTRITO DE INDEPENDENCIA, PROVINCI",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1045620.77,
-   "avanceFisico": 0.0,
-   "inicio": "2026-09-10",
-   "fin": "2028-02-10"
-  },
-  {
-   "codigo": "2694402",
-   "cui": "2694402",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) CAMINO VECINAL AN-1123 KM 0+147 PUENTE DE PIEDRA EN EL SECTOR PALMIRA BAJO DEL BARRIO DE PALMIRA, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1016284.55,
-   "avanceFisico": 0.0,
-   "inicio": "2026-11-20",
-   "fin": "2028-09-07"
-  },
-  {
-   "codigo": "2614838",
-   "cui": "2614838",
-   "nombre": "MEJORAMIENTO DE LOS SERVICIOS OPERATIVOS O MISIONALES INSTITUCIONALES EN EL CENTRO POBLADO DE QUENUAYOC, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 968064.82,
-   "avanceFisico": 0.0,
-   "inicio": "2026-05-04",
-   "fin": "2026-07-01"
-  },
-  {
-   "codigo": "2614453",
-   "cui": "2614453",
-   "nombre": "MEJORAMIENTO DE LOS SERVICIOS OPERATIVOS O MISIONALES INSTITUCIONALES EN EL CENTRO POBLADO DE SANTA ROSA DE CANSHAN, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 951377.93,
-   "avanceFisico": 0.0,
-   "inicio": "2026-06-02",
-   "fin": "2029-09-19"
-  },
-  {
-   "codigo": "2714136",
-   "cui": "2714136",
-   "nombre": "CONSTRUCCION DE MURO DE CONTENCION, CALZADA O PISTA Y VEREDA O ACERA EN EL(LA) PASAJE LAS OBELIAS DE LA URBANIZACIÓN LAS CASUARINAS EN EL BARRIO PALMIRA ALTA, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 912372.35,
-   "avanceFisico": 0.0,
-   "inicio": "2026-11-03",
-   "fin": "2027-05-05"
-  },
-  {
-   "codigo": "2733756",
-   "cui": "2733756",
-   "nombre": "RENOVACION DE DEFENSA RIBEREÑA EN EL(LA) MARGEN DERECHA DEL RÍO SANTA ALTURA DEL PSJE. HERNANDO DE LUQUE EN EL BARRIO EL MILAGRO, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 877354.61,
-   "avanceFisico": 0.0,
-   "inicio": "2026-11-01",
-   "fin": "2028-08-16"
-  },
-  {
-   "codigo": "2728935",
-   "cui": "2728935",
-   "nombre": "MEJORAMIENTO DE LOS SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN EN EL PARQUE EL PINAL DEL BARRIO DE SHANCAYAN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 825306.97,
-   "avanceFisico": 0.0,
-   "inicio": "2026-06-18",
-   "fin": "2032-03-01"
-  },
-  {
-   "codigo": "2731009",
-   "cui": "2731009",
-   "nombre": "RENOVACION DE RED DE DISTRIBUCION, CONEXIONES DOMICILIARIAS DE AGUA POTABLE, COLECTOR PRIMARIO Y BUZON ADEMÁS DE OTROS ACTIVOS EN EL(LA) SISTEMA DE SANEAMIENTO BASICO DE LA CALLE CRUZ HIRKA DEL CENTRO POBLADO DE HUANCHAC, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 806694.88,
-   "avanceFisico": 0.0,
-   "inicio": "2026-10-02",
-   "fin": "2027-05-13"
-  },
-  {
-   "codigo": "2614282",
-   "cui": "2614282",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN EL JR ESLABON (PAVIMENTACIÓN) BARRIO OCOPAMPA- CASERIO CURHUAS DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 788776.04,
-   "avanceFisico": 0.0,
-   "inicio": "2026-09-17",
-   "fin": "2026-12-31"
-  },
-  {
-   "codigo": "2728658",
-   "cui": "2728658",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VÍAS LOCALES DEL PASAJE SHANTY PANTOJA, SHANTY REYES Y CLEMENTE REYES DEL SECTOR MARCACANCHA EN EL CENTRO POBLADO CHONTAYOC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 770538.16,
-   "avanceFisico": 0.0,
-   "inicio": "2026-05-01",
-   "fin": "2028-05-10"
-  },
-  {
-   "codigo": "2731947",
-   "cui": "2731947",
-   "nombre": "CONSTRUCCION DE LINEA DE CONDUCCION EN EL(LA) SISTEMA DE AGUA POTABLE EN LOS SECTORES DE SANCHEZ CERRO Y LAS LOMAS DEL CENTRO POBLADO DE HUANCHAC, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 754976.81,
-   "avanceFisico": 0.0,
-   "inicio": "2026-09-24",
-   "fin": "2028-01-06"
   },
   {
    "codigo": "2570586",
@@ -1179,30 +195,6 @@
    "fin": "2026-10-05"
   },
   {
-   "codigo": "2730836",
-   "cui": "2730836",
-   "nombre": "RENOVACION DE RED DE DISTRIBUCION, CONEXIONES DOMICILIARIAS DE AGUA POTABLE, COLECTOR PRIMARIO Y BUZON ADEMÁS DE OTROS ACTIVOS EN EL(LA) SISTEMA DE SANEAMIENTO BASICO EN EL PJE. SAN MARTIN DE PORRES, PJE. VIRGEN DE LA ASUNCION, PJE. SANTA ROSA DE LIMA, PJE. VIRGEN DEL CARMEN Y CAMINO DE HERRADURA (P",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 610917.29,
-   "avanceFisico": 0.0,
-   "inicio": "2026-10-01",
-   "fin": "2029-12-31"
-  },
-  {
-   "codigo": "2682566",
-   "cui": "2682566",
-   "nombre": "REPARACION DE PLATAFORMA CONSTRUCCION DE BADEN, CUNETA Y ALCANTARILLA EN EL(LA) LA VIA VECINAL DEL CASERIO DE PICUP HASTA LA AV. INDEPENDENCIA DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata,administración directa",
-   "monto": 583503.69,
-   "avanceFisico": 0.0,
-   "inicio": "2026-01-10",
-   "fin": "2029-11-14"
-  },
-  {
    "codigo": "2659889",
    "cui": "2659889",
    "nombre": "REPARACION DE DRENAJE LONGITUDINAL EN EL(LA) EN LA AV. CONFRATERNIDAD INTERNACIONAL ESTE CON LA AV. CENTENARIO DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
@@ -1227,18 +219,6 @@
    "fin": "2026-08-08"
   },
   {
-   "codigo": "2728761",
-   "cui": "2728761",
-   "nombre": "CONSTRUCCION DE RED PRIMARIA EN EL(LA) SISTEMA ELECTRICO RURAL DE LOS SECTORES PONGOR, UCRU, PACUASH, PACCHA, ANCOMARCA Y SHECTA DEL DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 547849.26,
-   "avanceFisico": 0.0,
-   "inicio": "2026-06-01",
-   "fin": "2027-06-09"
-  },
-  {
    "codigo": "2649784",
    "cui": "2649784",
    "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE URBANO Y CREACION DEL SERVICIO DE ALCANTARILLADO EN LA URBANIZACÓN VIRGEN DE ASUNCIÓN DEL SECTOR HUACRAJIRCA-SHANCAYAN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARA",
@@ -1251,66 +231,6 @@
    "fin": "2026-06-15"
   },
   {
-   "codigo": "2732883",
-   "cui": "2732883",
-   "nombre": "RENOVACION DE COLECTOR PRIMARIO, BUZON Y CONEXION DOMICILIARIA DE ALCANTARILLADO EN EL(LA) SISTEMA DE ALCANTARILLADO SANITARIO DE LA AV. MEXICO DE LA URB. LA COLINA EN EL BARRIO DE ACOVICHAY, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 419695.66,
-   "avanceFisico": 0.0,
-   "inicio": "2026-08-01",
-   "fin": "2028-05-10"
-  },
-  {
-   "codigo": "2726750",
-   "cui": "2726750",
-   "nombre": "CONSTRUCCION DE UNIDAD BASICA DE SANEAMIENTO (UBS) REUBICACION DE LINEA DE ADUCCION EN EL(LA) SECTOR CENTRAL DEL CASERIO DE ACOPAMPA DEL C.P. ATIPAYAN DEL DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 399028.86,
-   "avanceFisico": 0.0,
-   "inicio": "2026-01-13",
-   "fin": "2027-08-12"
-  },
-  {
-   "codigo": "2570022",
-   "cui": "2570022",
-   "nombre": "CREACION DE LOS SERVICIOS DE MOVILIDAD URBANA A TRAVES DE PISTAS Y VEREDAS DEL PASAJE LOS LIRIOS DESDE LA AV. CONFRATERNIDAD INTERNACIONAL ESTE HASTA LA AV. UNIVERSITARIA EN EL BARRIO DE NICRUPAMPA, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 370841.18,
-   "avanceFisico": 0.0,
-   "inicio": "2026-03-27",
-   "fin": "2027-05-05"
-  },
-  {
-   "codigo": "2668929",
-   "cui": "2668929",
-   "nombre": "CONSTRUCCION DE MURO DE CONTENCION EN EL(LA) CAMPO DEPORTIVO EN EL CENTRO POBLADO PACCHA, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 323678.49,
-   "avanceFisico": 0.0,
-   "inicio": "2026-06-05",
-   "fin": "2027-02-09"
-  },
-  {
-   "codigo": "2719900",
-   "cui": "2719900",
-   "nombre": "REPARACION DE CANAL DE DISTRIBUCION EN EL(LA) SISTEMA DE RIEGO HUICURURI DEL BARRIO SAN MIGUEL DEL CC.PP. MONTERREY, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2026,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 152462.25,
-   "avanceFisico": 0.0,
-   "inicio": "2026-02-02",
-   "fin": "2027-05-04"
-  },
-  {
    "codigo": "2642602",
    "cui": "2642602",
    "nombre": "AMPLIACION DEL SERVICIO DE MOVILIDAD URBANA EN LA AV. TUPAC AMARU, PJE. LOS HALCONES Y AV. CONFRATERNIDAD INT. ESTE HASTA LA INTERSECCIÓN CON EL JR. FRANCISCO ARAOZ DEL BARRIO DE SHANCAYAN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
@@ -1321,42 +241,6 @@
    "avanceFisico": 77.4,
    "inicio": "2025-08-01",
    "fin": "2026-10-28"
-  },
-  {
-   "codigo": "2542536",
-   "cui": "2542536",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL DE LOS CENTROS POBLADOS DE ATIPAYAN,QUENUAYOC,PACCHA Y JATUN PONGOR DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 9872013.68,
-   "avanceFisico": 0.0,
-   "inicio": "2025-01-17",
-   "fin": "2027-05-05"
-  },
-  {
-   "codigo": "2478926",
-   "cui": "2478926",
-   "nombre": "CREACION DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL DE LA URBANIZACIÓN LAS ACACIAS DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2025,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 9550828.24,
-   "avanceFisico": 0.0,
-   "inicio": "2025-04-18",
-   "fin": "2026-05-06"
-  },
-  {
-   "codigo": "2647589",
-   "cui": "2647589",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE TRATAMIENTO DE AGUAS RESIDUALES PARA DISPOSICIÓN FINAL EN LA ZONA URBANA DE MONTERREY DEL CENTRO POBLADO DE MONTERREY DISTRITO DE INDEP",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 7431931.68,
-   "avanceFisico": 0.0,
-   "inicio": "2025-01-14",
-   "fin": "2029-10-10"
   },
   {
    "codigo": "2337124",
@@ -1431,30 +315,6 @@
    "fin": "2026-11-30"
   },
   {
-   "codigo": "2542542",
-   "cui": "2542542",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL DEL CAMINO A MARIAN HASTA EL CRUCE CON LA AV. PRIMAVERA EN EL BARRIO DE ANTAOCO, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3948907.6,
-   "avanceFisico": 0.0,
-   "inicio": "2025-07-11",
-   "fin": "2028-06-29"
-  },
-  {
-   "codigo": "2669368",
-   "cui": "2669368",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL CASERIO DE ANCOMARCA DEL CENTRO POBLADO DE JATUN PONGOR DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMEN",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3916500.67,
-   "avanceFisico": 0.0,
-   "inicio": "2025-01-01",
-   "fin": "2030-05-08"
-  },
-  {
    "codigo": "2141606",
    "cui": "2141606",
    "nombre": "MEJORAMIENTO DE LOS SERVICIOS EDUCATIVOS DE LA I.E.I. Nº 268 INMACULADA CONCEPCION DE LA LOCALIDAD DE MARIAN, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
@@ -1503,18 +363,6 @@
    "fin": "2026-01-15"
   },
   {
-   "codigo": "2700556",
-   "cui": "2700556",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VIAS LOCALES DEL SECTOR TINCOCK-SHINCA PAMPA EN EL CENTRO POBLADO CHAVIN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3055227.69,
-   "avanceFisico": 0.0,
-   "inicio": "2025-02-17",
-   "fin": "2026-12-31"
-  },
-  {
    "codigo": "2659273",
    "cui": "2659273",
    "nombre": "REPARACION DE ESPACIO DE RECREACION PASIVA EN EL(LA) BOULEVARD MARIA ALVARADO TRUJILLO DEL DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
@@ -1551,18 +399,6 @@
    "fin": "2027-08-03"
   },
   {
-   "codigo": "2694620",
-   "cui": "2694620",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) CAMINO VECINAL AN-740 KM 10+850 PUENTE MACEDO EN EL CASERÍO DE UQUIA DEL DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1934836.12,
-   "avanceFisico": 0.0,
-   "inicio": "2025-07-01",
-   "fin": "2028-08-16"
-  },
-  {
    "codigo": "2650203",
    "cui": "2650203",
    "nombre": "ADQUISICION DE EQUIPO DE VIDEO VIGILANCIA, EQUIPO DE CENTRO DE CONTROL Y MONITOREO Y EQUIPO TACTICO DE SEGURIDAD PERSONAL EN EL(LA) SEGURIDAD CIUDADANA DE INDEPENDENCIA DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
@@ -1585,30 +421,6 @@
    "avanceFisico": 100.0,
    "inicio": "2025-12-24",
    "fin": "2026-05-15"
-  },
-  {
-   "codigo": "2694382",
-   "cui": "2694382",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) CAMINO VECINAL RO20117 KM 1+510 PUENTE PUMPAC EN EL CASERÍO DE UQUIA - CENTRO POBLADO DE MARIAN DEL DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata,administración directa",
-   "monto": 1575215.83,
-   "avanceFisico": 0.0,
-   "inicio": "2025-04-10",
-   "fin": "2028-08-10"
-  },
-  {
-   "codigo": "2694399",
-   "cui": "2694399",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) CAMINO VECINAL AN-745 KM 0+178 PUENTE CURHUAS, EN EL SECTOR CURHUAS DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1495033.06,
-   "avanceFisico": 0.0,
-   "inicio": "2025-03-18",
-   "fin": "2028-02-17"
   },
   {
    "codigo": "2530821",
@@ -1659,54 +471,6 @@
    "fin": "2025-10-22"
   },
   {
-   "codigo": "2703638",
-   "cui": "2703638",
-   "nombre": "CONSTRUCCION DE COBERTURA Y LUMINARIA EN EL(LA) LOSA DEPORTIVA EL PROFE DE LA URBANIZACION NUEVA ESPERANZA DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 926884.84,
-   "avanceFisico": 0.0,
-   "inicio": "2025-07-27",
-   "fin": "2032-06-25"
-  },
-  {
-   "codigo": "2724714",
-   "cui": "2724714",
-   "nombre": "RENOVACION DE RED DE DISTRIBUCION, CONEXIONES DOMICILIARIAS DE AGUA POTABLE, COLECTOR PRIMARIO Y CONEXION DOMICILIARIA DE ALCANTARILLADO ADEMÁS DE OTROS ACTIVOS EN EL(LA) SISTEMA DE SANEAMIENTO BASICO DEL PJE. MISTI, PJE. ALPAMAYO, PJE. SABANCAYA, PJE. ANDINO, PJE. ACONCAGUA Y AV. TUPAC AMARU (PROG.",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 916407.32,
-   "avanceFisico": 0.0,
-   "inicio": "2025-09-12",
-   "fin": "2027-12-22"
-  },
-  {
-   "codigo": "2617832",
-   "cui": "2617832",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE RURAL Y AMPLIACIÓN DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL JR. 11 DE MARZO - BARRIO SANTA CRUZ - CASERIO DE CHEQUIO, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 880156.88,
-   "avanceFisico": 0.0,
-   "inicio": "2025-07-10",
-   "fin": "2027-12-22"
-  },
-  {
-   "codigo": "2701764",
-   "cui": "2701764",
-   "nombre": "CONSTRUCCION DE COBERTURA Y TRIBUNA Y/O PALCO EN EL(LA) LOSA DEPORTIVA MULTIFUNCIONAL DEL CASERÍO CACHIPAMPA SECTOR CENTRAL EN EL C.P. MARIÁN, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 869773.39,
-   "avanceFisico": 0.0,
-   "inicio": "2025-12-01",
-   "fin": "2028-08-18"
-  },
-  {
    "codigo": "2632755",
    "cui": "2632755",
    "nombre": "CONSTRUCCION DE RED DE ALCANTARILLADO, BUZON Y CONEXION DOMICILIARIA DE ALCANTARILLADO EN EL(LA) ALCANTARILLARILLADO SANITARIO EN EL PSJ. DE LA CDRA. 18 DE LA AV. CONFRAT. INTER. ESTE, PSJ. MONSEÑOR EMILIO VALLEBUONA MEREA Y PSJ. SANTA BEATRIZ (NORTE), DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DE",
@@ -1717,18 +481,6 @@
    "avanceFisico": 87.1,
    "inicio": "2025-09-01",
    "fin": "2026-04-30"
-  },
-  {
-   "codigo": "2570572",
-   "cui": "2570572",
-   "nombre": "CREACION DE LOS SERVICIOS DE MOVILIDAD URBANA A TRAVES DE PISTAS Y VEREDAS EN EL PASAJE LOS HERRERILLOS ALTO DE LA AV. LOS EUCALIPTOS DEL BARRIO DE SHANCAYAN, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 603381.2,
-   "avanceFisico": 0.0,
-   "inicio": "2025-02-27",
-   "fin": "2026-12-31"
   },
   {
    "codigo": "2615502",
@@ -1767,18 +519,6 @@
    "fin": "2025-12-28"
   },
   {
-   "codigo": "2695518",
-   "cui": "2695518",
-   "nombre": "REPARACION DE CERCO PERIMETRICO EN EL(LA) I.E. 86017 SABIO ANTONIO RAIMONDI DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 304040.42,
-   "avanceFisico": 0.0,
-   "inicio": "2025-10-22",
-   "fin": "2026-12-25"
-  },
-  {
    "codigo": "2069858",
    "cui": "2069858",
    "nombre": "CONSTRUCCION DE LOSA DEPORTIVA EN EL SECTOR CHUA EN EL BARRIO DE LOS OLIVOS, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
@@ -1803,18 +543,6 @@
    "fin": "2025-08-28"
   },
   {
-   "codigo": "2532285",
-   "cui": "2532285",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE SISTEMA DE AGUA POTABLE Y ALCANTARILLADO SANITARIO EN EL CENTRO POBLADO DE HUANCHAC, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 11321292.17,
-   "avanceFisico": 0.0,
-   "inicio": "2024-07-24",
-   "fin": "2026-12-12"
-  },
-  {
    "codigo": "2662712",
    "cui": "2662712",
    "nombre": "ADQUISICION DE CARGADOR FRONTAL, TRACTOR DE ORUGAS, RODILLO LISO VIBRATORIO Y MOTONIVELADORA ADEMÁS DE OTROS ACTIVOS EN EL(LA) UNIDAD DE MAESTRANZA DE LA MUNICIPALIDAD DISTRITAL DE INDEPENDENCIA DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
@@ -1825,30 +553,6 @@
    "avanceFisico": 34.1,
    "inicio": "2024-11-01",
    "fin": "2030-11-13"
-  },
-  {
-   "codigo": "2276867",
-   "cui": "2276867",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL DEL MALECON NORTE DEL RIO QUILLCAY ,EN EL BARRIO DE NICRUPAMPA, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
-   "anio": 2024,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración directa",
-   "monto": 8964909.8,
-   "avanceFisico": 0.0,
-   "inicio": "2024-12-05",
-   "fin": "2025-06-05"
-  },
-  {
-   "codigo": "2659854",
-   "cui": "2659854",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE EDUCACION INICIAL Y SERVICIO DE EDUCACION PRIMARIA EN I.E. 86032 SAN AGUSTIN DE CENTRO POBLADO DE MARCAC DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 5841784.18,
-   "avanceFisico": 0.0,
-   "inicio": "2024-10-10",
-   "fin": "2032-07-01"
   },
   {
    "codigo": "2244242",
@@ -1875,78 +579,6 @@
    "fin": "2025-08-08"
   },
   {
-   "codigo": "2537566",
-   "cui": "2537566",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DEL SISTEMA DE AGUA POTABLE Y ALCANTARILLADO U OTRAS FORMAS DE DISPOSICION SANITARIA DE EXCRETAS EN LA LOCALIDAD DE JINUA Y EL BARRIO DE CHEQUIO DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 4895023.46,
-   "avanceFisico": 0.0,
-   "inicio": "2024-10-10",
-   "fin": "2027-10-06"
-  },
-  {
-   "codigo": "2663852",
-   "cui": "2663852",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE EDUCACION PRIMARIA EN I.E. 86889 DE CENTRO POBLADO LLUPA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 4639610.64,
-   "avanceFisico": 0.0,
-   "inicio": "2024-08-15",
-   "fin": "2029-05-23"
-  },
-  {
-   "codigo": "2510969",
-   "cui": "2510969",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA PARA RIEGO EN EL SECTOR JANCUR CALICONA DEL CENTRO POBLADO DE CHAVIN DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 4088918.67,
-   "avanceFisico": 0.0,
-   "inicio": "2024-10-25",
-   "fin": "2029-03-01"
-  },
-  {
-   "codigo": "2650786",
-   "cui": "2650786",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VIAL INTERURBANA EN LA CARRETERA VECINAL DESDE ENTRADA A ESLABÓN HASTA EL PUENTE ORNUYOC DE CENTRO POBLADO ATIPAYAN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3750909.87,
-   "avanceFisico": 0.0,
-   "inicio": "2024-08-21",
-   "fin": "2029-12-05"
-  },
-  {
-   "codigo": "2571411",
-   "cui": "2571411",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VÍAS LOCALES DEL PASAJE LAS GUÍAS, LOS NEVADOS Y LAS MONTAÑAS DEL BARRIO DE HUACRAJIRCA EN EL CENTRO POBLADO HUANCHAC, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3444113.11,
-   "avanceFisico": 0.0,
-   "inicio": "2024-10-01",
-   "fin": "2028-04-01"
-  },
-  {
-   "codigo": "2536079",
-   "cui": "2536079",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA DEL PSJ. SANTA MARTINA, PSJ. BUENAVENTURA, PSJ. SANTA JUSTINA Y PSJ. SANTA CLARA DEL BARRIO NUEVA FLORIDA DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3089143.0,
-   "avanceFisico": 0.0,
-   "inicio": "2024-07-11",
-   "fin": "2026-11-17"
-  },
-  {
    "codigo": "2478957",
    "cui": "2478957",
    "nombre": "CONSTRUCCION DE AMBIENTE ADMINISTRATIVO Y AMBIENTE DE USOS MULTIPLES EN LA I.E. JORGE BASADRE GROHMAN Nº 86002 DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
@@ -1959,18 +591,6 @@
    "fin": "2024-08-24"
   },
   {
-   "codigo": "2532186",
-   "cui": "2532186",
-   "nombre": "CREACION DE LA TROCHA CARROZABLE DEL SECTOR QOTUYOC RURI HASTA EL SECTOR HUELLAP DEL CENTRO POBLADO DE JATUN PONGOR DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2276314.0,
-   "avanceFisico": 0.0,
-   "inicio": "2024-12-26",
-   "fin": "2028-09-07"
-  },
-  {
    "codigo": "2560282",
    "cui": "2560282",
    "nombre": "ADQUISICION DE CAMION COMPACTADOR EN EL(LA) GERENCIA DE SERVICIOS PUBLICOS Y GESTION AMBIENTAL DE LA MUNICIPALIDAD DISTRITAL DE INDEPENDENCIA, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
@@ -1981,18 +601,6 @@
    "avanceFisico": 99.0,
    "inicio": "2024-08-28",
    "fin": "2026-01-03"
-  },
-  {
-   "codigo": "2533290",
-   "cui": "2533290",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE AGUA PARA RIEGO EN EL CASERIO DE SAN MARTIN, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2151097.4,
-   "avanceFisico": 0.0,
-   "inicio": "2024-07-18",
-   "fin": "2029-09-05"
   },
   {
    "codigo": "2531291",
@@ -2019,42 +627,6 @@
    "fin": "2024-06-07"
   },
   {
-   "codigo": "2652996",
-   "cui": "2652996",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE PROVISIÓN DE AGUA PARA RIEGO EN EN EL BLOQUE DE RIEGO MONTERREY DEL CENTRO POBLADO DE MONTERREY DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1485369.17,
-   "avanceFisico": 0.0,
-   "inicio": "2024-05-14",
-   "fin": "2029-05-08"
-  },
-  {
-   "codigo": "2640268",
-   "cui": "2640268",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) MASKAPU EN EL CENTRO POBLADO MARCAC, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2024,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1389183.71,
-   "avanceFisico": 0.0,
-   "inicio": "2024-04-01",
-   "fin": "2026-02-05"
-  },
-  {
-   "codigo": "2640090",
-   "cui": "2640090",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) PUENTE MIRAFLORES EN EL CENTRO POBLADO MARCAC, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2024,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1389183.71,
-   "avanceFisico": 0.0,
-   "inicio": "2024-03-01",
-   "fin": "2026-01-03"
-  },
-  {
    "codigo": "2536761",
    "cui": "2536761",
    "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DEL SISTEMA DE AGUA POTABLE Y ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL CASERÍO DE HUAYORURI DEL CENTRO POBLADO DE ATIPAYAN, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
@@ -2065,18 +637,6 @@
    "avanceFisico": 100.0,
    "inicio": "2024-02-08",
    "fin": "2024-05-08"
-  },
-  {
-   "codigo": "2571137",
-   "cui": "2571137",
-   "nombre": "CREACION DEL SERVICIO DE TRANSITABILIDAD VIAL INTERURBANA EN LOS TRAMOS JECANAJIRCA Y ORCONJIRCA, DEL CASERIO DE CHURAP DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1323957.74,
-   "avanceFisico": 0.0,
-   "inicio": "2024-01-27",
-   "fin": "2027-01-27"
   },
   {
    "codigo": "2570786",
@@ -2127,66 +687,6 @@
    "fin": "2024-04-01"
   },
   {
-   "codigo": "2637143",
-   "cui": "2637143",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE PROVISIÓN DE AGUA PARA RIEGO EN EL SECTOR CARACHUCO (MEDIANTE SISTEMA DE RIEGO TECNIFICADO) - CASERÍO DE CHINCAY DEL CENTRO POBLADO DE ATIPAYAN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 997924.92,
-   "avanceFisico": 0.0,
-   "inicio": "2024-05-01",
-   "fin": "2030-09-11"
-  },
-  {
-   "codigo": "2642845",
-   "cui": "2642845",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE PROVISIÓN DE AGUA PARA RIEGO EN EL SECTOR CRUZ PEANA CON UN SISTEMA DE RIEGO TECNIFICADO, CASERIO DE ACOPAMPA DEL CENTRO POBLADO DE ATIPAYAN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 926391.9,
-   "avanceFisico": 0.0,
-   "inicio": "2024-10-16",
-   "fin": "2030-06-01"
-  },
-  {
-   "codigo": "2640279",
-   "cui": "2640279",
-   "nombre": "RENOVACION DE PUENTE EN EL(LA) PURUSH RURI EN EL CENTRO POBLADO DE MONTERREY, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2024,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 872854.37,
-   "avanceFisico": 0.0,
-   "inicio": "2024-03-01",
-   "fin": "2025-04-17"
-  },
-  {
-   "codigo": "2648131",
-   "cui": "2648131",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE TRÁNSITO PEATONAL INTERURBANO O RURAL EN EL TRAMO SECTOR SEÑOR DE MAYO - SANTIAGO ANTUNEZ DE MAYOLO - CERRO CONDORHUAIN DE CENTRO POBLADO PACCHA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 695989.17,
-   "avanceFisico": 0.0,
-   "inicio": "2024-09-01",
-   "fin": "2028-06-07"
-  },
-  {
-   "codigo": "2595900",
-   "cui": "2595900",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE PROVISIÓN DE AGUA PARA RIEGO EN EL SECTOR PELLCO DEL CENTRO POBLADO MENOR CHAVIN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 683474.0,
-   "avanceFisico": 0.0,
-   "inicio": "2024-07-19",
-   "fin": "2026-05-07"
-  },
-  {
    "codigo": "2537882",
    "cui": "2537882",
    "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DEL SISTEMA DE AGUA POTABLE Y ALCANTARILLADO SANITARIO EN EL PSJ. TULLPARAJU, PSJ. SHALLAP, PSJ. WILCACOCHA Y EL PSJ. S/N EN EL SECTOR CHUA BAJO, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
@@ -2221,18 +721,6 @@
    "avanceFisico": 94.0,
    "inicio": "2024-09-05",
    "fin": "2028-01-06"
-  },
-  {
-   "codigo": "2661539",
-   "cui": "2661539",
-   "nombre": "REPARACION DE PTAR Y RESERVORIO CONSTRUCCION DE CAPTACION DE AGUA Y LÍNEA DE CONDUCCIÓN EN EL(LA) SISTEMA DE SANEAMIENTO BASICO DEL CASERIO DE URPAY EN EL CENTRO POBLADO ATIPAYAN, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 440250.82,
-   "avanceFisico": 0.0,
-   "inicio": "2024-09-01",
-   "fin": "2026-12-25"
   },
   {
    "codigo": "2654021",
@@ -2295,30 +783,6 @@
    "fin": "2026-12-24"
   },
   {
-   "codigo": "2568585",
-   "cui": "2568585",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE PRÁCTICA DEPORTIVA Y/O RECREATIVA DEL CASERIO DE LIRIO-OCOPAMPA DEL CENTRO POBLADO DE CURHUAZ DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2023,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1567561.25,
-   "avanceFisico": 0.0,
-   "inicio": "2023-02-01",
-   "fin": "2029-12-27"
-  },
-  {
-   "codigo": "2609612",
-   "cui": "2609612",
-   "nombre": "CONSTRUCCION DE PTAR Y CERCO PERIMETRICO EN EL(LA) TRATAMIENTO DE AGUA RESIDUALES EN LA LOCALIDAD MARIAN ALTO (MARIAN), DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "anio": 2023,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 714611.1,
-   "avanceFisico": 0.0,
-   "inicio": "2023-10-01",
-   "fin": "2024-12-01"
-  },
-  {
    "codigo": "2523436",
    "cui": "2523436",
    "nombre": "CREACION DE LOS SERVICIOS DE ENERGIA ELECTRICA EN EL SECTOR POCYAC, CASERIO DE RECRISH, CENTRO POBLADO DE PARIA DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
@@ -2353,18 +817,6 @@
    "avanceFisico": 69.9,
    "inicio": "2022-12-23",
    "fin": "2026-11-30"
-  },
-  {
-   "codigo": "2531101",
-   "cui": "2531101",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD EN LAS VÍAS LOCALES DEL CASERIO DE UNION SAN MIGUEL DE RECRISH EN EL CENTRO POBLADO PARIA, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2022,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3533691.39,
-   "avanceFisico": 0.0,
-   "inicio": "2022-07-01",
-   "fin": "2029-08-15"
   },
   {
    "codigo": "2504118",
@@ -2499,18 +951,6 @@
    "fin": "2023-05-15"
   },
   {
-   "codigo": "2472172",
-   "cui": "2472172",
-   "nombre": "¿REHABILITACIÓN DEL SISTEMA DE SANEAMIENTO BÁSICO DE LA LOCALIDAD DE PARIA WILCAHUAIN, DEL DISTRITO DE INDEPENDENCIA, PROVINCIA DE HUARAZ, REGIÓN ANCASH AFECTADA POR EL FENÓMENO DEL NIÑO COSTERO¿",
-   "anio": 2022,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 107124.58,
-   "avanceFisico": 0.0,
-   "inicio": "2022-01-03",
-   "fin": "2022-02-03"
-  },
-  {
    "codigo": "2457037",
    "cui": "2457037",
    "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL DE LOS PASAJES SANTA CRUZ, COJUP Y COLLICOCHA NORTE DEL SECTOR CHUA BAJO LOS OLIVOS DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
@@ -2595,18 +1035,6 @@
    "fin": "2023-05-05"
   },
   {
-   "codigo": "2527594",
-   "cui": "2527594",
-   "nombre": "CREACION DEL LOCAL COMUNAL MULTIUSOS DE LA COMUNIDAD DE HUAUYAHUILLCA DEL CENTRO POBLADO DE HUAUYAHUILLCA DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2021,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata,administración directa",
-   "monto": 219069.93,
-   "avanceFisico": 0.0,
-   "inicio": "2021-12-28",
-   "fin": "2022-11-29"
-  },
-  {
    "codigo": "2194647",
    "cui": "2194647",
    "nombre": "MEJORAMIENTO DE LA AV. PANORÁMICA DEL CRUCE DE LA URB. LAS LOMAS A LA CARRETERA DE HUANCHAC DEL SECTOR SÁNCHEZ CERRO, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
@@ -2629,18 +1057,6 @@
    "avanceFisico": 100.0,
    "inicio": "2020-02-01",
    "fin": "2026-12-30"
-  },
-  {
-   "codigo": "2479393",
-   "cui": "2479393",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS EDUCATIVOS DE LA INSTITUCIÓN EDUCATIVA N°86091 MANUEL GONZALES PRADA DE PICUP DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2020,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1227395.89,
-   "avanceFisico": 0.0,
-   "inicio": "2020-06-01",
-   "fin": "2028-09-13"
   },
   {
    "codigo": "2456120",
@@ -2703,18 +1119,6 @@
    "fin": "2019-09-15"
   },
   {
-   "codigo": "2467382",
-   "cui": "2467382",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA PARA RIEGO EN EL SECTOR MONTE RURI - ALPACHUCCHU DEL CENTRO POBLADO DE MARCAC DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2019,
-   "estado": "Plazo vencido",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 340334.69,
-   "avanceFisico": 0.0,
-   "inicio": "2019-11-01",
-   "fin": "2020-05-30"
-  },
-  {
    "codigo": "2193666",
    "cui": "2193666",
    "nombre": "MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS DE AGUA POTABLE Y DESAGUE EN EL BARRIO DE NUEVA FLORIDA, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
@@ -2749,18 +1153,6 @@
    "avanceFisico": 50.1,
    "inicio": "2018-08-01",
    "fin": "2027-11-17"
-  },
-  {
-   "codigo": "2382794",
-   "cui": "2382794",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE EDUCACIÓN EN LA INSTITUCION EDUCATIVA N° 86088 SEÑOR DE LOS MILAGROS DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2018,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 3957098.68,
-   "avanceFisico": 0.0,
-   "inicio": "2018-10-01",
-   "fin": "2029-04-11"
   },
   {
    "codigo": "2385729",
