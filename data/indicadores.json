@@ -1,5 +1,5 @@
 {
- "tipo": "ejemplo",
+ "tipo": "mixto",
  "items": [
   {
    "id": "KPI-01",
@@ -8,14 +8,16 @@
    "icono": "billetera",
    "nombre": "Ejecución del presupuesto",
    "queMide": "Cuánto del presupuesto del año ya se gastó en bienes, servicios u obras recibidos.",
-   "num": 75436911,
-   "den": 117870174,
+   "num": 95349187.27,
+   "den": 160972846.0,
    "meta": 88,
    "unidad": "%",
    "etiquetaNum": "Devengado (S/)",
    "etiquetaDen": "PIM (S/)",
    "fuente": "MEF – Consulta Amigable",
-   "calculo": "devengado ÷ PIM × 100"
+   "calculo": "devengado ÷ PIM × 100",
+   "tipo": "real",
+   "periodo": "2026"
   },
   {
    "id": "KPI-02",
