@@ -8,7 +8,7 @@ página sigue mostrando la última fecha de corte buena de esa fuente.
 Estado de cada fuente (ir completando y probando una por una):
   [x] contrataciones  OECE / SEACE – OCDS por año (scripts/fuente_oece.py)
   [x] presupuesto     MEF – Consulta Amigable, CSV de datos abiertos (scripts/fuente_mef.py)
-  [ ] proyectos       MEF – Invierte.pe, consulta avanzada (sin API: lectura)
+  [x] proyectos       MEF – Banco de Inversiones, CSV de datos abiertos (scripts/fuente_invierte.py)
   [ ] obras           Contraloría – Infobras (por revisar si permite lectura)
   [~] indicadores     KPI-01 real (presupuesto); KPI-02/03/04 pendientes (Programa de Incentivos)
 
@@ -77,8 +77,12 @@ def sync_presupuesto():
 
 
 def sync_proyectos():
-    """Invierte.pe. Salida: {"tipo":"real","items":[{cui,nombre,funcion,anio,fase,costo,devengadoAcum,avanceFinanciero}]}"""
-    raise NotImplementedError("Falta implementar la consulta de Invierte.pe")
+    """MEF – Banco de Inversiones (Invierte.pe), datos abiertos. Ver scripts/fuente_invierte.py."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import fuente_invierte
+    datos = fuente_invierte.sincronizar(DATA)
+    guardar("proyectos", datos)
+    return {"desde": min(i["anio"] for i in datos["items"])}
 
 
 def sync_obras():
