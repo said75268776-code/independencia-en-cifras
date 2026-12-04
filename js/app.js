@@ -754,7 +754,8 @@
       mide: "Cuánto dinero asigna la municipalidad a la función Salud cada año (PIM) y cuánto llega a gastar (devengado).",
       importa: "Muestra qué prioridad le da la gestión municipal a la salud con su propio presupuesto.",
       quien: "Es solo el dinero de la municipalidad. El gasto del MINSA y del Gobierno Regional en los centros de salud del distrito no aparece aquí.",
-      fuente: "MEF – Consulta Amigable", url: "https://apps5.mineco.gob.pe/transparencia/Navegador/default.aspx", frecuencia: "Diaria (se tomaría semanal)", pasos: 2 },
+      fuente: "MEF – Consulta Amigable", url: "https://apps5.mineco.gob.pe/transparencia/Navegador/default.aspx", frecuencia: "Diaria (se toma semanal)", pasos: 4,
+      verificado: "Comparado con la Consulta Amigable del MEF el 4 de diciembre de 2026 (año 2024): coinciden el PIA, el PIM y el devengado de la municipalidad y de la función Salud." },
     { id: "vigilancia", ic: "alerta", titulo: "Infecciones respiratorias", corto: "Casos semanales de IRA y neumonías notificados.",
       mide: "Casos notificados de infecciones respiratorias agudas (IRA) y de neumonías en menores de 5 años y mayores de 60, por semana epidemiológica.",
       importa: "Sirve como alerta temprana, por ejemplo en temporada de heladas o de lluvias, cuando suben los casos en niños y adultos mayores.",
@@ -1041,7 +1042,7 @@
   const pasosLista = (t) => `<ul class="pasos">${PASOS.map((p, i) => `<li class="${i < pasosDe(t) ? "hecho" : ""}"><span class="paso-ico" aria-hidden="true">${i < pasosDe(t) ? "✓" : i + 1}</span>${esc(p)}<span class="sr-only">${i < pasosDe(t) ? " (hecho)" : " (pendiente)"}</span></li>`).join("")}</ul>`;
   const bloqueQuien = (t, extra = "") => `<div class="info section"><div><b>¿De quién son estos datos?</b><br>${esc(t.quien)} ${extra}<a href="#salud-leer">Más sobre cómo leerlos →</a></div></div>`;
   const bloqueVerificacion = (t) => `<div class="grid grid-2 section">
-        <div class="card"><h2>${ico("check")} Avance de la verificación</h2>${pasosLista(t)}<p class="sub" style="margin-top:10px">Falta comparar estas cifras con la fuente oficial. Si encuentras una diferencia, avísanos.</p></div>
+        <div class="card"><h2>${ico("check")} Avance de la verificación</h2>${pasosLista(t)}<p class="sub" style="margin-top:10px">${t.verificado ? esc(t.verificado) : "Falta comparar estas cifras con la fuente oficial. Si encuentras una diferencia, avísanos."}</p></div>
         <div class="card link-card card-salud"><h2>${ico("enlace")} Verifícalo en la fuente</h2><p class="what">${esc(t.fuente)}</p><a class="btn btn-c" href="${esc(t.url)}" target="_blank" rel="noopener">Abrir fuente oficial ${ico("enlace")}</a></div>
       </div>`;
 
