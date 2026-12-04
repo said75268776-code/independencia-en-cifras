@@ -113,10 +113,10 @@
    "anio": 2026,
    "fase": "Ejecución",
    "costo": 2515060.54,
-   "devengadoAcum": 124431.04,
-   "avanceFinanciero": 4.9,
+   "devengadoAcum": 125214.76,
+   "avanceFinanciero": 5.0,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 124431.04,
+   "devengadoAnio": 125214.76,
    "beneficiarios": 332
   },
   {
@@ -1023,10 +1023,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 1210342.47,
-   "devengadoAcum": 297063.3,
-   "avanceFinanciero": 24.5,
+   "devengadoAcum": 300063.3,
+   "avanceFinanciero": 24.8,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 297063.3,
+   "devengadoAnio": 300063.3,
    "beneficiarios": 1030
   },
   {
@@ -1725,10 +1725,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 2218849.46,
-   "devengadoAcum": 1122993.09,
-   "avanceFinanciero": 50.6,
+   "devengadoAcum": 1124993.09,
+   "avanceFinanciero": 50.7,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1122993.09,
+   "devengadoAnio": 1124993.09,
    "beneficiarios": 617
   },
   {
@@ -2232,10 +2232,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 564093.0,
-   "devengadoAcum": 15000.0,
-   "avanceFinanciero": 2.7,
+   "devengadoAcum": 364750.91,
+   "avanceFinanciero": 64.7,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 15000.0,
+   "devengadoAnio": 364750.91,
    "beneficiarios": 0
   },
   {
@@ -2258,10 +2258,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 545384.82,
-   "devengadoAcum": 99148.35,
-   "avanceFinanciero": 18.2,
+   "devengadoAcum": 455955.71,
+   "avanceFinanciero": 83.6,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 71148.35,
+   "devengadoAnio": 427955.71,
    "beneficiarios": 211
   },
   {
@@ -2427,10 +2427,10 @@
    "anio": 2023,
    "fase": "Ejecución",
    "costo": 2002841.64,
-   "devengadoAcum": 224997.97,
-   "avanceFinanciero": 11.2,
+   "devengadoAcum": 511864.84,
+   "avanceFinanciero": 25.6,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 224997.97,
+   "devengadoAnio": 511864.84,
    "beneficiarios": 524
   },
   {
@@ -2893,12 +2893,12 @@
    "nombre": "CREACION DE LOS SERVICIOS DE MOVILIDAD URBANA A TRAVÉS DE PISTAS Y VEREDAS DEL PASAJE SAN ALEJANDRO Y SAN LUIS EN EL BARRIO DE COCHAC, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
    "funcion": "Transporte",
    "anio": 2022,
-   "fase": "Ejecución",
+   "fase": "Funcionamiento",
    "costo": 1130426.22,
-   "devengadoAcum": 830087.37,
-   "avanceFinanciero": 73.4,
+   "devengadoAcum": 1094423.94,
+   "avanceFinanciero": 96.8,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 794435.37,
+   "devengadoAnio": 1058771.94,
    "beneficiarios": 172
   },
   {
@@ -3168,10 +3168,10 @@
    "anio": 2021,
    "fase": "Ejecución",
    "costo": 2260462.47,
-   "devengadoAcum": 1445207.25,
-   "avanceFinanciero": 63.9,
+   "devengadoAcum": 1469357.25,
+   "avanceFinanciero": 65.0,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1403207.25,
+   "devengadoAnio": 1427357.25,
    "beneficiarios": 56
   },
   {
@@ -3558,10 +3558,10 @@
    "anio": 2019,
    "fase": "Funcionamiento",
    "costo": 1284040.56,
-   "devengadoAcum": 1050631.98,
-   "avanceFinanciero": 81.8,
+   "devengadoAcum": 1160724.17,
+   "avanceFinanciero": 90.4,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 63872.83,
+   "devengadoAnio": 173965.02,
    "beneficiarios": 1926
   },
   {
@@ -3805,10 +3805,10 @@
    "anio": 2016,
    "fase": "Ejecución",
    "costo": 43357826.78,
-   "devengadoAcum": 30456476.05,
-   "avanceFinanciero": 70.2,
+   "devengadoAcum": 30460976.05,
+   "avanceFinanciero": 70.3,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 11790627.7,
+   "devengadoAnio": 11795127.7,
    "beneficiarios": 3475
   },
   {
@@ -4247,10 +4247,10 @@
    "anio": 2010,
    "fase": "Funcionamiento",
    "costo": 3866397.22,
-   "devengadoAcum": 3786455.79,
-   "avanceFinanciero": 97.9,
+   "devengadoAcum": 3812643.06,
+   "avanceFinanciero": 98.6,
    "tipo": "Pip menor (snip)",
-   "devengadoAnio": 3187630.57,
+   "devengadoAnio": 3213817.84,
    "beneficiarios": 425
   },
   {
