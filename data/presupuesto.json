@@ -56,6 +56,83 @@
      "pim": 9989239.0,
      "devengado": 9989238.91
     }
+   ],
+   "porFuncion": [
+    {
+     "nombre": "Transporte",
+     "pim": 20966201.0,
+     "devengado": 15740413.76
+    },
+    {
+     "nombre": "Planeamiento, gestion y reserva de contingencia",
+     "pim": 13693330.0,
+     "devengado": 11684734.31
+    },
+    {
+     "nombre": "Deuda publica",
+     "pim": 9989239.0,
+     "devengado": 9989238.91
+    },
+    {
+     "nombre": "Orden publico y seguridad",
+     "pim": 7688655.0,
+     "devengado": 1149848.65
+    },
+    {
+     "nombre": "Saneamiento",
+     "pim": 4231290.0,
+     "devengado": 2835229.42
+    },
+    {
+     "nombre": "Ambiente",
+     "pim": 2990677.0,
+     "devengado": 2803930.11
+    },
+    {
+     "nombre": "Vivienda y desarrollo urbano",
+     "pim": 2108601.0,
+     "devengado": 1512303.35
+    },
+    {
+     "nombre": "Proteccion social",
+     "pim": 1571076.0,
+     "devengado": 1545034.93
+    },
+    {
+     "nombre": "Cultura y deporte",
+     "pim": 1489897.0,
+     "devengado": 1444772.99
+    },
+    {
+     "nombre": "Energia",
+     "pim": 722497.0,
+     "devengado": 12190.36
+    },
+    {
+     "nombre": "Educacion",
+     "pim": 492671.0,
+     "devengado": 426250.76
+    },
+    {
+     "nombre": "Agropecuaria",
+     "pim": 355709.0,
+     "devengado": 215713.34
+    },
+    {
+     "nombre": "Turismo",
+     "pim": 11000.0,
+     "devengado": 3000.0
+    },
+    {
+     "nombre": "Comunicaciones",
+     "pim": 8000.0,
+     "devengado": 0.0
+    },
+    {
+     "nombre": "Salud",
+     "pim": 6155.0,
+     "devengado": 6155.0
+    }
    ]
   },
   "2019": {
@@ -111,6 +188,83 @@
      "nombre": "Servicio de la deuda publica",
      "pim": 2044000.0,
      "devengado": 780705.4
+    }
+   ],
+   "porFuncion": [
+    {
+     "nombre": "Planeamiento, gestion y reserva de contingencia",
+     "pim": 14850227.0,
+     "devengado": 12307086.96
+    },
+    {
+     "nombre": "Saneamiento",
+     "pim": 13191849.0,
+     "devengado": 7181389.39
+    },
+    {
+     "nombre": "Transporte",
+     "pim": 11317135.0,
+     "devengado": 7816834.68
+    },
+    {
+     "nombre": "Orden publico y seguridad",
+     "pim": 8049905.0,
+     "devengado": 7662793.61
+    },
+    {
+     "nombre": "Educacion",
+     "pim": 3984266.0,
+     "devengado": 585601.05
+    },
+    {
+     "nombre": "Ambiente",
+     "pim": 3254716.0,
+     "devengado": 3022413.57
+    },
+    {
+     "nombre": "Agropecuaria",
+     "pim": 2360220.0,
+     "devengado": 1572483.81
+    },
+    {
+     "nombre": "Deuda publica",
+     "pim": 2044000.0,
+     "devengado": 780705.4
+    },
+    {
+     "nombre": "Salud",
+     "pim": 1936473.0,
+     "devengado": 1862755.28
+    },
+    {
+     "nombre": "Energia",
+     "pim": 1839370.0,
+     "devengado": 692763.14
+    },
+    {
+     "nombre": "Vivienda y desarrollo urbano",
+     "pim": 1042379.0,
+     "devengado": 934589.1
+    },
+    {
+     "nombre": "Proteccion social",
+     "pim": 886149.0,
+     "devengado": 825778.56
+    },
+    {
+     "nombre": "Comunicaciones",
+     "pim": 789964.0,
+     "devengado": 786657.75
+    },
+    {
+     "nombre": "Turismo",
+     "pim": 471213.0,
+     "devengado": 427689.81
+    },
+    {
+     "nombre": "Cultura y deporte",
+     "pim": 31500.0,
+     "devengado": 4000.0
     }
    ]
   },
@@ -168,6 +322,93 @@
      "pim": 1609846.0,
      "devengado": 0.0
     }
+   ],
+   "porFuncion": [
+    {
+     "nombre": "Planeamiento, gestion y reserva de contingencia",
+     "pim": 14052954.0,
+     "devengado": 10306355.74
+    },
+    {
+     "nombre": "Saneamiento",
+     "pim": 12849786.0,
+     "devengado": 7289496.71
+    },
+    {
+     "nombre": "Transporte",
+     "pim": 11194554.0,
+     "devengado": 6245931.89
+    },
+    {
+     "nombre": "Ambiente",
+     "pim": 4031776.0,
+     "devengado": 3053196.68
+    },
+    {
+     "nombre": "Educacion",
+     "pim": 3418165.0,
+     "devengado": 3066263.21
+    },
+    {
+     "nombre": "Agropecuaria",
+     "pim": 3128209.0,
+     "devengado": 1661546.63
+    },
+    {
+     "nombre": "Orden publico y seguridad",
+     "pim": 2503413.0,
+     "devengado": 2071901.34
+    },
+    {
+     "nombre": "Energia",
+     "pim": 2135319.0,
+     "devengado": 1582734.5
+    },
+    {
+     "nombre": "Vivienda y desarrollo urbano",
+     "pim": 2114235.0,
+     "devengado": 501451.49
+    },
+    {
+     "nombre": "Deuda publica",
+     "pim": 1609846.0,
+     "devengado": 0.0
+    },
+    {
+     "nombre": "Trabajo",
+     "pim": 1232602.0,
+     "devengado": 1114362.67
+    },
+    {
+     "nombre": "Proteccion social",
+     "pim": 768745.0,
+     "devengado": 668698.2
+    },
+    {
+     "nombre": "Salud",
+     "pim": 643419.0,
+     "devengado": 283419.0
+    },
+    {
+     "nombre": "Cultura y deporte",
+     "pim": 112000.0,
+     "devengado": 18000.0
+    },
+    {
+     "nombre": "Mineria",
+     "pim": 36500.0,
+     "devengado": 3660.0
+    },
+    {
+     "nombre": "Turismo",
+     "pim": 32485.0,
+     "devengado": 29733.65
+    },
+    {
+     "nombre": "Comunicaciones",
+     "pim": 2000.0,
+     "devengado": 0.0
+    }
    ]
   },
   "2021": {
@@ -218,6 +459,83 @@
      "nombre": "Adquisición de activos no financieros",
      "pim": 40525746.0,
      "devengado": 16714384.3
+    }
+   ],
+   "porFuncion": [
+    {
+     "nombre": "Planeamiento, gestion y reserva de contingencia",
+     "pim": 17771182.0,
+     "devengado": 13335986.59
+    },
+    {
+     "nombre": "Saneamiento",
+     "pim": 16888687.0,
+     "devengado": 5005938.48
+    },
+    {
+     "nombre": "Transporte",
+     "pim": 12228858.0,
+     "devengado": 4740771.89
+    },
+    {
+     "nombre": "Ambiente",
+     "pim": 4957002.0,
+     "devengado": 4526938.92
+    },
+    {
+     "nombre": "Agropecuaria",
+     "pim": 4721308.0,
+     "devengado": 2556985.54
+    },
+    {
+     "nombre": "Orden publico y seguridad",
+     "pim": 3624724.0,
+     "devengado": 3010949.76
+    },
+    {
+     "nombre": "Cultura y deporte",
+     "pim": 2561180.0,
+     "devengado": 1998514.83
+    },
+    {
+     "nombre": "Vivienda y desarrollo urbano",
+     "pim": 2228805.0,
+     "devengado": 1999100.37
+    },
+    {
+     "nombre": "Educacion",
+     "pim": 927589.0,
+     "devengado": 360179.54
+    },
+    {
+     "nombre": "Proteccion social",
+     "pim": 823955.0,
+     "devengado": 776888.18
+    },
+    {
+     "nombre": "Trabajo",
+     "pim": 693820.0,
+     "devengado": 684336.41
+    },
+    {
+     "nombre": "Energia",
+     "pim": 616720.0,
+     "devengado": 349656.63
+    },
+    {
+     "nombre": "Salud",
+     "pim": 443537.0,
+     "devengado": 367537.0
+    },
+    {
+     "nombre": "Turismo",
+     "pim": 2500.0,
+     "devengado": 0.0
+    },
+    {
+     "nombre": "Comunicaciones",
+     "pim": 2000.0,
+     "devengado": 2000.0
     }
    ]
   },
@@ -270,6 +588,73 @@
      "pim": 77067067.0,
      "devengado": 22297461.33
     }
+   ],
+   "porFuncion": [
+    {
+     "nombre": "Transporte",
+     "pim": 31574205.0,
+     "devengado": 6989086.29
+    },
+    {
+     "nombre": "Saneamiento",
+     "pim": 29517599.0,
+     "devengado": 13109378.14
+    },
+    {
+     "nombre": "Planeamiento, gestion y reserva de contingencia",
+     "pim": 24592807.0,
+     "devengado": 14852828.99
+    },
+    {
+     "nombre": "Educacion",
+     "pim": 5565797.0,
+     "devengado": 1421711.08
+    },
+    {
+     "nombre": "Cultura y deporte",
+     "pim": 5194521.0,
+     "devengado": 1708801.92
+    },
+    {
+     "nombre": "Agropecuaria",
+     "pim": 5094612.0,
+     "devengado": 2468885.71
+    },
+    {
+     "nombre": "Ambiente",
+     "pim": 4504397.0,
+     "devengado": 4243095.74
+    },
+    {
+     "nombre": "Salud",
+     "pim": 3548450.0,
+     "devengado": 366465.85
+    },
+    {
+     "nombre": "Orden publico y seguridad",
+     "pim": 2401457.0,
+     "devengado": 2299111.21
+    },
+    {
+     "nombre": "Energia",
+     "pim": 1486298.0,
+     "devengado": 882969.27
+    },
+    {
+     "nombre": "Proteccion social",
+     "pim": 913616.0,
+     "devengado": 884878.52
+    },
+    {
+     "nombre": "Vivienda y desarrollo urbano",
+     "pim": 747991.0,
+     "devengado": 545925.0
+    },
+    {
+     "nombre": "Turismo",
+     "pim": 87100.0,
+     "devengado": 87100.0
+    }
    ]
   },
   "2023": {
@@ -320,6 +705,83 @@
      "nombre": "Adquisición de activos no financieros",
      "pim": 91542222.0,
      "devengado": 23486618.9
+    }
+   ],
+   "porFuncion": [
+    {
+     "nombre": "Planeamiento, gestion y reserva de contingencia",
+     "pim": 28900858.0,
+     "devengado": 21212289.8
+    },
+    {
+     "nombre": "Saneamiento",
+     "pim": 26408106.0,
+     "devengado": 12813849.44
+    },
+    {
+     "nombre": "Educacion",
+     "pim": 23203936.0,
+     "devengado": 2592828.86
+    },
+    {
+     "nombre": "Transporte",
+     "pim": 17405587.0,
+     "devengado": 5214937.48
+    },
+    {
+     "nombre": "Agropecuaria",
+     "pim": 13054959.0,
+     "devengado": 1242944.86
+    },
+    {
+     "nombre": "Ambiente",
+     "pim": 7143787.0,
+     "devengado": 6379728.92
+    },
+    {
+     "nombre": "Salud",
+     "pim": 4251316.0,
+     "devengado": 1173064.23
+    },
+    {
+     "nombre": "Orden publico y seguridad",
+     "pim": 4034057.0,
+     "devengado": 3514261.13
+    },
+    {
+     "nombre": "Cultura y deporte",
+     "pim": 3705649.0,
+     "devengado": 3255806.55
+    },
+    {
+     "nombre": "Vivienda y desarrollo urbano",
+     "pim": 3126653.0,
+     "devengado": 658550.56
+    },
+    {
+     "nombre": "Energia",
+     "pim": 2442075.0,
+     "devengado": 419989.02
+    },
+    {
+     "nombre": "Proteccion social",
+     "pim": 1285643.0,
+     "devengado": 1236802.9
+    },
+    {
+     "nombre": "Trabajo",
+     "pim": 398619.0,
+     "devengado": 356144.22
+    },
+    {
+     "nombre": "Industria",
+     "pim": 158944.0,
+     "devengado": 8509.6
+    },
+    {
+     "nombre": "Turismo",
+     "pim": 94436.0,
+     "devengado": 88216.0
     }
    ]
   },
@@ -372,6 +834,83 @@
      "pim": 78224334.0,
      "devengado": 33549886.55
     }
+   ],
+   "porFuncion": [
+    {
+     "nombre": "Planeamiento, gestion y reserva de contingencia",
+     "pim": 30143729.0,
+     "devengado": 20258587.41
+    },
+    {
+     "nombre": "Transporte",
+     "pim": 27178566.0,
+     "devengado": 11993255.06
+    },
+    {
+     "nombre": "Educacion",
+     "pim": 13138468.0,
+     "devengado": 1961551.32
+    },
+    {
+     "nombre": "Saneamiento",
+     "pim": 12161394.0,
+     "devengado": 7284014.79
+    },
+    {
+     "nombre": "Agropecuaria",
+     "pim": 7236414.0,
+     "devengado": 3774020.32
+    },
+    {
+     "nombre": "Ambiente",
+     "pim": 5795852.0,
+     "devengado": 5409773.89
+    },
+    {
+     "nombre": "Salud",
+     "pim": 5316523.0,
+     "devengado": 3738759.2
+    },
+    {
+     "nombre": "Proteccion social",
+     "pim": 4233472.0,
+     "devengado": 2862083.59
+    },
+    {
+     "nombre": "Energia",
+     "pim": 3431783.0,
+     "devengado": 804449.92
+    },
+    {
+     "nombre": "Vivienda y desarrollo urbano",
+     "pim": 3352894.0,
+     "devengado": 2977180.79
+    },
+    {
+     "nombre": "Orden publico y seguridad",
+     "pim": 3252671.0,
+     "devengado": 2900751.3
+    },
+    {
+     "nombre": "Cultura y deporte",
+     "pim": 844992.0,
+     "devengado": 640847.58
+    },
+    {
+     "nombre": "Trabajo",
+     "pim": 671189.0,
+     "devengado": 626431.26
+    },
+    {
+     "nombre": "Turismo",
+     "pim": 459804.0,
+     "devengado": 385505.69
+    },
+    {
+     "nombre": "Industria",
+     "pim": 150435.0,
+     "devengado": 69446.9
+    }
    ]
   },
   "2025": {
@@ -423,6 +962,83 @@
      "pim": 77436037.0,
      "devengado": 46391762.52
     }
+   ],
+   "porFuncion": [
+    {
+     "nombre": "Transporte",
+     "pim": 30894689.0,
+     "devengado": 15722650.38
+    },
+    {
+     "nombre": "Planeamiento, gestion y reserva de contingencia",
+     "pim": 23556384.0,
+     "devengado": 19514168.19
+    },
+    {
+     "nombre": "Educacion",
+     "pim": 13150723.0,
+     "devengado": 5817370.78
+    },
+    {
+     "nombre": "Ambiente",
+     "pim": 10817764.0,
+     "devengado": 9561253.5
+    },
+    {
+     "nombre": "Saneamiento",
+     "pim": 10019165.0,
+     "devengado": 6220989.28
+    },
+    {
+     "nombre": "Agropecuaria",
+     "pim": 7804636.0,
+     "devengado": 5544300.61
+    },
+    {
+     "nombre": "Orden publico y seguridad",
+     "pim": 7789267.0,
+     "devengado": 7086342.47
+    },
+    {
+     "nombre": "Vivienda y desarrollo urbano",
+     "pim": 4992578.0,
+     "devengado": 3647645.34
+    },
+    {
+     "nombre": "Proteccion social",
+     "pim": 3518751.0,
+     "devengado": 3234169.03
+    },
+    {
+     "nombre": "Energia",
+     "pim": 3312871.0,
+     "devengado": 3147037.12
+    },
+    {
+     "nombre": "Salud",
+     "pim": 1353371.0,
+     "devengado": 1038439.47
+    },
+    {
+     "nombre": "Trabajo",
+     "pim": 914516.0,
+     "devengado": 885740.34
+    },
+    {
+     "nombre": "Cultura y deporte",
+     "pim": 662719.0,
+     "devengado": 127395.0
+    },
+    {
+     "nombre": "Turismo",
+     "pim": 523458.0,
+     "devengado": 383477.59
+    },
+    {
+     "nombre": "Industria",
+     "pim": 186119.0,
+     "devengado": 71890.0
+    }
    ]
   },
   "2026": {
@@ -473,6 +1089,83 @@
      "nombre": "Adquisición de activos no financieros",
      "pim": 101071730.0,
      "devengado": 53180327.53
+    }
+   ],
+   "porFuncion": [
+    {
+     "nombre": "Transporte",
+     "pim": 37551547.0,
+     "devengado": 20125710.72
+    },
+    {
+     "nombre": "Planeamiento, gestion y reserva de contingencia",
+     "pim": 30878894.0,
+     "devengado": 23379361.62
+    },
+    {
+     "nombre": "Saneamiento",
+     "pim": 27270197.0,
+     "devengado": 10187439.61
+    },
+    {
+     "nombre": "Educacion",
+     "pim": 17630388.0,
+     "devengado": 9722924.3
+    },
+    {
+     "nombre": "Ambiente",
+     "pim": 13450380.0,
+     "devengado": 7855243.23
+    },
+    {
+     "nombre": "Vivienda y desarrollo urbano",
+     "pim": 7627389.0,
+     "devengado": 5061063.41
+    },
+    {
+     "nombre": "Cultura y deporte",
+     "pim": 7623223.0,
+     "devengado": 5969384.08
+    },
+    {
+     "nombre": "Orden publico y seguridad",
+     "pim": 7324896.0,
+     "devengado": 5409704.11
+    },
+    {
+     "nombre": "Agropecuaria",
+     "pim": 4304500.0,
+     "devengado": 3130127.44
+    },
+    {
+     "nombre": "Proteccion social",
+     "pim": 4187181.0,
+     "devengado": 3258030.71
+    },
+    {
+     "nombre": "Salud",
+     "pim": 1356443.0,
+     "devengado": 1149290.53
+    },
+    {
+     "nombre": "Energia",
+     "pim": 1017992.0,
+     "devengado": 256898.81
+    },
+    {
+     "nombre": "Turismo",
+     "pim": 427238.0,
+     "devengado": 344857.96
+    },
+    {
+     "nombre": "Trabajo",
+     "pim": 399839.0,
+     "devengado": 332190.34
+    },
+    {
+     "nombre": "Industria",
+     "pim": 240000.0,
+     "devengado": 233889.38
     }
    ]
   }

@@ -41,6 +41,12 @@
    "desde": 2026,
    "tipo": "real",
    "corte": "2026-12-04"
+  },
+  "vigilancia": {
+   "nombre": "MINSA – CDC, vigilancia de IRA",
+   "desde": 2018,
+   "tipo": "real",
+   "corte": "2025-12-31"
   }
  }
 }
