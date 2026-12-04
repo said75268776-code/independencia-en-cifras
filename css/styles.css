@@ -365,3 +365,82 @@ tbody tr:hover { background: var(--card-2); }
   .sidebar, .demo-banner, .splash, .menu-overlay { display: none !important; }
   .shell { display: block; }
 }
+
+/* ================= Portada y sección Salud ================= */
+:root { --cyan: #38bdf8; }
+.portada { max-width: 1040px; margin: 0 auto; }
+.portada-head { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 12px; padding: clamp(10px, 4vw, 40px) 0 26px; }
+.portada-head h1 { font-size: clamp(32px, 6vw, 54px); line-height: 1.05; margin: 6px 0 0; letter-spacing: -0.02em; font-weight: 600; text-wrap: balance; }
+.portada-head p { margin: 0; color: var(--ink-2); max-width: 54ch; font-size: 17px; }
+.brand-mark.grande { width: 84px; height: 84px; font-size: 24px; }
+.puertas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.puerta {
+  display: flex; flex-direction: column; gap: 16px; text-decoration: none; color: var(--ink);
+  background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 26px;
+  transition: transform .25s var(--ease), box-shadow .25s, border-color .25s;
+}
+.puerta:hover, .puerta:focus-visible { transform: translateY(-4px); }
+.puerta-gestion { border-color: rgba(44,182,125,.5); }
+.puerta-gestion:hover { box-shadow: 0 0 34px rgba(44,182,125,.22); border-color: var(--green); }
+.puerta-salud { border-color: rgba(56,189,248,.5); }
+.puerta-salud:hover { box-shadow: 0 0 34px rgba(56,189,248,.22); border-color: var(--cyan); }
+.puerta-ico { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; font-size: 26px; border: 2px solid; }
+.puerta-gestion .puerta-ico { color: var(--green); border-color: var(--green); box-shadow: 0 0 18px rgba(44,182,125,.35); }
+.puerta-salud .puerta-ico { color: var(--cyan); border-color: var(--cyan); box-shadow: 0 0 18px rgba(56,189,248,.35); }
+.puerta-txt { display: flex; flex-direction: column; gap: 6px; }
+.puerta-titulo { font-size: 24px; font-weight: 600; letter-spacing: -0.01em; }
+.puerta-sub { color: var(--ink-2); font-size: 15px; }
+.puerta-cifras { display: flex; flex-wrap: wrap; gap: 8px; }
+.puerta-cifras span { background: var(--card-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 13px; color: var(--ink-2); }
+.puerta-cifras b { color: var(--ink); font-weight: 600; }
+.puerta-ir { margin-top: auto; font-weight: 600; }
+.puerta-gestion .puerta-ir { color: var(--green); }
+.puerta-salud .puerta-ir { color: var(--cyan); }
+
+.card-salud { border-color: rgba(56,189,248,.55); box-shadow: 0 0 0 1px rgba(56,189,248,.15), 0 0 28px rgba(56,189,248,.08); }
+.plain b.c { color: var(--cyan); }
+.btn-c { border-color: var(--cyan); }
+.btn-c:hover { background: rgba(56,189,248,.12); box-shadow: 0 0 18px rgba(56,189,248,.3); }
+.btn-mini { min-height: 32px; padding: 4px 12px; font-size: 13px; border-color: var(--cyan); }
+.modulos.salud { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.modulos.salud .q-ico, .modulos.salud a:nth-child(even) .q-ico { border-color: var(--cyan); color: var(--cyan); }
+.modulos.salud a:hover { border-color: var(--cyan); box-shadow: 0 0 22px rgba(56,189,248,.18); }
+.seccion-titulo { font-size: 18px; font-weight: 600; margin: 28px 0 12px; color: var(--ink-2); }
+.prox { display: flex; gap: 14px; align-items: flex-start; border-style: dashed; }
+.prox .q-ico { width: 40px; height: 40px; border-radius: 50%; border: 2px solid var(--line); color: var(--ink-3); display: grid; place-items: center; font-size: 18px; flex: none; }
+.prox h2 { flex-wrap: wrap; }
+.salto { display: flex; gap: 14px; align-items: center; text-decoration: none; color: var(--ink); }
+.salto .q-ico { width: 42px; height: 42px; border-radius: 50%; border: 2px solid var(--cyan); color: var(--cyan); display: grid; place-items: center; font-size: 19px; flex: none; }
+.salto .sub { margin: 4px 0 0; }
+.lista-simple { margin: 8px 0 0; padding-left: 18px; color: var(--ink-2); display: flex; flex-direction: column; gap: 8px; }
+.lista-simple b { color: var(--ink); }
+.mapa { height: clamp(320px, 55vh, 520px); border-radius: 16px; overflow: hidden; background: var(--card-2); }
+.leaflet-popup-content { font-family: var(--font); font-size: 13px; }
+
+/* Menú: grupo, volver y salto a la otra sección */
+.nav .nav-grupo { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); padding: 14px 12px 4px; }
+.nav .nav-volver { color: var(--ink-3); }
+.nav .nav-otra { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 10px; }
+body[data-seccion="salud"] .nav a[aria-current="page"] { border-color: var(--cyan); background: rgba(56,189,248,.08); box-shadow: 0 0 16px rgba(56,189,248,.12) inset; }
+body[data-seccion="salud"] .nav a[aria-current="page"] .i { color: var(--cyan); }
+body[data-seccion="salud"] .update-chip .dot { background: var(--cyan); }
+
+@media (max-width: 760px) {
+  .puertas { grid-template-columns: minmax(0, 1fr); }
+  .puerta { padding: 22px; }
+  .puerta-titulo { font-size: 21px; }
+}
+
+/* ---- Temas de salud ---- */
+.prox-link { color: inherit; text-decoration: none; transition: border-color .2s, transform .2s, box-shadow .2s; }
+.prox-link:hover, .prox-link:focus-visible { border-color: #38bdf8; transform: translateY(-2px); box-shadow: 0 0 0 1px rgba(56,189,248,.25), 0 8px 24px rgba(56,189,248,.08); }
+.prox-link:hover .q-ico { border-color: #38bdf8; color: #38bdf8; }
+.prox-ir { display: inline-block; margin-top: 10px; font-size: 13px; font-weight: 600; color: #38bdf8; }
+.pasos { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.pasos li { display: flex; align-items: center; gap: 10px; color: var(--ink-3); font-size: 14px; }
+.pasos li.hecho { color: var(--ink); }
+.paso-ico { width: 26px; height: 26px; flex: none; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 700; border: 2px solid var(--line); }
+.pasos li.hecho .paso-ico { border-color: #2cb67d; background: rgba(44,182,125,.15); color: #2cb67d; }
+.preguntas { list-style: decimal; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (prefers-reduced-motion: reduce) { .prox-link, .prox-link:hover { transition: none; transform: none; } }

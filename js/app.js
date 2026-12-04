@@ -72,6 +72,8 @@
 
   /* ======================= carga de datos ======================= */
   async function cargar() {
+    // Opcional: si aún no existe, la sección de salud lo indica sin romper nada
+    fetch("data/establecimientos.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((j) => { D.establecimientos = j; if (j && rutaActual().startsWith("salud")) render(); }).catch(() => { D.establecimientos = null; });
     await Promise.all(ARCHIVOS.map(async (n) => {
       try {
         const r = await fetch(`data/${n}.json`, { cache: "no-cache" });
@@ -105,7 +107,7 @@
     const enlace = ENLACES.find((e) => e.clave === (clave === "obras" && f.tipo === "real" ? "proyectos" : clave));
     return `<div class="fuente-line">Fuente: ${enlace ? `<a href="${enlace.url}" target="_blank" rel="noopener">${esc(f.nombre)}</a>` : esc(f.nombre)} · datos al ${fechaCorta(f.corte)} · disponible desde ${f.desde}</div>`;
   }
-  const pie = () => `<p class="foot">Demo académica elaborada en prácticas preprofesionales (UNASAM · DITT). No es un sitio oficial ni representa a la Municipalidad Distrital de Independencia. Toda la información proviene de portales públicos del Estado peruano; revisa siempre la fuente oficial en <a href="#verificalo">Verifícalo tú mismo</a>.</p>`;
+  const pie = () => `<p class="foot">Demo académica elaborada en prácticas preprofesionales (UNASAM · DITT). No es un sitio oficial ni representa a la Municipalidad Distrital de Independencia. Toda la información proviene de portales públicos del Estado peruano; revisa siempre la fuente oficial en ${rutaActual().startsWith("salud") ? '<a href="#salud-fuentes">Fuentes de salud</a>' : '<a href="#verificalo">Verifícalo tú mismo</a>'}.</p>`;
 
   function estadoChip(tipo, texto) {
     const s = { ok: "✓", warn: "!", crit: "✕", neutral: "▸" }[tipo];
@@ -133,7 +135,7 @@
     }
     return `<div class="ring" style="width:${tam}px;height:${tam}px" role="img" aria-label="${esc(etiqueta || pct(p))}">
       <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="trk" cx="50" cy="50" r="${r}" stroke-width="${grosor}" fill="none"/>
-      <circle class="ring-arc" style="--i:${i};color:${color}" cx="50" cy="50" r="${r}" stroke="currentColor" stroke-width="${grosor}" fill="none" pathLength="100" stroke-dasharray="${v} 100" stroke-linecap="round"/>${goal}</svg>
+      ${v > 0 ? `<circle class="ring-arc" style="--i:${i};color:${color}" cx="50" cy="50" r="${r}" stroke="currentColor" stroke-width="${grosor}" fill="none" pathLength="100" stroke-dasharray="${v} 100" stroke-linecap="round"/>` : ""}${goal}</svg>
       <div class="in" style="color:${color}">${dentro}</div></div>`;
   }
 
@@ -286,7 +288,7 @@
     const enEjec = proy.filter((p) => p.fase === "Ejecución").length;
     const paral = obras.filter((o) => estadoObra(o) === "Plazo vencido");
     const contAnio = cont.filter((c) => c.anio === ultimo && (c.estado === "Contratado" || c.estado === "Adjudicado"));
-    const kpis = D.indicadores.items.map(kpiCalculo);
+    const kpis = D.indicadores.items.filter((k) => !esSalud(k)).map(kpiCalculo);
     const hist = aniosP.filter((x) => x >= ultimo - 8).sort().map((x) => {
       const v = P.anios[x];
       return { etiqueta: String(x), valor: (v.devengado / v.pim) * 100, destacar: x === ultimo, extra: `Gastado ${solesCorto(v.devengado)} de ${solesCorto(v.pim)}${x === ultimo ? " (año en curso)" : ""}` };
@@ -296,12 +298,13 @@
       ["proyectos", "carpeta", "Proyectos", `${num(proy.length)} proyectos de inversión`],
       ["obras", "obra", "Obras", "Avance de cada obra"],
       ["contrataciones", "contrato", "Contrataciones", `${num(contAnio.length)} contratos en ${ultimo}`],
-      ["indicadores", "medidor", "Indicadores", `${kpis.length} metas con datos públicos`],
+      ["indicadores", "medidor", "Indicadores", `${kpis.length} metas de gestión`],
       ["glosario", "libro", "Glosario", "¿Qué es PIM, devengado…?"],
     ];
+    void 0;
 
     return `
-      ${encabezado("Independencia en cifras", "Cómo la Municipalidad Distrital de Independencia usa el dinero público: presupuesto, proyectos, obras y compras, explicado en simple.")}
+      ${encabezado("Gestión municipal", "Cómo la Municipalidad Distrital de Independencia usa el dinero público: presupuesto, proyectos, obras y compras, explicado en simple.")}
       <div class="grid grid-hero">
         <div class="card card-neon">
           <div class="hero">
@@ -633,13 +636,14 @@
     return { ...k, avance, estado };
   }
   function vIndicadores() {
-    const ks = D.indicadores.items.map(kpiCalculo);
+    const ks = D.indicadores.items.filter((k) => !esSalud(k)).map(kpiCalculo);
+    const deSalud = D.indicadores.items.filter(esSalud);
     const fmt = (k, v) => (k.etiquetaNum.includes("S/") ? soles(v) : num(v));
     const cuenta = (t) => ks.filter((k) => k.estado.tipo === t).length;
     return `
       ${encabezado("Indicadores", "Metas de gestión que se pueden medir con datos públicos del Estado, sin pedirle reportes a la municipalidad.")}
       <div class="grid grid-hero">
-        <div class="card card-neon"><p class="plain">Se muestran <b>${ks.length} indicadores</b> que se calculan solo con información pública del MEF. El anillo muestra el avance y la <b class="p">rayita blanca</b>, la meta.</p>
+        <div class="card card-neon"><p class="plain">Se muestran <b>${ks.length} indicadores</b> de gestión que se calculan solo con información pública del MEF. El anillo muestra el avance y la <b class="p">rayita blanca</b>, la meta.</p>
           <div class="tags">${tagTipo(D.indicadores.tipo)}<span class="tag">KPI-01: meta propuesta · KPI-02 a 04: metas del MEF</span></div></div>
         <div class="card"><h2>${ico("medidor")} Resumen</h2><p class="sub">Cuántos indicadores hay en cada estado.</p>
           <div class="tags">${estadoChip("ok", `Óptimo: ${cuenta("ok")}`)} ${estadoChip("warn", `En proceso: ${cuenta("warn")}`)} ${estadoChip("crit", `Crítico: ${cuenta("crit")}`)}${cuenta("neutral") ? ` ${estadoChip("neutral", `Sin dato: ${cuenta("neutral")}`)}` : ""}</div></div>
@@ -664,6 +668,7 @@
             <div class="kpi-calc">${esc(k.etiquetaNum)}: ${fmt(k, k.num)} · ${esc(k.etiquetaDen)}: ${k.sinDato ? "no disponible" : fmt(k, k.den)}<br>Cálculo: ${esc(k.calculo)} · Fuente: ${k.enlace ? `<a href="${esc(k.enlace)}" target="_blank" rel="noopener">${esc(k.fuente)}</a>` : esc(k.fuente)}${k.estadoFuente ? `<br>${esc(k.estadoFuente)}` : ""}</div>
           </article>`).join("")}
       </div>
+      ${deSalud.length ? `<a class="card card-salud section salto" href="#salud-anemia"><span class="q-ico">${ico("corazon")}</span><span><b>${deSalud.map((k) => k.id).join(", ")} · ${esc(deSalud[0].nombre)}</b><br><span class="sub">Los indicadores de salud están en la sección <b>Independencia Salud</b> →</span></span></a>` : ""}
       <div class="card section">
         <h2>${ico("check")} Cómo se decide el estado</h2>
         <div class="tags">${estadoChip("ok", "Óptimo: llegó a la meta")} ${estadoChip("warn", "En proceso: a 12 puntos o menos")} ${estadoChip("crit", "Crítico: a más de 12 puntos")}</div>
@@ -730,30 +735,417 @@
       ${pie()}`;
   }
 
+
+  /* ======================= SALUD ======================= */
+  const esSalud = (k) => k.seccion === "salud" || k.id === "KPI-03";
+  const kpiAnemia = () => { const k = D.indicadores.items.find((x) => x.id === "KPI-03"); return k ? kpiCalculo(k) : null; };
+  const ESTAB = () => D.establecimientos?.items || [];
+  const CATEGORIA_TXT = {
+    "I-1": "Puesto de salud (sin médico)", "I-2": "Puesto de salud con médico", "I-3": "Centro de salud sin internamiento",
+    "I-4": "Centro de salud con internamiento", "II-1": "Hospital (nivel II-1)", "II-2": "Hospital (nivel II-2)", "II-E": "Establecimiento especializado (II-E)",
+    "III-1": "Hospital (nivel III-1)", "III-2": "Instituto especializado (III-2)", "III-E": "Establecimiento especializado (III-E)",
+  };
+
+  /* Temas de salud que el Estado registra por distrito. "pasos" = avance de la conexión (se verifica uno por uno). */
+  const PASOS = ["Fuente oficial identificada", "Se puede descargar por distrito", "Conectado a la actualización semanal", "Cifras validadas con la fuente oficial"];
+  const TEMAS_SALUD = [
+    { id: "gasto", ic: "billetera", titulo: "Gasto municipal en salud", corto: "Presupuesto y gasto de la municipalidad en la función Salud.",
+      mide: "Cuánto dinero asigna la municipalidad a la función Salud cada año (PIM) y cuánto llega a gastar (devengado).",
+      importa: "Muestra qué prioridad le da la gestión municipal a la salud con su propio presupuesto.",
+      quien: "Es solo el dinero de la municipalidad. El gasto del MINSA y del Gobierno Regional en los centros de salud del distrito no aparece aquí.",
+      fuente: "MEF – Consulta Amigable", url: "https://apps5.mineco.gob.pe/transparencia/Navegador/default.aspx", frecuencia: "Diaria (se tomaría semanal)", pasos: 2 },
+    { id: "vigilancia", ic: "alerta", titulo: "Enfermedades vigiladas", corto: "Casos semanales de IRA, diarreas y neumonías.",
+      mide: "Casos notificados de infecciones respiratorias agudas (IRA), enfermedades diarreicas (EDA) y neumonías, por semana epidemiológica y grupo de edad.",
+      importa: "Sirve como alerta temprana, por ejemplo en temporada de heladas o de lluvias, cuando suben los casos en niños y adultos mayores.",
+      quien: "Solo cuenta a quienes llegaron a atenderse y fueron notificados. El distrito registrado es el «lugar probable de infección», que no siempre coincide con donde vive la persona.",
+      fuente: "MINSA – CDC, datos abiertos de vigilancia de IRA", url: "https://www.datosabiertos.gob.pe/dataset/vigilancia-epidemiologica-de-infecciones-respiratorias-agudas-ira", frecuencia: "Semanal", pasos: 2 },
+    { id: "nutricion", ic: "corazon", titulo: "Nutrición infantil", corto: "Desnutrición crónica y anemia en menores de 5 años y gestantes.",
+      mide: "Porcentaje de niños menores de 5 años con desnutrición crónica (talla baja para su edad) y con anemia, y de gestantes con anemia.",
+      importa: "La desnutrición y la anemia en los primeros años dejan secuelas en el crecimiento y el aprendizaje que no se recuperan después.",
+      quien: "Son niños y gestantes atendidos en los establecimientos del MINSA del distrito. Puede incluir a vecinos de Huaraz u otros distritos y no incluye a quienes se atienden en EsSalud o en clínicas.",
+      fuente: "INS – SIEN (HIS-MINSA), publicado en REUNIS", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Semestral / anual", pasos: 1 },
+    { id: "vacunas", ic: "check", titulo: "Vacunación", corto: "Niños con el esquema regular de vacunas completo.",
+      mide: "Porcentaje de niños que recibieron todas las vacunas que les tocan para su edad (esquema regular).",
+      importa: "Una cobertura baja deja al distrito expuesto a brotes de sarampión, tos convulsiva u otras enfermedades prevenibles.",
+      quien: "Se cuentan las vacunas puestas en cada establecimiento, frente a una población estimada. Por eso a veces el porcentaje pasa del 100 %: llegan niños de otros distritos.",
+      fuente: "MINSA – REUNIS, inmunizaciones (HIS)", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Mensual", pasos: 1 },
+    { id: "nacimientos", ic: "personas", titulo: "Nacimientos y niños registrados", corto: "Bebés nacidos y niños menores de 6 años en el Padrón Nominal.",
+      mide: "Nacimientos registrados con el Certificado de Nacido Vivo (CNV) y niños menores de 6 años inscritos en el Padrón Nominal del distrito.",
+      importa: "El Padrón Nominal es la lista que usa la municipalidad para programar visitas, vacunas y controles; si un niño no está, puede quedarse sin atención.",
+      quien: "Muchos bebés de Independencia nacen en hospitales de Huaraz: hay que fijarse si el dato va por lugar de nacimiento o por domicilio de la madre. El Padrón depende de que las familias actualicen su dirección.",
+      fuente: "MINSA – CNV en línea y Padrón Nominal (REUNIS)", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Mensual", pasos: 1 },
+    { id: "sis", ic: "personas", titulo: "Asegurados al SIS", corto: "Personas del distrito con Seguro Integral de Salud.",
+      mide: "Número de personas afiliadas al Seguro Integral de Salud (SIS), por grupo de edad.",
+      importa: "Indica cuántos vecinos pueden atenderse gratis en los establecimientos públicos.",
+      quien: "Se cuenta según el distrito que figura en la afiliación (la dirección declarada), que puede estar desactualizada.",
+      fuente: "SIS – estadísticas de asegurados", url: "https://www.gob.pe/institucion/sis/colecciones/informes-publicaciones", frecuencia: "Mensual", pasos: 1 },
+    { id: "defunciones", ic: "reloj", titulo: "Defunciones", corto: "Fallecimientos registrados por año y edad.",
+      mide: "Número de fallecimientos registrados con certificado de defunción, por año, sexo y grupo de edad.",
+      importa: "Ayuda a ver de qué y a qué edad fallece la población, y a detectar aumentos inusuales.",
+      quien: "Puede contarse por lugar de fallecimiento (muchas veces un hospital de Huaraz) o por residencia. Los últimos meses se completan con retraso.",
+      fuente: "MINSA – SINADEF (REUNIS)", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Diaria (se tomaría semanal)", pasos: 1 },
+    { id: "atenciones", ic: "barras", titulo: "Atenciones y enfermedades frecuentes", corto: "Principales motivos de consulta.",
+      mide: "Las enfermedades y motivos de consulta más frecuentes en los establecimientos del distrito (morbilidad en consulta externa).",
+      importa: "Muestra qué problemas de salud llevan más a la gente al centro de salud.",
+      quien: "Son atenciones, no personas: una misma persona puede contarse varias veces. Incluye pacientes que vienen de otros distritos.",
+      fuente: "MINSA – REUNIS, morbilidad en consulta externa", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Anual", pasos: 1 },
+  ];
+  const temaPorId = (id) => TEMAS_SALUD.find((t) => t.id === id);
+  const estadoTema = (t) => (t.pasos >= 4 ? "Con datos" : t.pasos >= 3 ? "Conectado, en validación" : "En verificación");
+  function temaCard(t) {
+    return `<a class="card prox prox-link" href="#salud-tema-${t.id}"><span class="q-ico">${ico(t.ic)}</span><div><h2>${esc(t.titulo)} <span class="tag">${estadoTema(t)}</span></h2><p class="sub" style="margin:4px 0 0">${esc(t.corto)}</p><div class="fuente-line" style="margin-top:8px">Fuente: ${esc(t.fuente)}</div><span class="prox-ir">Ver módulo →</span></div></a>`;
+  }
+
+  function vPortada() {
+    const P = D.presupuesto, ult = Math.max(...Object.keys(P.anios).map(Number)), a = P.anios[ult];
+    const an = kpiAnemia(), n = ESTAB().length;
+    const contratos = D.contrataciones.items.filter((c) => c.estado === "Contratado" || c.estado === "Adjudicado").length;
+    return `
+      <section class="portada">
+        <div class="portada-head rv">
+          <div class="brand-mark grande" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" stroke="#1c1c26" stroke-width="4" fill="none"/><circle class="ring-arc" cx="20" cy="20" r="17" stroke="#2cb67d" stroke-width="4" fill="none" pathLength="100" stroke-dasharray="62 100" stroke-linecap="round"/><circle class="ring-arc" style="--i:2" cx="20" cy="20" r="11" stroke="#38bdf8" stroke-width="3" fill="none" pathLength="100" stroke-dasharray="30 100" stroke-linecap="round"/></svg>IC</div>
+          <h1>Independencia en cifras</h1>
+          <p>Datos públicos del distrito de Independencia (Huaraz), explicados en simple. Elige qué quieres revisar.</p>
+          ${chipActualizacion()}
+        </div>
+        <div class="puertas">
+          <a class="puerta puerta-gestion rv" href="#gestion">
+            <span class="puerta-ico">${ico("billetera")}</span>
+            <span class="puerta-txt"><span class="puerta-titulo">Gestión municipal</span><span class="puerta-sub">Presupuesto, proyectos, obras, contrataciones e indicadores de la municipalidad.</span></span>
+            <span class="puerta-cifras"><span><b>${solesCorto(a.pim)}</b> presupuesto ${ult}</span><span><b>${num(contratos)}</b> contratos desde 2018</span></span>
+            <span class="puerta-ir">Entrar →</span>
+          </a>
+          <a class="puerta puerta-salud rv" href="#salud">
+            <span class="puerta-ico">${ico("corazon")}</span>
+            <span class="puerta-txt"><span class="puerta-titulo">Independencia Salud</span><span class="puerta-sub">Anemia infantil, establecimientos de salud en un mapa y más indicadores de salud del distrito.</span></span>
+            <span class="puerta-cifras">${an ? `<span><b>${pct(an.avance, 1)}</b> niños sin anemia</span>` : ""}<span><b>${n ? num(n) : "—"}</b> establecimientos</span></span>
+            <span class="puerta-ir">Entrar →</span>
+          </a>
+        </div>
+        ${pie()}
+      </section>`;
+  }
+
+  function vSalud() {
+    const an = kpiAnemia(), est = ESTAB();
+    const porCat = Object.entries(est.reduce((acc, e) => ((acc[e.categoria || "Sin categoría"] = (acc[e.categoria || "Sin categoría"] || 0) + 1), acc), {})).sort((a, b) => b[1] - a[1]);
+    const coloresCat = [C.azul, C.verde, C.morado, C.ambar];
+    return `
+      ${encabezado("Independencia Salud", "Indicadores de salud del distrito con datos reales del MINSA y del MEF. Cada dato indica de dónde sale y hasta qué fecha llega.")}
+      ${an ? `<div class="grid grid-hero">
+        <div class="card card-salud">
+          <div class="hero">
+            ${anillo({ pct: an.avance, tam: 150, grosor: 10, color: "#38bdf8", meta: an.meta, dentro: `<span class="big" style="font-size:26px">${pct(an.avance, 1)}</span><span class="small">sin anemia</span>`, etiqueta: `${pct(an.avance, 1)} de niños sin anemia` })}
+            <div>
+              <p class="plain">De <b class="c">${num(an.den)} niños</b> de 6 a 12 meses que la municipalidad visita, <b class="c">${num(an.num)}</b> no tienen anemia. La meta del MEF era <b class="c">${pct(an.meta)}</b>: ${an.avance >= an.meta ? "se cumplió" : "no se cumplió"}.</p>
+              <div class="tags">${tagTipo(an.tipo)}<span class="tag">${esc(an.periodo || "")}</span><a class="tag" href="#salud-anemia">Ver detalle →</a></div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h2>${ico("medidor")} ¿Qué significa?</h2>
+          <p class="sub" style="margin-bottom:8px">La anemia en bebés afecta su crecimiento y aprendizaje. Se mide con un análisis de hemoglobina en el centro de salud.</p>
+          ${progresos([{ nombre: "Niños sin anemia", valor: an.num, etiqueta: num(an.num) }, { nombre: "Niños con anemia", valor: an.den - an.num, etiqueta: num(an.den - an.num) }], { max: an.den })}
+        </div>
+      </div>` : ""}
+
+      <div class="grid grid-4 section">
+        ${an ? cifra({ label: "Niños evaluados", valor: num(an.den), nota: "6 a 12 meses, con visitas", icono: "personas", p: 100, color: "#38bdf8", i: 0 }) : ""}
+        ${an ? cifra({ label: "Sin anemia", valor: num(an.num), nota: `${pct(an.avance, 1)} del total`, icono: "corazon", p: an.avance, color: C.verde, i: 1 }) : ""}
+        ${cifra({ label: "Establecimientos de salud", valor: est.length ? num(est.length) : "—", nota: est.length ? "en el distrito" : "Se cargan en la próxima actualización", icono: "casa", p: 100, color: "#38bdf8", i: 2 })}
+        ${cifra({ label: "Con ubicación en el mapa", valor: est.length ? num(est.filter((e) => e.lat).length) : "—", nota: "tienen coordenadas", icono: "lupa", p: est.length ? (est.filter((e) => e.lat).length / est.length) * 100 : 0, color: C.morado, i: 3 })}
+      </div>
+
+      <div class="grid grid-2 section">
+        <div class="card">
+          <h2>${ico("casa")} Establecimientos por tipo</h2>
+          <p class="sub">Según su categoría en el registro nacional (RENIPRESS).</p>
+          ${porCat.length ? dona(porCat.map(([c, v], i) => ({ nombre: CATEGORIA_TXT[c] ? `${c} · ${CATEGORIA_TXT[c]}` : c, valor: v, color: coloresCat[i] || C.azul })), { centro: num(est.length), sub: "establecimientos" }) : '<p class="empty">Los establecimientos se cargarán con la próxima actualización automática.</p>'}
+          <a class="btn btn-c" href="#salud-establecimientos" style="margin-top:14px">Ver en el mapa ${ico("enlace")}</a>
+        </div>
+        <div class="card">
+          <h2>${ico("lupa")} ¿Qué quieres revisar?</h2>
+          <p class="sub">Entra a cada tema de salud.</p>
+          <nav class="modulos salud" aria-label="Temas de salud">
+            <a href="#salud-anemia"><span class="q-ico">${ico("corazon")}</span><span class="q-title">Anemia infantil</span><span class="q-sub">Niños de 6 a 12 meses</span></a>
+            <a href="#salud-establecimientos"><span class="q-ico">${ico("casa")}</span><span class="q-title">Establecimientos</span><span class="q-sub">Mapa y lista</span></a>
+            <a href="#salud-temas"><span class="q-ico">${ico("barras")}</span><span class="q-title">Temas de salud</span><span class="q-sub">Vacunas, nutrición, SIS…</span></a>
+            <a href="#salud-leer"><span class="q-ico">${ico("lupa")}</span><span class="q-title">Cómo leer los datos</span><span class="q-sub">¿De quién es cada cifra?</span></a>
+            <a href="#salud-glosario"><span class="q-ico">${ico("libro")}</span><span class="q-title">Glosario</span><span class="q-sub">Hemoglobina, IPRESS…</span></a>
+            <a href="#salud-fuentes"><span class="q-ico">${ico("enlace")}</span><span class="q-title">Fuentes</span><span class="q-sub">De dónde sale cada dato</span></a>
+          </nav>
+        </div>
+      </div>
+
+      <h2 class="seccion-titulo">Más temas de salud</h2>
+      <p class="sub" style="margin:-6px 0 10px">Lo que el MINSA y otras entidades registran por distrito. Cada módulo se conecta y se verifica uno por uno con su fuente oficial.</p>
+      <a class="info section salto" href="#salud-leer" style="margin-bottom:14px;text-decoration:none"><span><b>Antes de leer los datos:</b> no todos cuentan solo a vecinos de Independencia (algunos cuentan atenciones o personas de otros distritos). <u>Ver cómo leerlos →</u></span></a>
+      <div class="grid grid-3">
+        ${TEMAS_SALUD.map(temaCard).join("")}
+      </div>
+      ${pie()}`;
+  }
+
+  function vAnemia() {
+    const an = kpiAnemia();
+    if (!an) return `${encabezado("Anemia infantil", "")}<p class="empty">Sin datos.</p>`;
+    return `
+      ${encabezado("Anemia infantil", "Cuántos bebés de 6 a 12 meses del distrito están sin anemia, según el análisis de hemoglobina de los centros de salud.")}
+      <div class="grid grid-hero">
+        <div class="card card-salud">
+          <div class="hero">
+            ${anillo({ pct: an.avance, tam: 170, grosor: 11, color: "#38bdf8", meta: an.meta, dentro: `<span class="big" style="font-size:28px">${pct(an.avance, 1)}</span><span class="small">sin anemia<br>meta ${pct(an.meta)}</span>`, etiqueta: `${pct(an.avance, 1)} sin anemia; meta ${pct(an.meta)}` })}
+            <div>
+              <p class="plain"><b class="c">${num(an.num)} de ${num(an.den)}</b> niños evaluados no tienen anemia. ${an.avance >= an.meta ? `Supera la meta del MEF (${pct(an.meta)}) por <b class="c">${nf1.format(an.avance - an.meta)} puntos</b>.` : `Le faltan ${nf1.format(an.meta - an.avance)} puntos para la meta.`}</p>
+              <div class="tags">${estadoChip(an.estado.tipo, an.estado.texto)}${an.resultadoOficial ? estadoChip(an.resultadoOficial === "CUMPLE" ? "ok" : "crit", `Resultado oficial: ${an.resultadoOficial === "CUMPLE" ? "cumple" : "no cumple"}`) : ""}${tagTipo(an.tipo)}</div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h2>${ico("check")} Cómo se mide</h2>
+          <ul class="lista-simple">
+            <li><b>Quiénes:</b> los niños de 6 a 12 meses que la municipalidad tiene asignados para visitas domiciliarias.</li>
+            <li><b>Cómo:</b> con el análisis de hemoglobina (tamizaje) que se registra en el sistema HIS-MINSA del centro de salud.</li>
+            <li><b>Cuándo:</b> el MEF lo verifica una vez al año, dentro del Programa de Incentivos.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="info section">Este dato no incluye a <b>todos</b> los niños del distrito: solo a los que están en el programa de visitas domiciliarias. No es una encuesta, son registros de los establecimientos de salud.</div>
+      <div class="card section">
+        <h2>${ico("enlace")} Fuente y vigencia</h2>
+        <div class="kpi-calc">${esc(an.etiquetaNum)}: ${num(an.num)} · ${esc(an.etiquetaDen)}: ${num(an.den)} · Cálculo: ${esc(an.calculo)}<br>Fuente: ${an.enlace ? `<a href="${esc(an.enlace)}" target="_blank" rel="noopener">${esc(an.fuente)}</a>` : esc(an.fuente)}<br>${esc(an.estadoFuente || "")}<br>Próxima publicación del MEF: marzo-abril 2027 (PI 2026).</div>
+      </div>
+      ${pie()}`;
+  }
+
+  const stEst = { q: "", cat: "" };
+  let mapa = null;
+  function vEstablecimientos() {
+    const est = ESTAB();
+    const cats = [...new Set(est.map((e) => e.categoria || "Sin categoría"))].sort();
+    const lista = est.filter((e) => !stEst.cat || (e.categoria || "Sin categoría") === stEst.cat)
+      .filter((e) => !stEst.q || norm(`${e.nombre} ${e.institucion} ${e.direccion}`).includes(norm(stEst.q)));
+    return `
+      ${encabezado("Establecimientos de salud", "Dónde atenderse en el distrito de Independencia: postas, centros de salud, clínicas y consultorios registrados.")}
+      ${est.length ? `
+      <div class="filters">
+        <label class="field">Categoría<select data-f="cat"><option value="">Todas</option>${cats.map((c) => `<option value="${esc(c)}" ${c === stEst.cat ? "selected" : ""}>${esc(c)}</option>`).join("")}</select></label>
+        <label class="field grow">Buscar<input type="search" data-f="q" value="${esc(stEst.q)}" placeholder="Nombre, institución o dirección…"></label>
+      </div>
+      <div class="card card-salud"><div id="mapa" class="mapa" role="region" aria-label="Mapa de establecimientos"></div>
+        <p class="sub" style="margin:10px 0 0">${num(lista.filter((e) => e.lat).length)} de ${num(lista.length)} tienen ubicación registrada. Toca un punto para ver su nombre.</p></div>
+      <div class="card section">
+        <h2>${ico("casa")} Lista (${num(lista.length)})</h2>
+        <div class="tbl-wrap"><table class="tabla-procesos">
+          <thead><tr><th>Categoría</th><th>Establecimiento</th><th>Institución</th><th>Dirección</th><th class="num">Mapa</th></tr></thead>
+          <tbody>${lista.map((e) => `<tr><td>${esc(e.categoria || "—")}</td><td><b>${esc(e.nombre)}</b><div class="item-meta">${esc(CATEGORIA_TXT[e.categoria] || e.tipo || "")}</div></td><td>${esc(e.institucion || "—")}</td><td>${esc(e.direccion || "—")}</td><td class="num">${e.lat ? `<button class="btn btn-mini" data-ver="${e.lat},${e.lon}">Ver</button>` : "—"}</td></tr>`).join("")}</tbody>
+        </table></div>
+        ${tagTipo(D.establecimientos.tipo)}
+        <div class="fuente-line">Fuente: <a href="https://www.datosabiertos.gob.pe/dataset/minsa-ipress" target="_blank" rel="noopener">MINSA – IPRESS (datos de SUSALUD)</a> · datos al ${fechaCorta(D.meta?.fuentes?.establecimientos?.corte || D.meta.ultimaActualizacion)} · Mapa © colaboradores de OpenStreetMap</div>
+      </div>` : `<div class="card card-salud"><p class="plain">El registro de establecimientos se cargará con la <b class="c">próxima actualización automática</b>. Mientras tanto, puedes consultarlo en la <a href="https://www.datosabiertos.gob.pe/dataset/minsa-ipress" target="_blank" rel="noopener">fuente oficial</a>.</p></div>`}
+      ${pie()}`;
+  }
+
+  // Leaflet se carga solo cuando se abre el mapa (no pesa en el resto de la página)
+  function cargarLeaflet() {
+    if (window.L) return Promise.resolve(window.L);
+    return new Promise((ok, mal) => {
+      const css = document.createElement("link");
+      css.rel = "stylesheet"; css.href = "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css";
+      css.integrity = "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="; css.crossOrigin = "";
+      document.head.appendChild(css);
+      const js = document.createElement("script");
+      js.src = "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js";
+      js.integrity = "sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="; js.crossOrigin = "";
+      js.onload = () => ok(window.L); js.onerror = mal;
+      document.head.appendChild(js);
+    });
+  }
+  function dibujarMapa() {
+    const el = document.getElementById("mapa");
+    if (!el) return;
+    const pts = ESTAB().filter((e) => e.lat && (!stEst.cat || (e.categoria || "Sin categoría") === stEst.cat) && (!stEst.q || norm(`${e.nombre} ${e.institucion} ${e.direccion}`).includes(norm(stEst.q))));
+    cargarLeaflet().then((L) => {
+      if (mapa) { mapa.remove(); mapa = null; }
+      mapa = L.map(el, { scrollWheelZoom: false }).setView([-9.512, -77.535], 14);
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap" }).addTo(mapa);
+      const capa = pts.map((e) => L.circleMarker([e.lat, e.lon], { radius: 8, color: "#050507", weight: 2, fillColor: "#38bdf8", fillOpacity: 0.95 })
+        .bindPopup(`<b>${esc(e.nombre)}</b><br>${esc(e.categoria || "")} ${esc(CATEGORIA_TXT[e.categoria] || "")}<br>${esc(e.institucion || "")}<br>${esc(e.direccion || "")}`).addTo(mapa));
+      if (capa.length) mapa.fitBounds(L.featureGroup(capa).getBounds().pad(0.2), { maxZoom: 16 });
+    }).catch(() => { el.innerHTML = '<p class="empty">No se pudo cargar el mapa. Revisa tu conexión.</p>'; });
+  }
+
+  function vTemas() {
+    const n = ESTAB().length, an = kpiAnemia();
+    return `
+      ${encabezado("Temas de salud en Independencia", "Todo lo que el Estado registra sobre la salud del distrito, en un solo lugar. Algunos temas ya tienen datos; los demás se están verificando con su fuente oficial.")}
+      <h2 class="seccion-titulo">Ya disponibles</h2>
+      <div class="grid grid-2">
+        <a class="card card-salud prox prox-link" href="#salud-anemia"><span class="q-ico">${ico("corazon")}</span><div><h2>Anemia infantil <span class="tag tag-real">Con datos</span></h2><p class="sub" style="margin:4px 0 0">${an ? `${pct(an.avance, 1)} de los niños de 6 a 12 meses evaluados no tiene anemia.` : "Niños de 6 a 12 meses sin anemia."}</p><div class="fuente-line" style="margin-top:8px">Fuente: Programa de Incentivos (MEF/MINSA)</div><span class="prox-ir">Ver módulo →</span></div></a>
+        <a class="card card-salud prox prox-link" href="#salud-establecimientos"><span class="q-ico">${ico("casa")}</span><div><h2>Establecimientos de salud <span class="tag ${n ? "tag-real" : ""}">${n ? "Con datos" : "En la próxima actualización"}</span></h2><p class="sub" style="margin:4px 0 0">${n ? `${num(n)} establecimientos registrados, en un mapa.` : "Postas, centros de salud y clínicas en un mapa."}</p><div class="fuente-line" style="margin-top:8px">Fuente: MINSA – IPRESS (SUSALUD)</div><span class="prox-ir">Ver módulo →</span></div></a>
+      </div>
+      <h2 class="seccion-titulo">En verificación</h2>
+      <div class="grid grid-3">${TEMAS_SALUD.map(temaCard).join("")}</div>
+      <div class="info section"><div>¿Por qué no todos tienen números todavía? Porque solo mostramos cifras <b>descargadas de la fuente oficial y revisadas</b>. Si una fuente solo tiene un tablero para ver en pantalla, el módulo lo indica y enlaza a ella. <a href="#salud-leer">Cómo leer los datos →</a></div></div>
+      ${pie()}`;
+  }
+
+  function vTema(id) {
+    const t = temaPorId(id);
+    if (!t) return `${encabezado("Tema no encontrado", "")}<p class="empty">Vuelve a <a href="#salud-temas">Temas de salud</a>.</p>`;
+    return `
+      ${encabezado(t.titulo, t.corto)}
+      <div class="grid grid-hero">
+        <div class="card card-salud">
+          <div class="hero">
+            ${anillo({ pct: (t.pasos / PASOS.length) * 100, tam: 150, grosor: 10, color: "#38bdf8", dentro: `<span class="big" style="font-size:26px">${t.pasos}/${PASOS.length}</span><span class="small">pasos</span>`, etiqueta: `${t.pasos} de ${PASOS.length} pasos de conexión` })}
+            <div>
+              <p class="plain"><b class="c">¿Qué mide?</b> ${esc(t.mide)}</p>
+              <p class="sub" style="margin-top:8px"><b>¿Por qué importa?</b> ${esc(t.importa)}</p>
+              <div class="tags"><span class="tag">${estadoTema(t)}</span><span class="tag">Frecuencia: ${esc(t.frecuencia)}</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h2>${ico("check")} Avance de la conexión</h2>
+          <ul class="pasos">${PASOS.map((p, i) => `<li class="${i < t.pasos ? "hecho" : ""}"><span class="paso-ico" aria-hidden="true">${i < t.pasos ? "✓" : i + 1}</span>${esc(p)}<span class="sr-only">${i < t.pasos ? " (hecho)" : " (pendiente)"}</span></li>`).join("")}</ul>
+        </div>
+      </div>
+      <div class="info section"><div><b>¿De quién son estos datos?</b><br>${esc(t.quien)} <a href="#salud-leer">Más sobre cómo leerlos →</a></div></div>
+      <div class="card link-card card-salud section">
+        <h2>${ico("enlace")} Fuente oficial</h2>
+        <p class="what">${esc(t.fuente)}. Mientras se conecta, puedes revisar las cifras directamente en la fuente.</p>
+        <a class="btn btn-c" href="${esc(t.url)}" target="_blank" rel="noopener">Abrir fuente oficial ${ico("enlace")}</a>
+      </div>
+      <p class="sub section">No mostramos cifras de este tema hasta descargarlas de la fuente y revisarlas, para no publicar números aproximados.</p>
+      ${pie()}`;
+  }
+
+  const LEER = [
+    ["personas", "Atendidos no es lo mismo que vecinos", "Muchos datos de salud se cuentan en el establecimiento: vienen de quienes se atendieron ahí, que pueden ser de Huaraz u otros distritos. Y no incluyen a los vecinos que se atienden en EsSalud, en clínicas o que no van al centro de salud."],
+    ["casa", "¿Lugar de atención, de residencia o de infección?", "Un nacimiento o una defunción puede registrarse donde ocurrió (a menudo un hospital de Huaraz) o donde vive la persona. En enfermedades vigiladas se anota el «lugar probable de infección». Cada módulo indica cuál usa."],
+    ["barras", "Atenciones no son personas", "Si un niño va tres veces al centro de salud, son tres atenciones. Por eso las cifras de consultas suelen ser mayores que la población."],
+    ["medidor", "Porcentajes que pasan del 100 %", "Algunas coberturas (como vacunas) se calculan frente a una población estimada. Si llegan niños de otros distritos, el resultado puede superar el 100 %: no es un error, es la forma de cálculo."],
+    ["check", "Registros, no encuestas", "Estos datos salen de los sistemas donde se registra cada atención (HIS-MINSA, SINADEF, SIS). No son encuestas como la ENDES, que estima resultados para toda la región con una muestra."],
+    ["reloj", "Fechas reales y fechas programadas", "En proyectos y obras, muchas fechas de Invierte.pe son programadas (lo que se planea), no lo que ya pasó. Por eso no mostramos como obras las que empiezan en el futuro."],
+    ["alerta", "Datos preliminares", "Los últimos meses suelen estar incompletos y se corrigen después (por ejemplo, defunciones o casos notificados). Una cifra puede cambiar en la siguiente actualización."],
+  ];
+  function vLeer() {
+    return `
+      ${encabezado("Cómo leer los datos", "Una guía corta para no sacar conclusiones equivocadas con las cifras de salud.")}
+      <div class="card card-salud">
+        <h2>${ico("lupa")} Antes de sacar una conclusión, pregúntate</h2>
+        <ol class="lista-simple preguntas"><li><b>¿Quiénes</b> están contados? ¿Vecinos, atendidos, afiliados?</li><li><b>¿Dónde</b> se registró? ¿Donde vive, donde se atendió o donde se infectó?</li><li><b>¿Cuándo?</b> ¿Qué periodo cubre y hasta qué fecha llega?</li><li><b>¿Es final o preliminar?</b> ¿Puede cambiar en la próxima actualización?</li></ol>
+      </div>
+      <div class="grid grid-2 section">
+        ${LEER.map(([ic, t, d]) => `<div class="card prox"><span class="q-ico">${ico(ic)}</span><div><h2>${esc(t)}</h2><p class="sub" style="margin:4px 0 0">${esc(d)}</p></div></div>`).join("")}
+      </div>
+      ${pie()}`;
+  }
+
+  const GLOSARIO_SALUD = [
+    ["Anemia", "Falta de hemoglobina en la sangre. En bebés afecta el crecimiento, la energía y el aprendizaje.", "Por eso se da hierro (gotas o jarabe) desde los 4 meses."],
+    ["Hemoglobina", "Proteína de la sangre que lleva el oxígeno. Si está baja, hay anemia."],
+    ["Tamizaje de hemoglobina", "Análisis rápido (una gota de sangre del dedo o talón) que se hace en el centro de salud para saber si el niño tiene anemia."],
+    ["HIS-MINSA", "Sistema donde los establecimientos del Ministerio de Salud registran cada atención. De ahí sale el dato de anemia."],
+    ["Visitas domiciliarias", "Visitas que hacen actores sociales de la municipalidad a las casas para orientar a las familias sobre alimentación y consumo de hierro."],
+    ["Programa de Incentivos (PI)", "Programa del MEF que da dinero extra a las municipalidades que cumplen metas, por ejemplo reducir la anemia."],
+    ["IPRESS", "Institución Prestadora de Servicios de Salud: cualquier establecimiento que atiende pacientes (posta, centro de salud, hospital, clínica, consultorio)."],
+    ["RENIPRESS", "Registro Nacional de IPRESS, a cargo de SUSALUD. Si un establecimiento no está ahí, no es formal."],
+    ["Categoría I-1 a I-4", "Primer nivel de atención: I-1 y I-2 son puestos de salud; I-3 e I-4 son centros de salud (el I-4 tiene camas de internamiento)."],
+    ["Categoría II y III", "Hospitales y establecimientos especializados, para casos más complejos."],
+    ["SIS", "Seguro Integral de Salud: seguro público y gratuito para quienes no tienen otro seguro."],
+    ["Desnutrición crónica", "Cuando un niño tiene una talla más baja de la que corresponde a su edad, por falta de buena alimentación o enfermedades repetidas."],
+    ["IRA", "Infección respiratoria aguda: resfríos, faringitis, bronquitis y otras infecciones de la nariz, garganta o pulmones."],
+    ["EDA", "Enfermedad diarreica aguda: diarreas de pocos días, frecuentes en niños pequeños."],
+    ["Semana epidemiológica", "Forma de contar el año en 52 semanas para comparar los casos de enfermedades de una semana a otra."],
+    ["Esquema regular de vacunación", "Lista de vacunas que debe recibir cada niño según su edad, definida por el MINSA."],
+    ["CNV", "Certificado de Nacido Vivo: documento que se llena al nacer un bebé y permite registrarlo en RENIEC."],
+    ["Padrón Nominal", "Lista de niños menores de 6 años del distrito, con su DNI y dirección, que actualiza la municipalidad."],
+    ["SINADEF", "Sistema Informático Nacional de Defunciones: donde se registran los certificados de defunción."],
+    ["SIEN", "Sistema de Información del Estado Nutricional, del INS: reúne peso, talla y hemoglobina de niños y gestantes."],
+    ["Morbilidad", "Las enfermedades que tiene una población; en consulta externa, los motivos por los que la gente se atiende."],
+    ["REUNIS", "Repositorio Único Nacional de Información en Salud, del MINSA: reúne tableros y bases de datos de salud."],
+  ];
+  const stGlosS = { q: "" };
+  function vSaludGlosario() {
+    const q = norm(stGlosS.q);
+    const items = GLOSARIO_SALUD.filter(([t, d]) => !q || norm(t + " " + d).includes(q));
+    return `
+      ${encabezado("Glosario de salud", "Las palabras de esta sección, explicadas en simple.")}
+      <div class="filters"><label class="field grow">Buscar un término<input type="search" data-f="q" value="${esc(stGlosS.q)}" placeholder="Ej.: hemoglobina"></label></div>
+      <div class="gloss">${items.map(([t, d, ej]) => `<details><summary>${esc(t)}</summary><p>${esc(d)}</p>${ej ? `<p class="ej">${esc(ej)}</p>` : ""}</details>`).join("") || '<p class="empty">No encontramos ese término.</p>'}</div>
+      ${pie()}`;
+  }
+
+  function vSaludFuentes() {
+    const an = kpiAnemia();
+    const F = [
+      { ic: "corazon", nombre: "Resultados del Programa de Incentivos – indicador 1.1 (MEF/MINSA)", url: an?.enlace || "https://www.mef.gob.pe/", que: "Niños de 6 a 12 meses sin anemia, por municipalidad. Se publica una vez al año.", estado: "Conectado · anual" },
+      { ic: "casa", nombre: "MINSA – IPRESS (datos de SUSALUD)", url: "https://www.datosabiertos.gob.pe/dataset/minsa-ipress", que: "Registro de establecimientos de salud con su categoría, institución, dirección y coordenadas.", estado: "Conectado · se revisa cada semana" },
+      { ic: "personas", nombre: "SIS – Estadísticas de asegurados", url: "https://www.gob.pe/institucion/sis/colecciones/informes-publicaciones", que: "Asegurados por mes, edad y distrito.", estado: "En verificación" },
+      { ic: "check", nombre: "MINSA – REUNIS", url: "https://www.minsa.gob.pe/reunis/", que: "Tableros de nutrición (SIEN-HIS), vacunación, nacimientos, defunciones (SINADEF) y morbilidad.", estado: "En verificación" },
+      { ic: "alerta", nombre: "MINSA – CDC, vigilancia de IRA (datos abiertos)", url: "https://www.datosabiertos.gob.pe/dataset/vigilancia-epidemiologica-de-infecciones-respiratorias-agudas-ira", que: "Casos notificados de infecciones respiratorias por semana, edad y distrito.", estado: "En verificación" },
+      { ic: "billetera", nombre: "MEF – Consulta Amigable (función Salud)", url: "https://apps5.mineco.gob.pe/transparencia/Navegador/default.aspx", que: "Presupuesto y gasto de la municipalidad en la función Salud.", estado: "En verificación" },
+    ];
+    return `
+      ${encabezado("Fuentes de salud", "De dónde sale cada dato de esta sección. Todo es información pública del Estado peruano.")}
+      <div class="grid grid-2">
+        ${F.map((e) => `<div class="card link-card card-salud"><h2>${ico(e.ic)} ${esc(e.nombre)}</h2><p class="what">${esc(e.que)}</p><div class="tags" style="margin-top:0"><span class="tag ${e.estado.startsWith("Conectado") ? "tag-real" : ""}">${esc(e.estado)}</span></div><a class="btn btn-c" href="${esc(e.url)}" target="_blank" rel="noopener">Abrir fuente oficial ${ico("enlace")}</a></div>`).join("")}
+      </div>
+      ${pie()}`;
+  }
+
+  /* ======================= menú por sección ======================= */
+  const NAV = {
+    gestion: [["gestion", "casa", "Resumen"], ["presupuesto", "billetera", "Presupuesto y gasto"], ["proyectos", "carpeta", "Proyectos de inversión"], ["obras", "obra", "Obras"], ["contrataciones", "contrato", "Contrataciones"], ["indicadores", "medidor", "Indicadores"], ["verificalo", "enlace", "Verifícalo tú mismo"], ["glosario", "libro", "Glosario"]],
+    salud: [["salud", "corazon", "Resumen de salud"], ["salud-anemia", "check", "Anemia infantil"], ["salud-establecimientos", "casa", "Establecimientos"], ["salud-temas", "barras", "Temas de salud"], ["salud-leer", "lupa", "Cómo leer los datos"], ["salud-glosario", "libro", "Glosario"], ["salud-fuentes", "enlace", "Fuentes"]],
+  };
+  const seccionDe = (ruta) => (ruta === "inicio" ? "inicio" : ruta.startsWith("salud") ? "salud" : "gestion");
+  let seccionPintada = null;
+  function pintarMenu(seccion) {
+    if (seccion === seccionPintada) return;
+    seccionPintada = seccion;
+    document.body.dataset.seccion = seccion;
+    const volver = `<li style="--i:0"><a href="#inicio" data-ruta="inicio" class="nav-volver">${ico("casa")}Inicio</a></li>`;
+    const otra = seccion === "salud" ? ["gestion", "billetera", "Ir a Gestión municipal"] : ["salud", "corazon", "Ir a Independencia Salud"];
+    let html;
+    if (seccion === "inicio") html = `<li style="--i:0"><a href="#inicio" data-ruta="inicio">${ico("casa")}Inicio</a></li><li style="--i:1"><a href="#gestion" data-ruta="gestion">${ico("billetera")}Gestión municipal</a></li><li style="--i:2"><a href="#salud" data-ruta="salud">${ico("corazon")}Independencia Salud</a></li>`;
+    else html = volver + `<li class="nav-grupo" style="--i:1">${seccion === "salud" ? "Independencia Salud" : "Gestión municipal"}</li>` + NAV[seccion].map(([r, ic, t], i) => `<li style="--i:${i + 2}"><a href="#${r}" data-ruta="${r}">${ico(ic)}${t}</a></li>`).join("") + `<li class="nav-otra" style="--i:${NAV[seccion].length + 2}"><a href="#${otra[0]}" data-ruta="${otra[0]}">${ico(otra[1])}${otra[2]}</a></li>`;
+    document.getElementById("nav").innerHTML = html;
+    document.getElementById("nav-movil").innerHTML = html;
+  }
+
   /* ======================= enrutador ======================= */
   const RUTAS = {
-    inicio: [vInicio, null], presupuesto: [vPresupuesto, stPres], proyectos: [vProyectos, stProy], obras: [vObras, stObras],
+    inicio: [vPortada, null], gestion: [vInicio, null],
+    salud: [vSalud, null], "salud-anemia": [vAnemia, null], "salud-establecimientos": [vEstablecimientos, stEst], "salud-temas": [vTemas, null], "salud-leer": [vLeer, null], "salud-glosario": [vSaludGlosario, stGlosS], "salud-fuentes": [vSaludFuentes, null],
+    presupuesto: [vPresupuesto, stPres], proyectos: [vProyectos, stProy], obras: [vObras, stObras],
     contrataciones: [vContrataciones, stCont], indicadores: [vIndicadores, null], verificalo: [vVerificalo, null], glosario: [vGlosario, stGlos],
   };
-  const TITULOS = { inicio: "Inicio", presupuesto: "Presupuesto", proyectos: "Proyectos", obras: "Obras", contrataciones: "Contrataciones", indicadores: "Indicadores", verificalo: "Verifícalo", glosario: "Glosario" };
+  const TITULOS = { inicio: "Inicio", gestion: "Gestión municipal", salud: "Independencia Salud", "salud-anemia": "Anemia infantil", "salud-establecimientos": "Establecimientos de salud", "salud-glosario": "Glosario de salud", "salud-fuentes": "Fuentes de salud", "salud-temas": "Temas de salud", "salud-leer": "Cómo leer los datos", presupuesto: "Presupuesto", proyectos: "Proyectos", obras: "Obras", contrataciones: "Contrataciones", indicadores: "Indicadores", verificalo: "Verifícalo", glosario: "Glosario" };
+  TEMAS_SALUD.forEach((t) => { RUTAS[`salud-tema-${t.id}`] = [() => vTema(t.id), null]; TITULOS[`salud-tema-${t.id}`] = t.titulo; });
   const rutaActual = () => (location.hash.slice(1) in RUTAS ? location.hash.slice(1) : "inicio");
 
   let tAnim;
   function render({ mantenerFoco, animar } = {}) {
     const ruta = rutaActual(), [fn] = RUTAS[ruta];
+    pintarMenu(seccionDe(ruta));
+    if (mapa && ruta !== "salud-establecimientos") { mapa.remove(); mapa = null; }
     const activo = document.activeElement;
     const foco = mantenerFoco && activo?.dataset?.f ? { f: activo.dataset.f, pos: activo.selectionStart } : null;
     graficos.clear();
     try { vista.innerHTML = fn(); } catch (e) { console.error(e); vista.innerHTML = `<p class="empty">No se pudo mostrar esta sección porque faltan datos. Intenta más tarde.</p>`; }
     if (animar && !reducirMovimiento) {
       vista.classList.add("animar");
-      vista.querySelectorAll(".page-head, .filters, .card, .info, .modulos a, .gloss details, .foot").forEach((el, i) => { el.classList.add("rv"); el.style.setProperty("--i", Math.min(i, 12)); });
+      vista.querySelectorAll(".page-head, .filters, .card, .info, .modulos a, .gloss details, .foot, .puerta").forEach((el, i) => { el.classList.add("rv"); el.style.setProperty("--i", Math.min(i, 12)); });
       clearTimeout(tAnim);
       tAnim = setTimeout(() => vista.classList.remove("animar"), 3000);
     } else if (!animar) vista.classList.remove("animar");
     dibujarTodos();
+    if (ruta === "salud-establecimientos") dibujarMapa();
     if (animar && !reducirMovimiento) contarNumeros();
-    document.querySelectorAll("#nav a, #nav-movil a").forEach((a) => (a.dataset.ruta === ruta ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+    document.querySelectorAll("#nav a, #nav-movil a").forEach((a) => (a.dataset.ruta === (ruta.startsWith("salud-tema-") ? "salud-temas" : ruta) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
     document.title = `${TITULOS[ruta]} · Independencia en cifras (demo académica)`;
     if (foco) { const el = vista.querySelector(`[data-f="${foco.f}"]`); if (el) { el.focus(); if (foco.pos != null && el.setSelectionRange) el.setSelectionRange(foco.pos, foco.pos); } }
   }
@@ -777,6 +1169,7 @@
     if (acc === "mas-proy") { stProy.ver += 10; render(); }
     if (acc === "mas-obras") { stObras.ver += 10; render(); }
     if (acc === "mas-cont") { stCont.ver += 15; render(); }
+    if (b.dataset.ver && mapa) { const [la, lo] = b.dataset.ver.split(",").map(Number); mapa.setView([la, lo], 17); document.getElementById("mapa").scrollIntoView({ behavior: reducirMovimiento ? "auto" : "smooth", block: "center" }); mapa.eachLayer((l) => { if (l.getLatLng && Math.abs(l.getLatLng().lat - la) < 1e-7 && Math.abs(l.getLatLng().lng - lo) < 1e-7) l.openPopup(); }); }
   });
   window.addEventListener("hashchange", () => { cerrarMenu(); render({ animar: true }); window.scrollTo(0, 0); vista.focus({ preventScroll: true }); });
 
@@ -809,7 +1202,6 @@
 
   /* ======================= menú del celular ======================= */
   const overlay = document.getElementById("menu-movil"), btnAbrir = document.getElementById("abrir-menu");
-  document.getElementById("nav-movil").innerHTML = document.getElementById("nav").innerHTML;
   function abrirMenu() { overlay.classList.add("abierto"); btnAbrir.setAttribute("aria-expanded", "true"); document.body.style.overflow = "hidden"; (overlay.querySelector("a[aria-current]") || overlay.querySelector("a"))?.focus(); }
   function cerrarMenu() { if (!overlay.classList.contains("abierto")) return; overlay.classList.remove("abierto"); btnAbrir.setAttribute("aria-expanded", "false"); document.body.style.overflow = ""; }
   btnAbrir.addEventListener("click", abrirMenu);

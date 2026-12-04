@@ -10,6 +10,7 @@ Estado de cada fuente (ir completando y probando una por una):
   [x] presupuesto     MEF – Consulta Amigable, CSV de datos abiertos (scripts/fuente_mef.py)
   [x] proyectos       MEF – Banco de Inversiones, CSV de datos abiertos (scripts/fuente_invierte.py)
   [x] obras           MEF – Banco de Inversiones: avance físico y plazos (Infobras solo como enlace)
+  [x] establecimientos MINSA – IPRESS de SUSALUD (scripts/fuente_ipress.py)
   [x] indicadores     KPI-01 presupuesto; KPI-02/03/04 Programa de Incentivos (data/fuentes/pi_AAAA.json, anual)
 
 Uso local:  python scripts/sync.py            (todas las fuentes)
@@ -156,6 +157,14 @@ def sync_indicadores():
     return {"tipo": ind["tipo"]}
 
 
+def sync_establecimientos():
+    """MINSA – IPRESS (datos de SUSALUD): establecimientos de salud del distrito. Ver scripts/fuente_ipress.py."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import fuente_ipress
+    guardar("establecimientos", fuente_ipress.sincronizar())
+    return {"nombre": "MINSA – IPRESS (SUSALUD)", "desde": date.today().year}
+
+
 RESULTADOS_EXTRA: dict = {}
 
 FUENTES = {
@@ -163,6 +172,7 @@ FUENTES = {
     "presupuesto": sync_presupuesto,
     "proyectos": sync_proyectos,
     "obras": sync_obras,
+    "establecimientos": sync_establecimientos,
     "indicadores": sync_indicadores,  # al final: usa presupuesto
 }
 
@@ -176,7 +186,7 @@ def main(solo: list[str]):
             continue
         try:
             res = fn()
-            f = meta["fuentes"][nombre]
+            f = meta["fuentes"].setdefault(nombre, {"nombre": nombre, "desde": hoy.year})
             f["tipo"] = "real"
             f["corte"] = hoy.isoformat()
             if isinstance(res, str) and res:      # fecha de corte real
