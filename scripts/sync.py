@@ -11,6 +11,8 @@ Estado de cada fuente (ir completando y probando una por una):
   [x] proyectos       MEF – Banco de Inversiones, CSV de datos abiertos (scripts/fuente_invierte.py)
   [x] obras           MEF – Banco de Inversiones: avance físico y plazos (Infobras solo como enlace)
   [x] establecimientos MINSA – IPRESS de SUSALUD (scripts/fuente_ipress.py)
+  [~] vigilancia      MINSA – CDC, vigilancia de IRA por distrito (scripts/fuente_iras.py)
+  [~] gasto en salud  sale de presupuesto (porFuncion → función Salud)
   [x] indicadores     KPI-01 presupuesto; KPI-02/03/04 Programa de Incentivos (data/fuentes/pi_AAAA.json, anual)
 
 Uso local:  python scripts/sync.py            (todas las fuentes)
@@ -165,6 +167,18 @@ def sync_establecimientos():
     return {"nombre": "MINSA – IPRESS (SUSALUD)", "desde": date.today().year}
 
 
+def sync_vigilancia():
+    """MINSA – CDC: infecciones respiratorias agudas notificadas en el distrito. Ver scripts/fuente_iras.py."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import fuente_iras
+    datos = fuente_iras.sincronizar()
+    guardar("vigilancia", datos)
+    res = {"nombre": "MINSA – CDC, vigilancia de IRA", "desde": min(int(a) for a in datos["anios"])}
+    if datos.get("corte"):
+        res["corte"] = datos["corte"]
+    return res
+
+
 RESULTADOS_EXTRA: dict = {}
 
 FUENTES = {
@@ -173,6 +187,7 @@ FUENTES = {
     "proyectos": sync_proyectos,
     "obras": sync_obras,
     "establecimientos": sync_establecimientos,
+    "vigilancia": sync_vigilancia,
     "indicadores": sync_indicadores,  # al final: usa presupuesto
 }
 

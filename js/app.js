@@ -74,6 +74,7 @@
   async function cargar() {
     // Opcional: si aún no existe, la sección de salud lo indica sin romper nada
     fetch("data/establecimientos.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((j) => { D.establecimientos = j; if (j && rutaActual().startsWith("salud")) render(); }).catch(() => { D.establecimientos = null; });
+    fetch("data/vigilancia.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((j) => { D.vigilancia = j; if (j && D.presupuesto && rutaActual().startsWith("salud")) render(); }).catch(() => { D.vigilancia = null; });
     await Promise.all(ARCHIVOS.map(async (n) => {
       try {
         const r = await fetch(`data/${n}.json`, { cache: "no-cache" });
@@ -754,8 +755,8 @@
       importa: "Muestra qué prioridad le da la gestión municipal a la salud con su propio presupuesto.",
       quien: "Es solo el dinero de la municipalidad. El gasto del MINSA y del Gobierno Regional en los centros de salud del distrito no aparece aquí.",
       fuente: "MEF – Consulta Amigable", url: "https://apps5.mineco.gob.pe/transparencia/Navegador/default.aspx", frecuencia: "Diaria (se tomaría semanal)", pasos: 2 },
-    { id: "vigilancia", ic: "alerta", titulo: "Enfermedades vigiladas", corto: "Casos semanales de IRA, diarreas y neumonías.",
-      mide: "Casos notificados de infecciones respiratorias agudas (IRA), enfermedades diarreicas (EDA) y neumonías, por semana epidemiológica y grupo de edad.",
+    { id: "vigilancia", ic: "alerta", titulo: "Infecciones respiratorias", corto: "Casos semanales de IRA y neumonías notificados.",
+      mide: "Casos notificados de infecciones respiratorias agudas (IRA) y de neumonías en menores de 5 años y mayores de 60, por semana epidemiológica.",
       importa: "Sirve como alerta temprana, por ejemplo en temporada de heladas o de lluvias, cuando suben los casos en niños y adultos mayores.",
       quien: "Solo cuenta a quienes llegaron a atenderse y fueron notificados. El distrito registrado es el «lugar probable de infección», que no siempre coincide con donde vive la persona.",
       fuente: "MINSA – CDC, datos abiertos de vigilancia de IRA", url: "https://www.datosabiertos.gob.pe/dataset/vigilancia-epidemiologica-de-infecciones-respiratorias-agudas-ira", frecuencia: "Semanal", pasos: 2 },
@@ -791,9 +792,21 @@
       fuente: "MINSA – REUNIS, morbilidad en consulta externa", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Anual", pasos: 1 },
   ];
   const temaPorId = (id) => TEMAS_SALUD.find((t) => t.id === id);
-  const estadoTema = (t) => (t.pasos >= 4 ? "Con datos" : t.pasos >= 3 ? "Conectado, en validación" : "En verificación");
+  // Datos ya conectados por tema (null si aún no llegan)
+  const salPres = () => {
+    const P = D.presupuesto?.anios || {};
+    const filas = Object.keys(P).map(Number).sort((a, b) => a - b).map((a) => {
+      const f = (P[a].porFuncion || []).find((x) => norm(x.nombre) === "salud");
+      return P[a].porFuncion ? { anio: a, pim: f?.pim || 0, dev: f?.devengado || 0, pimTotal: P[a].pim, devTotal: P[a].devengado } : null;
+    }).filter(Boolean);
+    return filas.length ? filas : null;
+  };
+  const DATOS_TEMA = { gasto: salPres, vigilancia: () => (D.vigilancia?.anios ? D.vigilancia : null) };
+  const conDatos = (t) => !!(DATOS_TEMA[t.id] && DATOS_TEMA[t.id]());
+  const pasosDe = (t) => (conDatos(t) ? Math.max(t.pasos, 3) : t.pasos);
+  const estadoTema = (t) => (pasosDe(t) >= 4 ? "Con datos" : pasosDe(t) >= 3 ? "Con datos · en validación" : "En verificación");
   function temaCard(t) {
-    return `<a class="card prox prox-link" href="#salud-tema-${t.id}"><span class="q-ico">${ico(t.ic)}</span><div><h2>${esc(t.titulo)} <span class="tag">${estadoTema(t)}</span></h2><p class="sub" style="margin:4px 0 0">${esc(t.corto)}</p><div class="fuente-line" style="margin-top:8px">Fuente: ${esc(t.fuente)}</div><span class="prox-ir">Ver módulo →</span></div></a>`;
+    return `<a class="card prox prox-link" href="#salud-tema-${t.id}"><span class="q-ico">${ico(t.ic)}</span><div><h2>${esc(t.titulo)} <span class="tag ${conDatos(t) ? "tag-real" : ""}">${estadoTema(t)}</span></h2><p class="sub" style="margin:4px 0 0">${esc(t.corto)}</p><div class="fuente-line" style="margin-top:8px">Fuente: ${esc(t.fuente)}</div><span class="prox-ir">Ver módulo →</span></div></a>`;
   }
 
   function vPortada() {
@@ -869,6 +882,7 @@
           <nav class="modulos salud" aria-label="Temas de salud">
             <a href="#salud-anemia"><span class="q-ico">${ico("corazon")}</span><span class="q-title">Anemia infantil</span><span class="q-sub">Niños de 6 a 12 meses</span></a>
             <a href="#salud-establecimientos"><span class="q-ico">${ico("casa")}</span><span class="q-title">Establecimientos</span><span class="q-sub">Mapa y lista</span></a>
+            ${TEMAS_SALUD.filter(conDatos).map((t) => `<a href="#salud-tema-${t.id}"><span class="q-ico">${ico(t.ic)}</span><span class="q-title">${esc(t.titulo)}</span><span class="q-sub">${esc(t.corto)}</span></a>`).join("")}
             <a href="#salud-temas"><span class="q-ico">${ico("barras")}</span><span class="q-title">Temas de salud</span><span class="q-sub">Vacunas, nutrición, SIS…</span></a>
             <a href="#salud-leer"><span class="q-ico">${ico("lupa")}</span><span class="q-title">Cómo leer los datos</span><span class="q-sub">¿De quién es cada cifra?</span></a>
             <a href="#salud-glosario"><span class="q-ico">${ico("libro")}</span><span class="q-title">Glosario</span><span class="q-sub">Hemoglobina, IPRESS…</span></a>
@@ -881,7 +895,7 @@
       <p class="sub" style="margin:-6px 0 10px">Lo que el MINSA y otras entidades registran por distrito. Cada módulo se conecta y se verifica uno por uno con su fuente oficial.</p>
       <a class="info section salto" href="#salud-leer" style="margin-bottom:14px;text-decoration:none"><span><b>Antes de leer los datos:</b> no todos cuentan solo a vecinos de Independencia (algunos cuentan atenciones o personas de otros distritos). <u>Ver cómo leerlos →</u></span></a>
       <div class="grid grid-3">
-        ${TEMAS_SALUD.map(temaCard).join("")}
+        ${TEMAS_SALUD.filter((t) => !conDatos(t)).map(temaCard).join("")}
       </div>
       ${pie()}`;
   }
@@ -933,10 +947,11 @@
         <label class="field grow">Buscar<input type="search" data-f="q" value="${esc(stEst.q)}" placeholder="Nombre, institución o dirección…"></label>
       </div>
       <div class="card card-salud"><div id="mapa" class="mapa" role="region" aria-label="Mapa de establecimientos"></div>
-        <p class="sub" style="margin:10px 0 0">${num(lista.filter((e) => e.lat).length)} de ${num(lista.length)} tienen ubicación registrada. Toca un punto para ver su nombre.</p></div>
+        <p class="sub" style="margin:10px 0 0">${num(lista.filter((e) => e.lat).length)} de ${num(lista.length)} tienen ubicación registrada. Toca un punto para ver su nombre.</p>
+        <p class="sub" style="margin:6px 0 0">Todos están registrados en el distrito de Independencia. El distrito no es solo la parte urbana al norte de Huaraz: también incluye caseríos de la Cordillera Negra (como Atipayan o Huayawillca) y de la Cordillera Blanca (como Llupa o Unchus). Los puntos son las coordenadas que registró el MINSA.</p></div>
       <div class="card section">
         <h2>${ico("casa")} Lista (${num(lista.length)})</h2>
-        <div class="tbl-wrap"><table class="tabla-procesos">
+        <div class="tbl-wrap"><table class="tabla-procesos tabla-est">
           <thead><tr><th>Categoría</th><th>Establecimiento</th><th>Institución</th><th>Dirección</th><th class="num">Mapa</th></tr></thead>
           <tbody>${lista.map((e) => `<tr><td>${esc(e.categoria || "—")}</td><td><b>${esc(e.nombre)}</b><div class="item-meta">${esc(CATEGORIA_TXT[e.categoria] || e.tipo || "")}</div></td><td>${esc(e.institucion || "—")}</td><td>${esc(e.direccion || "—")}</td><td class="num">${e.lat ? `<button class="btn btn-mini" data-ver="${e.lat},${e.lon}">Ver</button>` : "—"}</td></tr>`).join("")}</tbody>
         </table></div>
@@ -983,9 +998,10 @@
       <div class="grid grid-2">
         <a class="card card-salud prox prox-link" href="#salud-anemia"><span class="q-ico">${ico("corazon")}</span><div><h2>Anemia infantil <span class="tag tag-real">Con datos</span></h2><p class="sub" style="margin:4px 0 0">${an ? `${pct(an.avance, 1)} de los niños de 6 a 12 meses evaluados no tiene anemia.` : "Niños de 6 a 12 meses sin anemia."}</p><div class="fuente-line" style="margin-top:8px">Fuente: Programa de Incentivos (MEF/MINSA)</div><span class="prox-ir">Ver módulo →</span></div></a>
         <a class="card card-salud prox prox-link" href="#salud-establecimientos"><span class="q-ico">${ico("casa")}</span><div><h2>Establecimientos de salud <span class="tag ${n ? "tag-real" : ""}">${n ? "Con datos" : "En la próxima actualización"}</span></h2><p class="sub" style="margin:4px 0 0">${n ? `${num(n)} establecimientos registrados, en un mapa.` : "Postas, centros de salud y clínicas en un mapa."}</p><div class="fuente-line" style="margin-top:8px">Fuente: MINSA – IPRESS (SUSALUD)</div><span class="prox-ir">Ver módulo →</span></div></a>
+        ${TEMAS_SALUD.filter(conDatos).map(temaCard).join("")}
       </div>
       <h2 class="seccion-titulo">En verificación</h2>
-      <div class="grid grid-3">${TEMAS_SALUD.map(temaCard).join("")}</div>
+      <div class="grid grid-3">${TEMAS_SALUD.filter((t) => !conDatos(t)).map(temaCard).join("") || '<p class="empty">Todos los temas ya tienen datos.</p>'}</div>
       <div class="info section"><div>¿Por qué no todos tienen números todavía? Porque solo mostramos cifras <b>descargadas de la fuente oficial y revisadas</b>. Si una fuente solo tiene un tablero para ver en pantalla, el módulo lo indica y enlaza a ella. <a href="#salud-leer">Cómo leer los datos →</a></div></div>
       ${pie()}`;
   }
@@ -993,12 +1009,13 @@
   function vTema(id) {
     const t = temaPorId(id);
     if (!t) return `${encabezado("Tema no encontrado", "")}<p class="empty">Vuelve a <a href="#salud-temas">Temas de salud</a>.</p>`;
+    if (conDatos(t) && VISTAS_TEMA[id]) return VISTAS_TEMA[id](t);
     return `
       ${encabezado(t.titulo, t.corto)}
       <div class="grid grid-hero">
         <div class="card card-salud">
           <div class="hero">
-            ${anillo({ pct: (t.pasos / PASOS.length) * 100, tam: 150, grosor: 10, color: "#38bdf8", dentro: `<span class="big" style="font-size:26px">${t.pasos}/${PASOS.length}</span><span class="small">pasos</span>`, etiqueta: `${t.pasos} de ${PASOS.length} pasos de conexión` })}
+            ${anillo({ pct: (pasosDe(t) / PASOS.length) * 100, tam: 150, grosor: 10, color: "#38bdf8", dentro: `<span class="big" style="font-size:26px">${pasosDe(t)}/${PASOS.length}</span><span class="small">pasos</span>`, etiqueta: `${pasosDe(t)} de ${PASOS.length} pasos de conexión` })}
             <div>
               <p class="plain"><b class="c">¿Qué mide?</b> ${esc(t.mide)}</p>
               <p class="sub" style="margin-top:8px"><b>¿Por qué importa?</b> ${esc(t.importa)}</p>
@@ -1008,7 +1025,7 @@
         </div>
         <div class="card">
           <h2>${ico("check")} Avance de la conexión</h2>
-          <ul class="pasos">${PASOS.map((p, i) => `<li class="${i < t.pasos ? "hecho" : ""}"><span class="paso-ico" aria-hidden="true">${i < t.pasos ? "✓" : i + 1}</span>${esc(p)}<span class="sr-only">${i < t.pasos ? " (hecho)" : " (pendiente)"}</span></li>`).join("")}</ul>
+          ${pasosLista(t)}
         </div>
       </div>
       <div class="info section"><div><b>¿De quién son estos datos?</b><br>${esc(t.quien)} <a href="#salud-leer">Más sobre cómo leerlos →</a></div></div>
@@ -1020,6 +1037,67 @@
       <p class="sub section">No mostramos cifras de este tema hasta descargarlas de la fuente y revisarlas, para no publicar números aproximados.</p>
       ${pie()}`;
   }
+
+  const pasosLista = (t) => `<ul class="pasos">${PASOS.map((p, i) => `<li class="${i < pasosDe(t) ? "hecho" : ""}"><span class="paso-ico" aria-hidden="true">${i < pasosDe(t) ? "✓" : i + 1}</span>${esc(p)}<span class="sr-only">${i < pasosDe(t) ? " (hecho)" : " (pendiente)"}</span></li>`).join("")}</ul>`;
+  const bloqueQuien = (t, extra = "") => `<div class="info section"><div><b>¿De quién son estos datos?</b><br>${esc(t.quien)} ${extra}<a href="#salud-leer">Más sobre cómo leerlos →</a></div></div>`;
+  const bloqueVerificacion = (t) => `<div class="grid grid-2 section">
+        <div class="card"><h2>${ico("check")} Avance de la verificación</h2>${pasosLista(t)}<p class="sub" style="margin-top:10px">Falta comparar estas cifras con la fuente oficial. Si encuentras una diferencia, avísanos.</p></div>
+        <div class="card link-card card-salud"><h2>${ico("enlace")} Verifícalo en la fuente</h2><p class="what">${esc(t.fuente)}</p><a class="btn btn-c" href="${esc(t.url)}" target="_blank" rel="noopener">Abrir fuente oficial ${ico("enlace")}</a></div>
+      </div>`;
+
+  const stGastoS = { anio: null };
+  function vGastoSalud(t) {
+    const F = salPres(), ult = F[F.length - 1];
+    const a = F.find((f) => f.anio === Number(stGastoS.anio)) || ult;
+    const avance = a.pim ? (a.dev / a.pim) * 100 : 0, peso = a.pimTotal ? (a.pim / a.pimTotal) * 100 : 0;
+    return `
+      ${encabezado(t.titulo, "Cuánto presupuesto pone la municipalidad en la función Salud y cuánto llega a gastar cada año.")}
+      <div class="filters"><label class="field">Año<select data-f="anio">${F.slice().reverse().map((f) => `<option value="${f.anio}" ${f.anio === a.anio ? "selected" : ""}>${f.anio}</option>`).join("")}</select></label></div>
+      <div class="grid grid-hero">
+        <div class="card card-salud"><div class="hero">
+          ${anillo({ pct: avance, tam: 150, grosor: 10, color: "#38bdf8", dentro: `<span class="big" style="font-size:26px">${pct(avance, 1)}</span><span class="small">gastado</span>`, etiqueta: `${pct(avance, 1)} del presupuesto de salud gastado en ${a.anio}` })}
+          <div><p class="plain">En <b class="c">${a.anio}</b> la municipalidad tuvo <b class="c">${soles(a.pim)}</b> para Salud y gastó <b class="c">${soles(a.dev)}</b>${a.anio === ult.anio ? " hasta ahora" : ""}.</p>
+          <p class="sub" style="margin-top:8px">Es el <b>${pct(peso, 1)}</b> de todo su presupuesto (${solesCorto(a.pimTotal)}).</p>
+          <div class="tags"><span class="tag tag-real">Dato real</span><span class="tag">MEF · función Salud</span></div></div>
+        </div></div>
+        <div class="card"><h2>${ico("billetera")} ${a.anio} en cifras</h2>
+          ${progresos([{ nombre: "Presupuesto para salud (PIM)", valor: a.pim, etiqueta: solesCorto(a.pim) }, { nombre: "Gastado (devengado)", valor: a.dev, etiqueta: solesCorto(a.dev) }], { max: Math.max(a.pim, a.dev) || 1 })}
+        </div>
+      </div>
+      <div class="card section"><h2>${ico("barras")} Presupuesto para salud por año</h2><p class="sub">PIM de la función Salud de la municipalidad.</p>
+        ${grafico({ datos: F.map((f) => ({ etiqueta: String(f.anio), valor: f.pim })), formato: soles, formatoEje: solesCorto, colEtiqueta: "Año", colValor: "PIM salud", aria: "Presupuesto municipal para salud por año", ejeAncho: 66 })}
+      </div>
+      ${bloqueQuien(t)}
+      ${bloqueVerificacion(t)}
+      ${pie()}`;
+  }
+
+  const stVig = { anio: null };
+  function vVigilancia(t) {
+    const V = D.vigilancia, anios = Object.keys(V.anios).map(Number).sort((x, y) => x - y), ultA = anios[anios.length - 1];
+    const sel = anios.includes(Number(stVig.anio)) ? Number(stVig.anio) : ultA, d = V.anios[sel];
+    const neu = d.neumonias_men5 + d.neumonias_60mas, hosp = d.hospitalizados_men5 + d.hospitalizados_60mas, def = d.defunciones_men5 + d.defunciones_60mas;
+    const sems = d.semanas.length, pico = d.semanas.reduce((m, v, i) => (v > d.semanas[m] ? i : m), 0);
+    return `
+      ${encabezado(t.titulo, "Casos de infecciones respiratorias agudas (IRA) y neumonías notificados por los establecimientos de salud, con el distrito como lugar probable de infección.")}
+      <div class="filters"><label class="field">Año<select data-f="anio">${anios.slice().reverse().map((x) => `<option value="${x}" ${x === sel ? "selected" : ""}>${x}</option>`).join("")}</select></label></div>
+      <div class="grid grid-4">
+        ${cifra({ label: "Casos de IRA (sin neumonía)", valor: num(d.ira_no_neumonia), nota: `${sems} semanas notificadas`, icono: "alerta", p: 100, color: "#38bdf8", i: 0 })}
+        ${cifra({ label: "Neumonías", valor: num(neu), nota: `${num(d.neumonias_men5)} en < 5 años · ${num(d.neumonias_60mas)} en 60+`, icono: "corazon", p: 100, color: C.morado, i: 1 })}
+        ${cifra({ label: "Hospitalizados por neumonía", valor: num(hosp), nota: "menores de 5 y mayores de 60", icono: "casa", p: 100, color: C.ambar, i: 2 })}
+        ${cifra({ label: "Fallecidos por neumonía", valor: num(def), nota: "menores de 5 y mayores de 60", icono: "reloj", p: 100, color: C.azul, i: 3 })}
+      </div>
+      <div class="card section"><h2>${ico("barras")} Casos de IRA por semana · ${sel}</h2><p class="sub">La semana con más casos fue la <b>${pico + 1}</b> (${num(d.semanas[pico])} casos).</p>
+        ${grafico({ tipo: "area", datos: d.semanas.map((v, i) => ({ etiqueta: String(i + 1), etiquetaLarga: `Semana ${i + 1}`, valor: v })), formato: num, formatoEje: num, colEtiqueta: "Semana", colValor: "Casos de IRA", aria: `Casos de IRA por semana en ${sel}`, ejeAncho: 40 })}
+      </div>
+      <div class="card section"><h2>${ico("medidor")} Casos de IRA por año</h2>
+        ${grafico({ datos: anios.map((x) => ({ etiqueta: String(x), valor: V.anios[x].ira_no_neumonia })), formato: num, formatoEje: num, colEtiqueta: "Año", colValor: "Casos de IRA", aria: "Casos de IRA por año", ejeAncho: 48, alto: 200 })}
+      </div>
+      ${bloqueQuien(t, "Incluye solo los casos atendidos y notificados; muchos resfríos leves no llegan al centro de salud. ")}
+      ${bloqueVerificacion(t)}
+      ${pie()}`;
+  }
+  const VISTAS_TEMA = { gasto: vGastoSalud, vigilancia: vVigilancia };
 
   const LEER = [
     ["personas", "Atendidos no es lo mismo que vecinos", "Muchos datos de salud se cuentan en el establecimiento: vienen de quienes se atendieron ahí, que pueden ser de Huaraz u otros distritos. Y no incluyen a los vecinos que se atienden en EsSalud, en clínicas o que no van al centro de salud."],
@@ -1104,14 +1182,16 @@
   const seccionDe = (ruta) => (ruta === "inicio" ? "inicio" : ruta.startsWith("salud") ? "salud" : "gestion");
   let seccionPintada = null;
   function pintarMenu(seccion) {
-    if (seccion === seccionPintada) return;
-    seccionPintada = seccion;
+    const clave = seccion + ":" + TEMAS_SALUD.filter(conDatos).map((t) => t.id).join(",");
+    if (clave === seccionPintada) return;
+    seccionPintada = clave;
     document.body.dataset.seccion = seccion;
     const volver = `<li style="--i:0"><a href="#inicio" data-ruta="inicio" class="nav-volver">${ico("casa")}Inicio</a></li>`;
     const otra = seccion === "salud" ? ["gestion", "billetera", "Ir a Gestión municipal"] : ["salud", "corazon", "Ir a Independencia Salud"];
     let html;
     if (seccion === "inicio") html = `<li style="--i:0"><a href="#inicio" data-ruta="inicio">${ico("casa")}Inicio</a></li><li style="--i:1"><a href="#gestion" data-ruta="gestion">${ico("billetera")}Gestión municipal</a></li><li style="--i:2"><a href="#salud" data-ruta="salud">${ico("corazon")}Independencia Salud</a></li>`;
-    else html = volver + `<li class="nav-grupo" style="--i:1">${seccion === "salud" ? "Independencia Salud" : "Gestión municipal"}</li>` + NAV[seccion].map(([r, ic, t], i) => `<li style="--i:${i + 2}"><a href="#${r}" data-ruta="${r}">${ico(ic)}${t}</a></li>`).join("") + `<li class="nav-otra" style="--i:${NAV[seccion].length + 2}"><a href="#${otra[0]}" data-ruta="${otra[0]}">${ico(otra[1])}${otra[2]}</a></li>`;
+    const items = seccion === "salud" ? NAV.salud.slice(0, 3).concat(TEMAS_SALUD.filter(conDatos).map((t) => [`salud-tema-${t.id}`, t.ic, t.titulo]), NAV.salud.slice(3)) : NAV[seccion];
+    if (seccion !== "inicio") html = volver + `<li class="nav-grupo" style="--i:1">${seccion === "salud" ? "Independencia Salud" : "Gestión municipal"}</li>` + items.map(([r, ic, t], i) => `<li style="--i:${i + 2}"><a href="#${r}" data-ruta="${r}">${ico(ic)}${t}</a></li>`).join("") + `<li class="nav-otra" style="--i:${items.length + 2}"><a href="#${otra[0]}" data-ruta="${otra[0]}">${ico(otra[1])}${otra[2]}</a></li>`;
     document.getElementById("nav").innerHTML = html;
     document.getElementById("nav-movil").innerHTML = html;
   }
@@ -1124,7 +1204,8 @@
     contrataciones: [vContrataciones, stCont], indicadores: [vIndicadores, null], verificalo: [vVerificalo, null], glosario: [vGlosario, stGlos],
   };
   const TITULOS = { inicio: "Inicio", gestion: "Gestión municipal", salud: "Independencia Salud", "salud-anemia": "Anemia infantil", "salud-establecimientos": "Establecimientos de salud", "salud-glosario": "Glosario de salud", "salud-fuentes": "Fuentes de salud", "salud-temas": "Temas de salud", "salud-leer": "Cómo leer los datos", presupuesto: "Presupuesto", proyectos: "Proyectos", obras: "Obras", contrataciones: "Contrataciones", indicadores: "Indicadores", verificalo: "Verifícalo", glosario: "Glosario" };
-  TEMAS_SALUD.forEach((t) => { RUTAS[`salud-tema-${t.id}`] = [() => vTema(t.id), null]; TITULOS[`salud-tema-${t.id}`] = t.titulo; });
+  const ST_TEMA = { gasto: stGastoS, vigilancia: stVig };
+  TEMAS_SALUD.forEach((t) => { RUTAS[`salud-tema-${t.id}`] = [() => vTema(t.id), ST_TEMA[t.id] || null]; TITULOS[`salud-tema-${t.id}`] = t.titulo; });
   const rutaActual = () => (location.hash.slice(1) in RUTAS ? location.hash.slice(1) : "inicio");
 
   let tAnim;
@@ -1145,7 +1226,7 @@
     dibujarTodos();
     if (ruta === "salud-establecimientos") dibujarMapa();
     if (animar && !reducirMovimiento) contarNumeros();
-    document.querySelectorAll("#nav a, #nav-movil a").forEach((a) => (a.dataset.ruta === (ruta.startsWith("salud-tema-") ? "salud-temas" : ruta) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+    document.querySelectorAll("#nav a, #nav-movil a").forEach((a) => (a.dataset.ruta === (ruta.startsWith("salud-tema-") && !conDatos(temaPorId(ruta.slice(11)) || {}) ? "salud-temas" : ruta) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
     document.title = `${TITULOS[ruta]} · Independencia en cifras (demo académica)`;
     if (foco) { const el = vista.querySelector(`[data-f="${foco.f}"]`); if (el) { el.focus(); if (foco.pos != null && el.setSelectionRange) el.setSelectionRange(foco.pos, foco.pos); } }
   }

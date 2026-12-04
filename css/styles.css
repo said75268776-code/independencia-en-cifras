@@ -356,6 +356,12 @@ tbody tr:hover { background: var(--card-2); }
   .tabla-procesos td:nth-child(3) { grid-area: tipo; color: var(--ink-3); font-size: 13px; align-self: center; }
   .tabla-procesos td:nth-child(4) { grid-area: estado; justify-self: end; }
   .tabla-procesos td:nth-child(5) { grid-area: monto; font-weight: 600; justify-self: end; }
+  .tabla-est tr { grid-template-areas: "cat ver" "nombre nombre" "inst inst" "dir dir"; align-items: center; }
+  .tabla-est td:nth-child(1) { grid-area: cat; }
+  .tabla-est td:nth-child(2) { grid-area: nombre; }
+  .tabla-est td:nth-child(3) { grid-area: inst; align-self: start; }
+  .tabla-est td:nth-child(4) { grid-area: dir; justify-self: start; color: var(--ink-2); font-size: 14px; }
+  .tabla-est td:nth-child(5) { grid-area: ver; justify-self: end; font-weight: 400; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

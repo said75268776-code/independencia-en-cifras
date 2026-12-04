@@ -9,7 +9,7 @@ De dónde salen:
     https://fs.datosabiertos.mef.gob.pe/datastorefiles/2024-Gasto.csv
     https://fs.datosabiertos.mef.gob.pe/datastorefiles/2026-Gasto-Diario.csv
   Columnas usadas (ver Gastos_Diccionario.csv): ANO_EJE, MES_EJE,
-  NIVEL_GOBIERNO_NOMBRE, EJECUTORA_NOMBRE, DEPARTAMENTO_EJECUTORA_NOMBRE,
+  NIVEL_GOBIERNO_NOMBRE, EJECUTORA_NOMBRE, FUNCION_NOMBRE, DEPARTAMENTO_EJECUTORA_NOMBRE,
   PROVINCIA_EJECUTORA_NOMBRE, DISTRITO_EJECUTORA_NOMBRE, GENERICA_NOMBRE,
   MONTO_PIA, MONTO_PIM, MONTO_DEVENGADO.
 
@@ -86,6 +86,9 @@ def leer_lineas(lineas, log=print) -> dict:
     pia_mes, pim_mes = defaultdict(float), defaultdict(float)
     dev_mes = defaultdict(float)
     gen_pim, gen_dev = defaultdict(float), defaultdict(float)
+    fun_pim, fun_dev = defaultdict(float), defaultdict(float)
+    if "FUNCION_NOMBRE" not in columnas:
+        log(f"  OJO: no hay columna FUNCION_NOMBRE; columnas: {', '.join(columnas)}")
     for linea in it:
         if "INDEPENDENCIA" not in linea.upper():
             continue
@@ -103,6 +106,9 @@ def leer_lineas(lineas, log=print) -> dict:
         g = _norm(fila.get("GENERICA_NOMBRE"))
         gen_pim[(g, mes)] += pim
         gen_dev[g] += dev
+        f = _norm(fila.get("FUNCION_NOMBRE")) or "SIN FUNCION"
+        fun_pim[(f, mes)] += pim
+        fun_dev[f] += dev
 
     if not filas_ok:
         return {"filas": 0, "ejecutoras": dict(ejecutoras)}
@@ -115,18 +121,27 @@ def leer_lineas(lineas, log=print) -> dict:
         ref = meses_con_pim[-1]
         pia, pim = pia_mes[ref], pim_mes[ref]
         gen_pim_tot = {g: v for (g, m), v in gen_pim.items() if m == ref}
+        fun_pim_tot = {f: v for (f, m), v in fun_pim.items() if m == ref}
     else:
         pia, pim = sum(pia_mes.values()), sum(pim_mes.values())
         gen_pim_tot = defaultdict(float)
         for (g, _m), v in gen_pim.items():
             gen_pim_tot[g] += v
+        fun_pim_tot = defaultdict(float)
+        for (f, _m), v in fun_pim.items():
+            fun_pim_tot[f] += v
 
     ultimo_mes = max([m for m, v in dev_mes.items() if v and 1 <= m <= 12] or [0])
     meses = [round(dev_mes.get(m, 0.0), 2) for m in range(1, ultimo_mes + 1)]
     gens = sorted(set(gen_pim_tot) | set(gen_dev), key=lambda g: GENERICAS_ORDEN.index(g) if g in GENERICAS_ORDEN else 99)
     por_generica = [{"nombre": _bonito(g), "pim": round(gen_pim_tot.get(g, 0.0), 2), "devengado": round(gen_dev.get(g, 0.0), 2)}
                     for g in gens if gen_pim_tot.get(g) or gen_dev.get(g)]
+    por_funcion = sorted(
+        [{"nombre": f.capitalize(), "pim": round(fun_pim_tot.get(f, 0.0), 2), "devengado": round(fun_dev.get(f, 0.0), 2)}
+         for f in set(fun_pim_tot) | set(fun_dev) if fun_pim_tot.get(f) or fun_dev.get(f)],
+        key=lambda x: -x["pim"])
     return {
+        "porFuncion": por_funcion,
         "filas": filas_ok, "ejecutoras": dict(ejecutoras), "pimRepetidoPorMes": repetido,
         "pia": round(pia, 2), "pim": round(pim, 2), "devengado": round(sum(meses), 2),
         "meses": meses, "porGenerica": por_generica,
@@ -181,8 +196,10 @@ def sincronizar(data_dir: Path, log=print) -> dict:
     for anio in range(DESDE, hoy.year + 1):
         archivo = cache / f"mef_{anio}.json"
         if archivo.exists() and anio < hoy.year - 1:
-            anios[str(anio)] = json.loads(archivo.read_text(encoding="utf-8"))
-            continue
+            guardado = json.loads(archivo.read_text(encoding="utf-8"))
+            if "porFuncion" in guardado:  # cachés antiguas sin función se vuelven a leer una vez
+                anios[str(anio)] = guardado
+                continue
         try:
             res = leer_anio(anio, log)
         except Exception as e:  # noqa: BLE001
@@ -194,9 +211,11 @@ def sincronizar(data_dir: Path, log=print) -> dict:
             f"devengado {res.get('devengado', 0):,.0f} · PIM repetido por mes: {res.get('pimRepetidoPorMes')}")
         for nombre, n in res["ejecutoras"].items():
             log(f"      ejecutora tomada: {nombre} ({n} filas)")
+        salud = next((f for f in res.get("porFuncion", []) if _norm(f["nombre"]) == "SALUD"), None)
+        log(f"      función Salud: {salud}  ·  funciones: {len(res.get('porFuncion', []))}")
         if not res["filas"]:
             continue
-        datos = {k: res[k] for k in ("pia", "pim", "devengado", "meses", "porGenerica")}
+        datos = {k: res[k] for k in ("pia", "pim", "devengado", "meses", "porGenerica", "porFuncion")}
         archivo.write_text(json.dumps(datos, ensure_ascii=False), encoding="utf-8")
         anios[str(anio)] = datos
     if not anios:
