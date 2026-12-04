@@ -40,7 +40,9 @@ def url_actual(log=print) -> str:
         r = requests.get("https://www.datosabiertos.gob.pe/api/3/action/package_show",
                          params={"id": DATASET}, headers=UA, timeout=60)
         r.raise_for_status()
-        csvs = [x["url"] for x in r.json()["result"]["resources"] if "csv" in (x.get("format", "") + x.get("url", "")).lower()]
+        res = r.json()["result"]
+        res = res[0] if isinstance(res, list) else res  # DKAN devuelve una lista
+        csvs = [x["url"] for x in res.get("resources", []) if "csv" in (x.get("format", "") + x.get("url", "")).lower()]
         if csvs:
             return sorted(csvs)[-1]
     except Exception as e:  # noqa: BLE001

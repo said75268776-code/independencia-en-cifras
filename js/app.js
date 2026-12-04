@@ -1081,6 +1081,7 @@
     return `
       ${encabezado(t.titulo, "Casos de infecciones respiratorias agudas (IRA) y neumonías notificados por los establecimientos de salud, con el distrito como lugar probable de infección.")}
       <div class="filters"><label class="field">Año<select data-f="anio">${anios.slice().reverse().map((x) => `<option value="${x}" ${x === sel ? "selected" : ""}>${x}</option>`).join("")}</select></label></div>
+      <p class="sub" style="margin:-4px 0 14px">${ico("reloj")} El último archivo publicado por el MINSA llega hasta la <b>semana ${V.anios[ultA].semanas.length} de ${ultA}</b>. Cuando publique ${ultA + 1}, aparecerá aquí solo.</p>
       <div class="grid grid-4">
         ${cifra({ label: "Casos de IRA (sin neumonía)", valor: num(d.ira_no_neumonia), nota: `${sems} semanas notificadas`, icono: "alerta", p: 100, color: "#38bdf8", i: 0 })}
         ${cifra({ label: "Neumonías", valor: num(neu), nota: `${num(d.neumonias_men5)} en < 5 años · ${num(d.neumonias_60mas)} en 60+`, icono: "corazon", p: 100, color: C.morado, i: 1 })}
