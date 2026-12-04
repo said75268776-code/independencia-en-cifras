@@ -1,0 +1,173 @@
+{
+ "periodo": "Enero a septiembre",
+ "anio": 2026,
+ "en5": {
+  "independencia": {
+   "evaluados": 4394,
+   "dc": 805,
+   "dcPct": 18.32,
+   "evaluadosPT": 4394,
+   "aguda": 34,
+   "agudaPct": 0.77,
+   "sobrepeso": 220,
+   "sobrepesoPct": 5.01,
+   "obesidad": 43,
+   "obesidadPct": 0.98
+  },
+  "huaraz": {
+   "evaluados": 3301,
+   "dc": 660,
+   "dcPct": 19.99,
+   "evaluadosPT": 3301,
+   "aguda": 54,
+   "agudaPct": 1.64,
+   "sobrepeso": 131,
+   "sobrepesoPct": 3.97,
+   "obesidad": 31,
+   "obesidadPct": 0.94
+  },
+  "ancash": {
+   "evaluados": 63331,
+   "dc": 11001,
+   "dcPct": 17.37,
+   "evaluadosPT": 63331,
+   "aguda": 838,
+   "agudaPct": 1.32,
+   "sobrepeso": 4357,
+   "sobrepesoPct": 6.88,
+   "obesidad": 1308,
+   "obesidadPct": 2.07
+  },
+  "peru": {
+   "evaluados": 1556362,
+   "dc": 241181,
+   "dcPct": 15.5,
+   "evaluadosPT": 1556362,
+   "aguda": 30105,
+   "agudaPct": 1.93,
+   "sobrepeso": 101993,
+   "sobrepesoPct": 6.55,
+   "obesidad": 32418,
+   "obesidadPct": 2.08
+  }
+ },
+ "en3": {
+  "independencia": {
+   "evaluados": 2552,
+   "dc": 451,
+   "dcPct": 17.67,
+   "evaluadosPT": 2552,
+   "aguda": 24,
+   "agudaPct": 0.94,
+   "sobrepeso": 140,
+   "sobrepesoPct": 5.49,
+   "obesidad": 24,
+   "obesidadPct": 0.94
+  },
+  "huaraz": {
+   "evaluados": 1950,
+   "dc": 410,
+   "dcPct": 21.03,
+   "evaluadosPT": 1950,
+   "aguda": 35,
+   "agudaPct": 1.79,
+   "sobrepeso": 91,
+   "sobrepesoPct": 4.67,
+   "obesidad": 16,
+   "obesidadPct": 0.82
+  },
+  "ancash": {
+   "evaluados": 36990,
+   "dc": 6216,
+   "dcPct": 16.8,
+   "evaluadosPT": 36990,
+   "aguda": 486,
+   "agudaPct": 1.31,
+   "sobrepeso": 2645,
+   "sobrepesoPct": 7.15,
+   "obesidad": 702,
+   "obesidadPct": 1.9
+  },
+  "peru": {
+   "evaluados": 964764,
+   "dc": 149865,
+   "dcPct": 15.53,
+   "evaluadosPT": 964764,
+   "aguda": 18497,
+   "agudaPct": 1.92,
+   "sobrepeso": 67228,
+   "sobrepesoPct": 6.97,
+   "obesidad": 18526,
+   "obesidadPct": 1.92
+  }
+ },
+ "an3": {
+  "independencia": {
+   "evaluados": 2068,
+   "anemia": 288,
+   "anemiaPct": 13.93,
+   "leve": 194,
+   "moderada": 93,
+   "severa": 1
+  },
+  "huaraz": {
+   "evaluados": 1295,
+   "anemia": 246,
+   "anemiaPct": 19.0,
+   "leve": 181,
+   "moderada": 63,
+   "severa": 2
+  },
+  "ancash": {
+   "evaluados": 27424,
+   "anemia": 4306,
+   "anemiaPct": 15.7,
+   "leve": 3167,
+   "moderada": 1120,
+   "severa": 19
+  },
+  "peru": {
+   "evaluados": 652106,
+   "anemia": 85263,
+   "anemiaPct": 13.08,
+   "leve": 66002,
+   "moderada": 18859,
+   "severa": 402
+  }
+ },
+ "an5": {
+  "independencia": {
+   "evaluados": 3662,
+   "anemia": 374,
+   "anemiaPct": 10.21,
+   "leve": 262,
+   "moderada": 111,
+   "severa": 1
+  },
+  "huaraz": {
+   "evaluados": 2206,
+   "anemia": 360,
+   "anemiaPct": 16.32,
+   "leve": 267,
+   "moderada": 91,
+   "severa": 2
+  },
+  "ancash": {
+   "evaluados": 49104,
+   "anemia": 6313,
+   "anemiaPct": 12.86,
+   "leve": 4793,
+   "moderada": 1497,
+   "severa": 23
+  },
+  "peru": {
+   "evaluados": 1075486,
+   "anemia": 125121,
+   "anemiaPct": 11.63,
+   "leve": 99402,
+   "moderada": 25267,
+   "severa": 452
+  }
+ },
+ "archivo": "Indicadores Niños – septiembre 2026 (Base de Datos HIS-Minsa)"
+}

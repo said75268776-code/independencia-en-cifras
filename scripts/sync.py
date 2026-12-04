@@ -179,6 +179,29 @@ def sync_vigilancia():
     return res
 
 
+MESES = ["ENERO", "FEBRERO", "MARZO", "ABRIL", "MAYO", "JUNIO", "JULIO", "AGOSTO", "SEPTIEMBRE", "OCTUBRE", "NOVIEMBRE", "DICIEMBRE"]
+
+
+def sync_nutricion():
+    """INS – SIEN-HIS. Junta data/fuentes/sien_<AAAA>.json (creados con scripts/fuente_sien.py) en data/nutricion.json."""
+    import calendar
+    archivos = sorted((DATA / "fuentes").glob("sien_*.json"))
+    if not archivos:
+        return "No hay archivos sien_*.json; correr scripts/fuente_sien.py con el Excel del INS"
+    anios = {}
+    for a in archivos:
+        d = json.loads(a.read_text(encoding="utf-8"))
+        anios[str(d["anio"])] = d
+    ult = anios[max(anios, key=int)]
+    fin = ult["periodo"].upper().split(" A ")[-1].strip()
+    mes = MESES.index(fin) + 1 if fin in MESES else 12
+    corte = f"{ult['anio']}-{mes:02d}-{calendar.monthrange(ult['anio'], mes)[1]:02d}"
+    guardar("nutricion", {"tipo": "real", "fuente": "INS – SIEN-HIS (Indicadores Niños, Base de Datos HIS-Minsa)",
+                          "nota": "Niños atendidos en los establecimientos del MINSA ubicados en el distrito.", "anios": anios, "corte": corte})
+    print(f"  nutrición: {len(anios)} año(s); último periodo {ult['periodo']} {ult['anio']} -> corte {corte}")
+    return {"nombre": "INS – SIEN-HIS", "desde": min(int(a) for a in anios), "corte": corte}
+
+
 RESULTADOS_EXTRA: dict = {}
 
 FUENTES = {
@@ -188,6 +211,7 @@ FUENTES = {
     "obras": sync_obras,
     "establecimientos": sync_establecimientos,
     "vigilancia": sync_vigilancia,
+    "nutricion": sync_nutricion,
     "indicadores": sync_indicadores,  # al final: usa presupuesto
 }
 

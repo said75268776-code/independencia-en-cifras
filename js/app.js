@@ -74,6 +74,7 @@
   async function cargar() {
     // Opcional: si aún no existe, la sección de salud lo indica sin romper nada
     fetch("data/establecimientos.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((j) => { D.establecimientos = j; if (j && rutaActual().startsWith("salud")) render(); }).catch(() => { D.establecimientos = null; });
+    fetch("data/nutricion.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((j) => { D.nutricion = j; if (j && D.presupuesto && rutaActual().startsWith("salud")) render(); }).catch(() => { D.nutricion = null; });
     fetch("data/vigilancia.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((j) => { D.vigilancia = j; if (j && D.presupuesto && rutaActual().startsWith("salud")) render(); }).catch(() => { D.vigilancia = null; });
     await Promise.all(ARCHIVOS.map(async (n) => {
       try {
@@ -761,16 +762,17 @@
       importa: "Sirve como alerta temprana, por ejemplo en temporada de heladas o de lluvias, cuando suben los casos en niños y adultos mayores.",
       quien: "Solo cuenta a quienes llegaron a atenderse y fueron notificados. El distrito registrado es el «lugar probable de infección», que no siempre coincide con donde vive la persona.",
       fuente: "MINSA – CDC, datos abiertos de vigilancia de IRA", url: "https://www.datosabiertos.gob.pe/dataset/vigilancia-epidemiologica-de-infecciones-respiratorias-agudas-ira", frecuencia: "Semanal", pasos: 2 },
-    { id: "nutricion", ic: "corazon", titulo: "Nutrición infantil", corto: "Desnutrición crónica y anemia en menores de 5 años y gestantes.",
-      mide: "Porcentaje de niños menores de 5 años con desnutrición crónica (talla baja para su edad) y con anemia, y de gestantes con anemia.",
+    { id: "nutricion", ic: "corazon", titulo: "Nutrición infantil", corto: "Desnutrición crónica, anemia y sobrepeso en menores de 5 años.",
+      mide: "Porcentaje de niños menores de 5 años con desnutrición crónica (talla baja para su edad), desnutrición aguda, sobrepeso y anemia.",
       importa: "La desnutrición y la anemia en los primeros años dejan secuelas en el crecimiento y el aprendizaje que no se recuperan después.",
-      quien: "Son niños y gestantes atendidos en los establecimientos del MINSA del distrito. Puede incluir a vecinos de Huaraz u otros distritos y no incluye a quienes se atienden en EsSalud o en clínicas.",
-      fuente: "INS – SIEN (HIS-MINSA), publicado en REUNIS", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Semestral / anual", pasos: 1 },
+      quien: "Son niños atendidos en los establecimientos del MINSA del distrito. Puede incluir a vecinos de Huaraz u otros distritos y no incluye a quienes se atienden en EsSalud o en clínicas.",
+      fuente: "INS – SIEN-HIS, Excel «Indicadores Niños» (Base de Datos HIS-Minsa)", url: "https://www.gob.pe/institucion/ins/informes-publicaciones", frecuencia: "Mensual (acumulado del año)", pasos: 2, manual: true },
     { id: "vacunas", ic: "check", titulo: "Vacunación", corto: "Niños con el esquema regular de vacunas completo.",
       mide: "Porcentaje de niños que recibieron todas las vacunas que les tocan para su edad (esquema regular).",
       importa: "Una cobertura baja deja al distrito expuesto a brotes de sarampión, tos convulsiva u otras enfermedades prevenibles.",
+      nota: "El MINSA solo la muestra en un tablero para ver en pantalla, sin archivo descargable. Por eso aún no podemos traer las cifras automáticamente.",
       quien: "Se cuentan las vacunas puestas en cada establecimiento, frente a una población estimada. Por eso a veces el porcentaje pasa del 100 %: llegan niños de otros distritos.",
-      fuente: "MINSA – REUNIS, inmunizaciones (HIS)", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Mensual", pasos: 1 },
+      fuente: "MINSA – REUNIS, inmunizaciones: esquema regular (tablero)", url: "https://www.minsa.gob.pe/reunis/?op=2&niv=9", frecuencia: "Mensual", pasos: 1 },
     { id: "nacimientos", ic: "personas", titulo: "Nacimientos y niños registrados", corto: "Bebés nacidos y niños menores de 6 años en el Padrón Nominal.",
       mide: "Nacimientos registrados con el Certificado de Nacido Vivo (CNV) y niños menores de 6 años inscritos en el Padrón Nominal del distrito.",
       importa: "El Padrón Nominal es la lista que usa la municipalidad para programar visitas, vacunas y controles; si un niño no está, puede quedarse sin atención.",
@@ -802,10 +804,10 @@
     }).filter(Boolean);
     return filas.length ? filas : null;
   };
-  const DATOS_TEMA = { gasto: salPres, vigilancia: () => (D.vigilancia?.anios ? D.vigilancia : null) };
+  const DATOS_TEMA = { gasto: salPres, vigilancia: () => (D.vigilancia?.anios ? D.vigilancia : null), nutricion: () => (D.nutricion?.anios ? D.nutricion : null) };
   const conDatos = (t) => !!(DATOS_TEMA[t.id] && DATOS_TEMA[t.id]());
-  const pasosDe = (t) => (conDatos(t) ? Math.max(t.pasos, 3) : t.pasos);
-  const estadoTema = (t) => (pasosDe(t) >= 4 ? "Con datos" : pasosDe(t) >= 3 ? "Con datos · en validación" : "En verificación");
+  const pasosDe = (t) => (conDatos(t) && !t.manual ? Math.max(t.pasos, 3) : t.pasos);
+  const estadoTema = (t) => (conDatos(t) ? (pasosDe(t) >= 4 ? "Con datos" : "Con datos · en validación") : "En verificación");
   function temaCard(t) {
     return `<a class="card prox prox-link" href="#salud-tema-${t.id}"><span class="q-ico">${ico(t.ic)}</span><div><h2>${esc(t.titulo)} <span class="tag ${conDatos(t) ? "tag-real" : ""}">${estadoTema(t)}</span></h2><p class="sub" style="margin:4px 0 0">${esc(t.corto)}</p><div class="fuente-line" style="margin-top:8px">Fuente: ${esc(t.fuente)}</div><span class="prox-ir">Ver módulo →</span></div></a>`;
   }
@@ -925,7 +927,7 @@
           </ul>
         </div>
       </div>
-      <div class="info section">Este dato no incluye a <b>todos</b> los niños del distrito: solo a los que están en el programa de visitas domiciliarias. No es una encuesta, son registros de los establecimientos de salud.</div>
+      <div class="info section"><div>Este dato no incluye a <b>todos</b> los niños del distrito: solo a los que están en el programa de visitas domiciliarias. No es una encuesta, son registros de los establecimientos de salud.${D.nutricion ? ` Para la anemia de todos los niños de 6 a 35 meses atendidos en el distrito, mira <a href="#salud-tema-nutricion">Nutrición infantil</a>.` : ""}</div></div>
       <div class="card section">
         <h2>${ico("enlace")} Fuente y vigencia</h2>
         <div class="kpi-calc">${esc(an.etiquetaNum)}: ${num(an.num)} · ${esc(an.etiquetaDen)}: ${num(an.den)} · Cálculo: ${esc(an.calculo)}<br>Fuente: ${an.enlace ? `<a href="${esc(an.enlace)}" target="_blank" rel="noopener">${esc(an.fuente)}</a>` : esc(an.fuente)}<br>${esc(an.estadoFuente || "")}<br>Próxima publicación del MEF: marzo-abril 2027 (PI 2026).</div>
@@ -1029,6 +1031,7 @@
           ${pasosLista(t)}
         </div>
       </div>
+      ${t.nota ? `<p class="sub section">${ico("alerta")} ${esc(t.nota)}</p>` : ""}
       <div class="info section"><div><b>¿De quién son estos datos?</b><br>${esc(t.quien)} <a href="#salud-leer">Más sobre cómo leerlos →</a></div></div>
       <div class="card link-card card-salud section">
         <h2>${ico("enlace")} Fuente oficial</h2>
@@ -1099,7 +1102,49 @@
       ${bloqueVerificacion(t)}
       ${pie()}`;
   }
-  const VISTAS_TEMA = { gasto: vGastoSalud, vigilancia: vVigilancia };
+  const stNut = { anio: null };
+  function vNutricion(t) {
+    const N = D.nutricion, anios = Object.keys(N.anios).map(Number).sort((x, y) => x - y);
+    const sel = anios.includes(Number(stNut.anio)) ? Number(stNut.anio) : anios[anios.length - 1], d = N.anios[sel];
+    const e5 = d.en5.independencia, a3 = d.an3.independencia, a5 = d.an5.independencia;
+    const comp = (clave, campo) => [["Independencia", "independencia"], ["Distrito de Huaraz", "huaraz"], ["Región Áncash", "ancash"], ["Perú (MINSA)", "peru"]]
+      .filter(([, k]) => d[clave][k]).map(([n, k]) => ({ nombre: n, valor: d[clave][k][campo], etiqueta: pct(d[clave][k][campo], 1), tip: `${n}: ${num(d[clave][k][campo.replace("Pct", "")] ?? 0)} de ${num(d[clave][k].evaluados)} evaluados` }));
+    const tope = (clave, campo) => Math.max(...["independencia", "huaraz", "ancash", "peru"].map((k) => d[clave][k]?.[campo] || 0)) * 1.15;
+    return `
+      ${encabezado(t.titulo, `Estado nutricional y anemia de los niños atendidos en los establecimientos del distrito · ${esc(d.periodo)} ${d.anio}.`)}
+      ${anios.length > 1 ? `<div class="filters"><label class="field">Año<select data-f="anio">${anios.slice().reverse().map((x) => `<option value="${x}" ${x === sel ? "selected" : ""}>${x}</option>`).join("")}</select></label></div>` : ""}
+      <div class="grid grid-4">
+        ${cifra({ label: "Desnutrición crónica (< 5 años)", valor: pct(e5.dcPct, 1), nota: `${num(e5.dc)} de ${num(e5.evaluados)} niños evaluados`, icono: "medidor", p: e5.dcPct, color: "#38bdf8", i: 0 })}
+        ${cifra({ label: "Anemia (6 a 35 meses)", valor: pct(a3.anemiaPct, 1), nota: `${num(a3.anemia)} de ${num(a3.evaluados)} evaluados`, icono: "corazon", p: a3.anemiaPct, color: C.morado, i: 1 })}
+        ${cifra({ label: "Sobrepeso (< 5 años)", valor: pct(e5.sobrepesoPct, 1), nota: `${num(e5.sobrepeso)} niños · obesidad ${pct(e5.obesidadPct, 1)}`, icono: "barras", p: e5.sobrepesoPct, color: C.ambar, i: 2 })}
+        ${cifra({ label: "Desnutrición aguda (< 5 años)", valor: pct(e5.agudaPct, 1), nota: `${num(e5.aguda)} niños (peso bajo para su talla)`, icono: "alerta", p: e5.agudaPct, color: C.azul, i: 3 })}
+      </div>
+      <div class="grid grid-2 section">
+        <div class="card"><h2>${ico("medidor")} Desnutrición crónica en menores de 5 años</h2><p class="sub">Porcentaje de niños con talla baja para su edad. Pasa el cursor para ver los casos.</p>
+          ${progresos(comp("en5", "dcPct"), { max: tope("en5", "dcPct") })}</div>
+        <div class="card"><h2>${ico("corazon")} Anemia en niños de 6 a 35 meses</h2><p class="sub">Porcentaje con hemoglobina baja, según puntos de corte de la OMS 2024.</p>
+          ${progresos(comp("an3", "anemiaPct"), { max: tope("an3", "anemiaPct") })}</div>
+      </div>
+      <div class="grid grid-2 section">
+        <div class="card"><h2>${ico("corazon")} ¿Qué tan fuerte es la anemia? (6 a 35 meses)</h2>
+          ${dona([{ nombre: "Leve", valor: a3.leve, color: "#38bdf8" }, { nombre: "Moderada", valor: a3.moderada, color: C.morado }, { nombre: "Severa", valor: a3.severa, color: C.ambar }], { centro: num(a3.anemia), sub: "con anemia" })}</div>
+        <div class="card"><h2>${ico("personas")} Más datos del periodo</h2>
+          <ul class="lista-simple">
+            <li><b>Anemia de 6 a 59 meses:</b> ${pct(a5.anemiaPct, 1)} (${num(a5.anemia)} de ${num(a5.evaluados)} evaluados).</li>
+            <li><b>Desnutrición crónica en menores de 3 años:</b> ${pct(d.en3.independencia.dcPct, 1)} (${num(d.en3.independencia.dc)} de ${num(d.en3.independencia.evaluados)}).</li>
+            <li><b>Periodo:</b> ${esc(d.periodo)} ${d.anio}, acumulado. El INS publica un Excel nuevo cada mes.</li>
+          </ul>
+          <p class="sub" style="margin-top:8px">¿Y el dato de <a href="#salud-anemia">Anemia infantil</a>? Es otro indicador: mide a los bebés de 6 a 12 meses del programa de visitas domiciliarias, para el Programa de Incentivos del MEF. Por eso los números no coinciden.</p>
+        </div>
+      </div>
+      ${bloqueQuien(t, "Se cuenta por el distrito del establecimiento de salud, no por el domicilio del niño. ")}
+      <div class="grid grid-2 section">
+        <div class="card"><h2>${ico("check")} Avance de la verificación</h2>${pasosLista(t)}<p class="sub" style="margin-top:10px">Las cifras salen del Excel oficial del INS (${esc(d.archivo || "Indicadores Niños")}). Aún no se descarga sola: cuando el INS publique un mes nuevo, se procesa con <code>scripts/fuente_sien.py</code>.</p></div>
+        <div class="card link-card card-salud"><h2>${ico("enlace")} Verifícalo en la fuente</h2><p class="what">${esc(t.fuente)}. Busca la hoja «Anemia 6-35m x DISTRITO» o «EN 0-59m x DISTRITO» y la fila de ubigeo 20105.</p><a class="btn btn-c" href="${esc(t.url)}" target="_blank" rel="noopener">Abrir publicaciones del INS ${ico("enlace")}</a></div>
+      </div>
+      ${pie()}`;
+  }
+  const VISTAS_TEMA = { gasto: vGastoSalud, vigilancia: vVigilancia, nutricion: vNutricion };
 
   const LEER = [
     ["personas", "Atendidos no es lo mismo que vecinos", "Muchos datos de salud se cuentan en el establecimiento: vienen de quienes se atendieron ahí, que pueden ser de Huaraz u otros distritos. Y no incluyen a los vecinos que se atienden en EsSalud, en clínicas o que no van al centro de salud."],
@@ -1206,7 +1251,7 @@
     contrataciones: [vContrataciones, stCont], indicadores: [vIndicadores, null], verificalo: [vVerificalo, null], glosario: [vGlosario, stGlos],
   };
   const TITULOS = { inicio: "Inicio", gestion: "Gestión municipal", salud: "Independencia Salud", "salud-anemia": "Anemia infantil", "salud-establecimientos": "Establecimientos de salud", "salud-glosario": "Glosario de salud", "salud-fuentes": "Fuentes de salud", "salud-temas": "Temas de salud", "salud-leer": "Cómo leer los datos", presupuesto: "Presupuesto", proyectos: "Proyectos", obras: "Obras", contrataciones: "Contrataciones", indicadores: "Indicadores", verificalo: "Verifícalo", glosario: "Glosario" };
-  const ST_TEMA = { gasto: stGastoS, vigilancia: stVig };
+  const ST_TEMA = { gasto: stGastoS, vigilancia: stVig, nutricion: stNut };
   TEMAS_SALUD.forEach((t) => { RUTAS[`salud-tema-${t.id}`] = [() => vTema(t.id), ST_TEMA[t.id] || null]; TITULOS[`salud-tema-${t.id}`] = t.titulo; });
   const rutaActual = () => (location.hash.slice(1) in RUTAS ? location.hash.slice(1) : "inicio");
 
