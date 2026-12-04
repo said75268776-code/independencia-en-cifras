@@ -1,5 +1,5 @@
 {
- "tipo": "mixto",
+ "tipo": "real",
  "items": [
   {
    "id": "KPI-01",
@@ -24,48 +24,91 @@
    "antes": "KPI-05",
    "area": "Gerencia Municipal y OGPP",
    "icono": "check",
-   "nombre": "Metas cumplidas del Programa de Incentivos (MEF)",
-   "queMide": "De las metas que el MEF le pide cumplir a la municipalidad para recibir dinero extra, cuántas cumplió.",
-   "num": 4,
+   "nombre": "Metas cumplidas del Programa de Incentivos 2025",
+   "queMide": "De los indicadores del Programa de Incentivos del MEF que le tocaban a la municipalidad, cuántos cumplió. Cumplirlos le da dinero extra.",
+   "num": 2,
    "den": 5,
    "meta": 100,
    "unidad": "%",
-   "etiquetaNum": "Metas cumplidas",
-   "etiquetaDen": "Metas evaluadas",
-   "fuente": "MEF – Resultados del Programa de Incentivos (PI)",
-   "calculo": "cumplidas ÷ evaluadas × 100"
+   "etiquetaNum": "Indicadores cumplidos",
+   "etiquetaDen": "Indicadores que le aplican",
+   "fuente": "MEF – Resultados del Programa de Incentivos",
+   "calculo": "cumplidos ÷ aplicables × 100",
+   "tipo": "real",
+   "periodo": "PI 2025",
+   "estadoFuente": "Resultados preliminares (Comunicado N.° 0007-2026-EF/50.01, 16-mar-2026). Los resultados finales se aprobaron con la R.D. N.° 0016-2026-EF/50.01 (20-abr-2026).",
+   "enlace": "https://www.mef.gob.pe/contenidos/presu_publ/migl/comunicados/PI2025_Anexo_Resultados_Preliminares_IGA.pdf",
+   "detalle": [
+    {
+     "codigo": "1.1",
+     "nombre": "Niños de 6 a 12 meses sin anemia",
+     "resultado": "CUMPLE"
+    },
+    {
+     "codigo": "2.1",
+     "nombre": "Efectividad de recaudación del impuesto predial corriente",
+     "resultado": "NO CUMPLE"
+    },
+    {
+     "codigo": "4.1",
+     "nombre": "Viviendas con acceso a agua de calidad",
+     "resultado": "NO CUMPLE"
+    },
+    {
+     "codigo": "4.3",
+     "nombre": "Viviendas con saneamiento que reciben mantenimiento",
+     "resultado": "NO CUMPLE"
+    },
+    {
+     "codigo": "5.3",
+     "nombre": "Patrullajes que cumplen los parámetros",
+     "resultado": "CUMPLE"
+    }
+   ]
   },
   {
    "id": "KPI-03",
    "antes": "KPI-23",
    "area": "Desarrollo Económico y Social",
    "icono": "corazon",
-   "nombre": "Prevención de la anemia infantil",
-   "queMide": "Cuántos niños y niñas de hasta 12 meses recibieron a tiempo las visitas a su casa para prevenir la anemia.",
-   "num": 312,
-   "den": 400,
-   "meta": 94,
+   "nombre": "Niños de 6 a 12 meses sin anemia",
+   "queMide": "De los niños y niñas de 6 a 12 meses evaluados en el distrito, cuántos no tienen anemia. Es el indicador 1.1 del Programa de Incentivos (MINSA).",
+   "num": 658,
+   "den": 1221,
+   "meta": 45.0,
    "unidad": "%",
-   "etiquetaNum": "Niños con visita oportuna",
-   "etiquetaDen": "Niños programados",
-   "fuente": "MEF – PI 2026, Compromiso 1 (MINSA)",
-   "calculo": "visitados a tiempo ÷ programados × 100"
+   "etiquetaNum": "Niños sin anemia",
+   "etiquetaDen": "Niños evaluados",
+   "fuente": "MEF – PI, indicador 1.1 (MINSA)",
+   "calculo": "niños sin anemia ÷ niños evaluados × 100",
+   "tipo": "real",
+   "periodo": "PI 2025",
+   "estadoFuente": "Resultados preliminares (Comunicado N.° 0007-2026-EF/50.01, 16-mar-2026). Los resultados finales se aprobaron con la R.D. N.° 0016-2026-EF/50.01 (20-abr-2026).",
+   "enlace": "https://www.mef.gob.pe/contenidos/presu_publ/comunicados/2025_PI_DetalleResultados_11.pdf",
+   "resultadoOficial": "CUMPLE"
   },
   {
    "id": "KPI-04",
    "antes": "KPI-19 (reemplazado) / KPI-10",
    "area": "Administración Tributaria",
    "icono": "casa",
-   "nombre": "Recaudación del impuesto predial",
-   "queMide": "Qué parte del impuesto predial que se debía cobrar en el año ya se cobró.",
-   "num": 1640000,
-   "den": 2150000,
-   "meta": 82,
+   "nombre": "Efectividad de recaudación del impuesto predial",
+   "queMide": "Qué parte del impuesto predial que se debía cobrar en el año se cobró. Es el indicador 2.1 del Programa de Incentivos.",
+   "num": 6031154.36,
+   "den": 0,
+   "meta": 56.6,
    "unidad": "%",
    "etiquetaNum": "Recaudado (S/)",
    "etiquetaDen": "Por cobrar en el año (S/)",
-   "fuente": "MEF – PI 2026, Compromiso 2 (recaudación predial)",
-   "calculo": "recaudado ÷ por cobrar × 100"
+   "fuente": "MEF – PI, indicador 2.1",
+   "calculo": "recaudado ÷ emisión del año × 100",
+   "tipo": "real",
+   "periodo": "PI 2025",
+   "estadoFuente": "Resultados preliminares (Comunicado N.° 0007-2026-EF/50.01, 16-mar-2026). Los resultados finales se aprobaron con la R.D. N.° 0016-2026-EF/50.01 (20-abr-2026).",
+   "enlace": "https://www.mef.gob.pe/contenidos/presu_publ/comunicados/2025_PI_DetalleResultados_21.pdf",
+   "resultadoOficial": "NO CUMPLE",
+   "sinDato": true,
+   "nota": "El MEF anotó «No se puede determinar»: no cuenta con la emisión del impuesto predial de la municipalidad, por lo que no puede calcular el porcentaje."
   }
  ]
 }

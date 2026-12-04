@@ -1,0 +1,25 @@
+{
+ "programa": "Programa de Incentivos a la Mejora de la Gestión Municipal (PI) 2025",
+ "estado": "Resultados preliminares (Comunicado N.° 0007-2026-EF/50.01, 16-mar-2026). Los resultados finales se aprobaron con la R.D. N.° 0016-2026-EF/50.01 (20-abr-2026).",
+ "corte": "2026-03-16",
+ "municipalidad": {"ubigeo": "020105", "departamento": "ANCASH", "provincia": "HUARAZ", "distrito": "INDEPENDENCIA", "clasificacion": "D", "codigoUnidadEjecutora": "300089"},
+ "fuentes": {
+  "resumen": "https://www.mef.gob.pe/contenidos/presu_publ/migl/comunicados/PI2025_Anexo_Resultados_Preliminares_IGA.pdf",
+  "indicador_1_1": "https://www.mef.gob.pe/contenidos/presu_publ/comunicados/2025_PI_DetalleResultados_11.pdf",
+  "indicador_2_1": "https://www.mef.gob.pe/contenidos/presu_publ/comunicados/2025_PI_DetalleResultados_21.pdf"
+ },
+ "indicadores": [
+  {"codigo": "1.1", "compromiso": 1, "nombre": "Niños de 6 a 12 meses sin anemia", "resultado": "CUMPLE"},
+  {"codigo": "2.1", "compromiso": 2, "nombre": "Efectividad de recaudación del impuesto predial corriente", "resultado": "NO CUMPLE"},
+  {"codigo": "2.2", "compromiso": 2, "nombre": "Aumento de la recaudación del impuesto predial", "resultado": "NO APLICA"},
+  {"codigo": "3.1", "compromiso": 3, "nombre": "Población con clasificación socioeconómica vigente (RIS)", "resultado": "NO APLICA"},
+  {"codigo": "4.1", "compromiso": 4, "nombre": "Viviendas con acceso a agua de calidad", "resultado": "NO CUMPLE"},
+  {"codigo": "4.2", "compromiso": 4, "nombre": "Sistemas de agua potable en buen estado tras mantenimiento", "resultado": "NO APLICA"},
+  {"codigo": "4.3", "compromiso": 4, "nombre": "Viviendas con saneamiento que reciben mantenimiento", "resultado": "NO CUMPLE"},
+  {"codigo": "5.1", "compromiso": 5, "nombre": "Población urbana víctima de robo", "resultado": "NO APLICA"},
+  {"codigo": "5.2", "compromiso": 5, "nombre": "Espacios priorizados con acciones de seguridad ciudadana", "resultado": "NO APLICA"},
+  {"codigo": "5.3", "compromiso": 5, "nombre": "Patrullajes que cumplen los parámetros", "resultado": "CUMPLE"}
+ ],
+ "detalle_1_1": {"numerador": 658, "denominador": 1221, "valor": 53.89, "metaMaxima": 45.0, "umbralMinimo": 38.0, "resultado": "CUMPLE"},
+ "detalle_2_1": {"recaudacion": 6031154.36, "emision": null, "valor": null, "metaMaxima": 56.6, "umbralMinimo": 51.6, "resultado": "NO CUMPLE", "observacion": "El MEF anotó «No se puede determinar»: no cuenta con la emisión del impuesto predial de la municipalidad, por lo que no puede calcular el porcentaje."}
+}

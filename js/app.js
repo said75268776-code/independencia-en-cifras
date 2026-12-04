@@ -331,7 +331,7 @@
           <h2>${ico("medidor")} Indicadores con datos públicos</h2>
           <p class="sub">Avance frente a la meta. La rayita blanca del anillo marca la meta.</p>
           <div class="grid grid-2">
-            ${kpis.map((k, i) => `<div class="kpi-mini">${anillo({ pct: k.avance, tam: 72, grosor: 9, color: C[k.estado.tipo] || C.azul, meta: k.meta, i, dentro: `<span style="font-weight:600;font-size:14px;color:var(--ink)">${num(k.avance)}%</span>`, etiqueta: `${k.nombre}: ${pct(k.avance, 1)}, meta ${pct(k.meta)}` })}
+            ${kpis.map((k, i) => `<div class="kpi-mini">${anillo({ pct: k.sinDato ? 0 : k.avance, tam: 72, grosor: 9, color: C[k.estado.tipo] || C.azul, meta: k.meta, i, dentro: `<span style="font-weight:600;font-size:14px;color:var(--ink)">${k.sinDato ? "—" : num(k.avance) + "%"}</span>`, etiqueta: `${k.nombre}: ${pct(k.avance, 1)}, meta ${pct(k.meta)}` })}
               <div><div class="kpi-id">${k.id}${k.tipo === "real" ? ' <span style="color:var(--ink-3);font-weight:500">· real</span>' : ' <span style="color:#f7c768;font-weight:500">· ejemplo</span>'}</div><div class="n">${esc(k.nombre)}</div>${estadoChip(k.estado.tipo, k.estado.texto)}</div></div>`).join("")}
           </div>
           <div class="tags">${tagTipo(D.indicadores.tipo)}</div>
@@ -625,7 +625,8 @@
   function kpiCalculo(k) {
     const avance = k.den ? (k.num / k.den) * 100 : 0;
     let estado;
-    if (k.meta == null) estado = { tipo: "neutral", texto: "Sin meta" };
+    if (k.sinDato) estado = { tipo: "neutral", texto: "Sin dato" };
+    else if (k.meta == null) estado = { tipo: "neutral", texto: "Sin meta" };
     else if (avance >= k.meta) estado = { tipo: "ok", texto: "Óptimo" };
     else if (avance >= k.meta - 12) estado = { tipo: "warn", texto: "En proceso" };
     else estado = { tipo: "crit", texto: "Crítico" };
@@ -639,9 +640,9 @@
       ${encabezado("Indicadores", "Metas de gestión que se pueden medir con datos públicos del Estado, sin pedirle reportes a la municipalidad.")}
       <div class="grid grid-hero">
         <div class="card card-neon"><p class="plain">Se muestran <b>${ks.length} indicadores</b> que se calculan solo con información pública del MEF. El anillo muestra el avance y la <b class="p">rayita blanca</b>, la meta.</p>
-          <div class="tags">${tagTipo(D.indicadores.tipo)}<span class="tag">Metas propuestas, por verificar</span></div></div>
+          <div class="tags">${tagTipo(D.indicadores.tipo)}<span class="tag">KPI-01: meta propuesta · KPI-02 a 04: metas del MEF</span></div></div>
         <div class="card"><h2>${ico("medidor")} Resumen</h2><p class="sub">Cuántos indicadores hay en cada estado.</p>
-          <div class="tags">${estadoChip("ok", `Óptimo: ${cuenta("ok")}`)} ${estadoChip("warn", `En proceso: ${cuenta("warn")}`)} ${estadoChip("crit", `Crítico: ${cuenta("crit")}`)}</div></div>
+          <div class="tags">${estadoChip("ok", `Óptimo: ${cuenta("ok")}`)} ${estadoChip("warn", `En proceso: ${cuenta("warn")}`)} ${estadoChip("crit", `Crítico: ${cuenta("crit")}`)}${cuenta("neutral") ? ` ${estadoChip("neutral", `Sin dato: ${cuenta("neutral")}`)}` : ""}</div></div>
       </div>
       <div class="grid grid-2 section">
         ${ks.map((k, i) => `
@@ -651,20 +652,22 @@
               ${estadoChip(k.estado.tipo, k.estado.texto)}
             </div>
             <div class="kpi-body">
-              ${anillo({ pct: k.avance, tam: 132, grosor: 11, color: C[k.estado.tipo], meta: k.meta, i, dentro: `<span class="big" style="color:var(--ink);font-size:23px">${pct(k.avance, 1)}</span><span class="small">meta ${pct(k.meta)}</span>`, etiqueta: `Avance ${pct(k.avance, 1)} frente a meta ${pct(k.meta)}` })}
+              ${anillo({ pct: k.sinDato ? 0 : k.avance, tam: 132, grosor: 11, color: C[k.estado.tipo] || C.azul, meta: k.meta, i, dentro: k.sinDato ? `<span class="big" style="color:var(--ink);font-size:23px">—</span><span class="small">meta ${pct(k.meta, 1)}</span>` : `<span class="big" style="color:var(--ink);font-size:23px">${pct(k.avance, 1)}</span><span class="small">meta ${pct(k.meta, k.meta % 1 ? 1 : 0)}</span>`, etiqueta: k.sinDato ? `Sin dato; meta ${pct(k.meta, 1)}` : `Avance ${pct(k.avance, 1)} frente a meta ${pct(k.meta)}` })}
               <div>
-                <div class="kpi-meta">${k.avance >= k.meta ? "Meta alcanzada" : `Faltan <b>${nf1.format(k.meta - k.avance)} puntos</b> para la meta`}</div>
+                <div class="kpi-meta">${k.sinDato ? "El MEF no pudo calcular el porcentaje" : k.avance >= k.meta ? "Meta alcanzada" : `Faltan <b>${nf1.format(k.meta - k.avance)} puntos</b> para la meta`}${k.resultadoOficial ? ` · Resultado oficial: <b>${k.resultadoOficial === "CUMPLE" ? "cumple" : "no cumple"}</b>` : ""}</div>
                 <p class="kpi-what" style="margin-top:8px"><strong>Qué mide:</strong> ${esc(k.queMide)}</p>
               </div>
             </div>
-            <div class="tags" style="margin-top:0">${tagTipo(k.tipo || "ejemplo")}${k.periodo ? `<span class="tag">Año ${esc(k.periodo)}</span>` : ""}</div>
-            <div class="kpi-calc">${esc(k.etiquetaNum)}: ${fmt(k, k.num)} · ${esc(k.etiquetaDen)}: ${fmt(k, k.den)}<br>Cálculo: ${esc(k.calculo)} · Fuente: ${esc(k.fuente)}</div>
+            ${k.detalle ? `<div class="tags" style="margin-top:0">${k.detalle.map((x) => estadoChip(x.resultado === "CUMPLE" ? "ok" : x.resultado === "PARCIAL" ? "warn" : "crit", `${x.codigo} ${x.nombre}`)).join(" ")}</div>` : ""}
+            ${k.nota ? `<div class="info" style="margin-top:0">${esc(k.nota)}</div>` : ""}
+            <div class="tags" style="margin-top:0">${tagTipo(k.tipo || "ejemplo")}${k.periodo ? `<span class="tag">${/^\d+$/.test(k.periodo) ? "Año " : ""}${esc(k.periodo)}</span>` : ""}</div>
+            <div class="kpi-calc">${esc(k.etiquetaNum)}: ${fmt(k, k.num)} · ${esc(k.etiquetaDen)}: ${k.sinDato ? "no disponible" : fmt(k, k.den)}<br>Cálculo: ${esc(k.calculo)} · Fuente: ${k.enlace ? `<a href="${esc(k.enlace)}" target="_blank" rel="noopener">${esc(k.fuente)}</a>` : esc(k.fuente)}${k.estadoFuente ? `<br>${esc(k.estadoFuente)}` : ""}</div>
           </article>`).join("")}
       </div>
       <div class="card section">
         <h2>${ico("check")} Cómo se decide el estado</h2>
         <div class="tags">${estadoChip("ok", "Óptimo: llegó a la meta")} ${estadoChip("warn", "En proceso: a 12 puntos o menos")} ${estadoChip("crit", "Crítico: a más de 12 puntos")}</div>
-        ${tablaAlternativa([{ t: "Indicador" }, { t: "Avance", num: true }, { t: "Meta", num: true }, { t: "Estado" }], ks.map((k) => [`${k.id} · ${esc(k.nombre)}`, pct(k.avance, 1), pct(k.meta), k.estado.texto]), "Ver todos en una tabla")}
+        ${tablaAlternativa([{ t: "Indicador" }, { t: "Avance", num: true }, { t: "Meta", num: true }, { t: "Estado" }], ks.map((k) => [`${k.id} · ${esc(k.nombre)}`, k.sinDato ? "—" : pct(k.avance, 1), pct(k.meta, k.meta % 1 ? 1 : 0), k.estado.texto]), "Ver todos en una tabla")}
         ${fuente("indicadores")}
       </div>
       ${pie()}`;

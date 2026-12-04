@@ -10,7 +10,7 @@ Estado de cada fuente (ir completando y probando una por una):
   [x] presupuesto     MEF – Consulta Amigable, CSV de datos abiertos (scripts/fuente_mef.py)
   [x] proyectos       MEF – Banco de Inversiones, CSV de datos abiertos (scripts/fuente_invierte.py)
   [x] obras           MEF – Banco de Inversiones: avance físico y plazos (Infobras solo como enlace)
-  [~] indicadores     KPI-01 real (presupuesto); KPI-02/03/04 pendientes (Programa de Incentivos)
+  [x] indicadores     KPI-01 presupuesto; KPI-02/03/04 Programa de Incentivos (data/fuentes/pi_AAAA.json, anual)
 
 Uso local:  python scripts/sync.py            (todas las fuentes)
             python scripts/sync.py presupuesto (solo una)
@@ -98,9 +98,47 @@ def sync_obras():
     raise NotImplementedError("Las obras se generan junto con proyectos")
 
 
+def aplicar_pi(ind: dict) -> None:
+    """KPI-02/03/04 desde los resultados del Programa de Incentivos (data/fuentes/pi_AAAA.json).
+    El MEF los publica una vez al año (en PDF): el archivo guarda los valores de Independencia
+    copiados del anexo oficial, con su enlace. Próxima publicación (PI 2026): marzo-abril 2027."""
+    archivos = sorted((DATA / "fuentes").glob("pi_*.json"))
+    if not archivos:
+        return
+    pi = json.loads(archivos[-1].read_text(encoding="utf-8"))
+    anio = archivos[-1].stem.split("_")[1]
+    aplica = [x for x in pi["indicadores"] if x["resultado"] != "NO APLICA"]
+    cumple = [x for x in aplica if x["resultado"] == "CUMPLE"]
+    d11, d21 = pi["detalle_1_1"], pi["detalle_2_1"]
+    base = {"tipo": "real", "periodo": f"PI {anio}", "estadoFuente": pi["estado"]}
+    for k in ind["items"]:
+        if k["id"] == "KPI-02":
+            k.update(base, num=len(cumple), den=len(aplica), meta=100,
+                     nombre=f"Metas cumplidas del Programa de Incentivos {anio}",
+                     queMide="De los indicadores del Programa de Incentivos del MEF que le tocaban a la municipalidad, cuántos cumplió. Cumplirlos le da dinero extra.",
+                     etiquetaNum="Indicadores cumplidos", etiquetaDen="Indicadores que le aplican",
+                     fuente="MEF – Resultados del Programa de Incentivos", calculo="cumplidos ÷ aplicables × 100",
+                     enlace=pi["fuentes"]["resumen"],
+                     detalle=[{"codigo": x["codigo"], "nombre": x["nombre"], "resultado": x["resultado"]} for x in aplica])
+        elif k["id"] == "KPI-03":
+            k.update(base, num=d11["numerador"], den=d11["denominador"], meta=d11["metaMaxima"],
+                     nombre="Niños de 6 a 12 meses sin anemia",
+                     queMide="De los niños y niñas de 6 a 12 meses evaluados en el distrito, cuántos no tienen anemia. Es el indicador 1.1 del Programa de Incentivos (MINSA).",
+                     etiquetaNum="Niños sin anemia", etiquetaDen="Niños evaluados",
+                     fuente="MEF – PI, indicador 1.1 (MINSA)", calculo="niños sin anemia ÷ niños evaluados × 100",
+                     enlace=pi["fuentes"]["indicador_1_1"], resultadoOficial=d11["resultado"])
+        elif k["id"] == "KPI-04":
+            k.update(base, num=d21["recaudacion"], den=d21["emision"] or 0, meta=d21["metaMaxima"],
+                     nombre="Efectividad de recaudación del impuesto predial",
+                     queMide="Qué parte del impuesto predial que se debía cobrar en el año se cobró. Es el indicador 2.1 del Programa de Incentivos.",
+                     etiquetaNum="Recaudado (S/)", etiquetaDen="Por cobrar en el año (S/)",
+                     fuente="MEF – PI, indicador 2.1", calculo="recaudado ÷ emisión del año × 100",
+                     enlace=pi["fuentes"]["indicador_2_1"], resultadoOficial=d21["resultado"],
+                     sinDato=d21["valor"] is None, nota=d21.get("observacion", ""))
+
+
 def sync_indicadores():
-    """KPI-01 se recalcula con el presupuesto real. KPI-02/03/04 siguen de ejemplo
-    hasta conectar los resultados del Programa de Incentivos."""
+    """KPI-01 con el presupuesto real; KPI-02/03/04 con el Programa de Incentivos."""
     pres = leer("presupuesto")
     ind = leer("indicadores")
     if not pres or pres.get("tipo") != "real" or not ind:
@@ -112,6 +150,7 @@ def sync_indicadores():
             k["den"] = pres["anios"][ultimo]["pim"]
             k["tipo"] = "real"
             k["periodo"] = ultimo
+    aplicar_pi(ind)
     ind["tipo"] = "mixto" if any(k.get("tipo") != "real" for k in ind["items"]) else "real"
     guardar("indicadores", ind)
     return {"tipo": ind["tipo"]}
