@@ -1,0 +1,268 @@
+{
+ "tipo": "real",
+ "fuente": "MINSA – SINADEF (datos abiertos)",
+ "url": "https://drive.minsa.gob.pe/s/PigmdwnCGEdyqos/download",
+ "origen": "procesado a mano: fallecidos_sinadef.csv",
+ "nota": "Defunciones de personas con domicilio en el distrito de Independencia (Huaraz).",
+ "anios": {
+  "2018": {
+   "total": 316,
+   "sexo": {
+    "Mujer": 174,
+    "Hombre": 142
+   },
+   "edad": {
+    "Menores de 1 año": 16,
+    "1 a 4 años": 5,
+    "5 a 14 años": 1,
+    "15 a 29 años": 13,
+    "30 a 59 años": 57,
+    "60 a 79 años": 103,
+    "80 años a más": 121
+   },
+   "violentas": 7,
+   "lugar": {
+    "Domicilio": 179,
+    "Eess": 123,
+    "Via publica": 5,
+    "Otro": 5
+   },
+   "meses": [
+    32,
+    25,
+    33,
+    26,
+    23,
+    24,
+    21,
+    32,
+    20,
+    21,
+    23,
+    36
+   ]
+  },
+  "2019": {
+   "total": 368,
+   "sexo": {
+    "Mujer": 180,
+    "Hombre": 188
+   },
+   "edad": {
+    "Menores de 1 año": 9,
+    "1 a 4 años": 3,
+    "5 a 14 años": 1,
+    "15 a 29 años": 7,
+    "30 a 59 años": 65,
+    "60 a 79 años": 112,
+    "80 años a más": 171
+   },
+   "violentas": 11,
+   "lugar": {
+    "Domicilio": 226,
+    "Eess": 123,
+    "Via publica": 9,
+    "Otro": 6
+   },
+   "meses": [
+    28,
+    20,
+    29,
+    28,
+    24,
+    32,
+    32,
+    41,
+    45,
+    29,
+    28,
+    32
+   ]
+  },
+  "2020": {
+   "total": 468,
+   "sexo": {
+    "Hombre": 259,
+    "Mujer": 209
+   },
+   "edad": {
+    "Menores de 1 año": 10,
+    "1 a 4 años": 3,
+    "5 a 14 años": 6,
+    "15 a 29 años": 8,
+    "30 a 59 años": 86,
+    "60 a 79 años": 178,
+    "80 años a más": 177
+   },
+   "violentas": 3,
+   "lugar": {
+    "Domicilio": 238,
+    "Eess": 216,
+    "Via publica": 5,
+    "En transito": 4
+   },
+   "meses": [
+    32,
+    17,
+    40,
+    29,
+    28,
+    49,
+    100,
+    64,
+    32,
+    23,
+    32,
+    22
+   ]
+  },
+  "2021": {
+   "total": 514,
+   "sexo": {
+    "Hombre": 285,
+    "Mujer": 229
+   },
+   "edad": {
+    "Menores de 1 año": 12,
+    "1 a 4 años": 3,
+    "5 a 14 años": 4,
+    "15 a 29 años": 12,
+    "30 a 59 años": 107,
+    "60 a 79 años": 197,
+    "80 años a más": 179
+   },
+   "violentas": 6,
+   "lugar": {
+    "Eess": 254,
+    "Domicilio": 237,
+    "En transito": 8,
+    "Otro": 7
+   },
+   "meses": [
+    45,
+    58,
+    69,
+    82,
+    73,
+    28,
+    27,
+    27,
+    25,
+    28,
+    19,
+    33
+   ]
+  },
+  "2022": {
+   "total": 334,
+   "sexo": {
+    "Mujer": 161,
+    "Hombre": 173
+   },
+   "edad": {
+    "Menores de 1 año": 7,
+    "1 a 4 años": 3,
+    "5 a 14 años": 5,
+    "15 a 29 años": 14,
+    "30 a 59 años": 55,
+    "60 a 79 años": 114,
+    "80 años a más": 136
+   },
+   "violentas": 4,
+   "lugar": {
+    "Domicilio": 205,
+    "Eess": 110,
+    "Via publica": 7,
+    "Otro": 5
+   },
+   "meses": [
+    32,
+    35,
+    30,
+    21,
+    29,
+    20,
+    35,
+    31,
+    22,
+    28,
+    22,
+    29
+   ]
+  },
+  "2023": {
+   "total": 261,
+   "sexo": {
+    "Mujer": 137,
+    "Hombre": 124
+   },
+   "edad": {
+    "Menores de 1 año": 11,
+    "1 a 4 años": 3,
+    "5 a 14 años": 2,
+    "15 a 29 años": 12,
+    "30 a 59 años": 42,
+    "60 a 79 años": 81,
+    "80 años a más": 110
+   },
+   "violentas": 5,
+   "lugar": {
+    "Domicilio": 153,
+    "Eess": 95,
+    "Via publica": 5,
+    "En transito": 3
+   },
+   "meses": [
+    18,
+    20,
+    25,
+    18,
+    25,
+    23,
+    21,
+    25,
+    21,
+    20,
+    22,
+    23
+   ]
+  },
+  "2024": {
+   "total": 105,
+   "sexo": {
+    "Hombre": 54,
+    "Mujer": 51
+   },
+   "edad": {
+    "Menores de 1 año": 2,
+    "1 a 4 años": 0,
+    "5 a 14 años": 0,
+    "15 a 29 años": 6,
+    "30 a 59 años": 17,
+    "60 a 79 años": 27,
+    "80 años a más": 53
+   },
+   "violentas": 2,
+   "lugar": {
+    "Domicilio": 76,
+    "Eess": 24,
+    "Via publica": 4,
+    "En transito": 1
+   },
+   "meses": [
+    28,
+    26,
+    20,
+    27,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

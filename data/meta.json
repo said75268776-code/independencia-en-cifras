@@ -53,6 +53,12 @@
    "desde": 2026,
    "tipo": "real",
    "corte": "2026-09-30"
+  },
+  "defunciones": {
+   "nombre": "MINSA – SINADEF",
+   "desde": 2018,
+   "tipo": "real",
+   "corte": "2026-12-05"
   }
  }
 }
