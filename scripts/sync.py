@@ -202,6 +202,15 @@ def sync_nutricion():
     return {"nombre": "INS – SIEN-HIS", "desde": min(int(a) for a in anios), "corte": corte}
 
 
+def sync_defunciones():
+    """MINSA – SINADEF: defunciones de personas con domicilio en el distrito. Ver scripts/fuente_sinadef.py."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import fuente_sinadef
+    datos = fuente_sinadef.sincronizar()
+    guardar("defunciones", datos)
+    return {"nombre": "MINSA – SINADEF", "desde": min(int(a) for a in datos["anios"])}
+
+
 RESULTADOS_EXTRA: dict = {}
 
 FUENTES = {
@@ -212,6 +221,7 @@ FUENTES = {
     "establecimientos": sync_establecimientos,
     "vigilancia": sync_vigilancia,
     "nutricion": sync_nutricion,
+    "defunciones": sync_defunciones,
     "indicadores": sync_indicadores,  # al final: usa presupuesto
 }
 

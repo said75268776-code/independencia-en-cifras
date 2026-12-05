@@ -75,6 +75,7 @@
     // Opcional: si aún no existe, la sección de salud lo indica sin romper nada
     fetch("data/establecimientos.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((j) => { D.establecimientos = j; if (j && rutaActual().startsWith("salud")) render(); }).catch(() => { D.establecimientos = null; });
     fetch("data/nutricion.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((j) => { D.nutricion = j; if (j && D.presupuesto && rutaActual().startsWith("salud")) render(); }).catch(() => { D.nutricion = null; });
+    fetch("data/defunciones.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((j) => { D.defunciones = j; if (j && D.presupuesto && rutaActual().startsWith("salud")) render(); }).catch(() => { D.defunciones = null; });
     fetch("data/vigilancia.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((j) => { D.vigilancia = j; if (j && D.presupuesto && rutaActual().startsWith("salud")) render(); }).catch(() => { D.vigilancia = null; });
     await Promise.all(ARCHIVOS.map(async (n) => {
       try {
@@ -782,12 +783,13 @@
       mide: "Número de personas afiliadas al Seguro Integral de Salud (SIS), por grupo de edad.",
       importa: "Indica cuántos vecinos pueden atenderse gratis en los establecimientos públicos.",
       quien: "Se cuenta según el distrito que figura en la afiliación (la dirección declarada), que puede estar desactualizada.",
-      fuente: "SIS – estadísticas de asegurados", url: "https://www.gob.pe/institucion/sis/colecciones/informes-publicaciones", frecuencia: "Mensual", pasos: 1 },
-    { id: "defunciones", ic: "reloj", titulo: "Defunciones", corto: "Fallecimientos registrados por año y edad.",
-      mide: "Número de fallecimientos registrados con certificado de defunción, por año, sexo y grupo de edad.",
-      importa: "Ayuda a ver de qué y a qué edad fallece la población, y a detectar aumentos inusuales.",
-      quien: "Puede contarse por lugar de fallecimiento (muchas veces un hospital de Huaraz) o por residencia. Los últimos meses se completan con retraso.",
-      fuente: "MINSA – SINADEF (REUNIS)", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Diaria (se tomaría semanal)", pasos: 1 },
+      nota: "El SIS publicó el Excel de asegurados por distrito hasta diciembre de 2022. Desde entonces solo publica boletines y un tablero (Compendio Estadístico 2021-2025), sin archivo por distrito. Lo conectaremos si vuelve a publicarlo.",
+      fuente: "SIS – Boletín y Compendio Estadístico (tablero)", url: "https://www.gob.pe/institucion/sis/informes-publicaciones", frecuencia: "Sin publicación por distrito desde 2022", pasos: 1 },
+    { id: "defunciones", ic: "reloj", titulo: "Defunciones", corto: "Fallecimientos de vecinos del distrito por año y edad.",
+      mide: "Número de fallecimientos de personas que vivían en el distrito, registrados con certificado de defunción, por año, sexo y grupo de edad.",
+      importa: "Ayuda a ver a qué edad fallece la población, cuántas muertes son por causas externas (accidentes, violencia) y a detectar aumentos inusuales.",
+      quien: "Se cuenta por el domicilio de la persona fallecida, aunque haya muerto en un hospital de Huaraz u otro lugar. Solo incluye defunciones con certificado en el SINADEF; los últimos meses se completan con retraso.",
+      fuente: "MINSA – SINADEF (datos abiertos)", url: "https://www.datosabiertos.gob.pe/dataset/informaci%C3%B3n-de-fallecidos-del-sistema-inform%C3%A1tico-nacional-de-defunciones-sinadef-ministerio", frecuencia: "Mensual (se toma semanal)", pasos: 2 },
     { id: "atenciones", ic: "barras", titulo: "Atenciones y enfermedades frecuentes", corto: "Principales motivos de consulta.",
       mide: "Las enfermedades y motivos de consulta más frecuentes en los establecimientos del distrito (morbilidad en consulta externa).",
       importa: "Muestra qué problemas de salud llevan más a la gente al centro de salud.",
@@ -804,7 +806,7 @@
     }).filter(Boolean);
     return filas.length ? filas : null;
   };
-  const DATOS_TEMA = { gasto: salPres, vigilancia: () => (D.vigilancia?.anios ? D.vigilancia : null), nutricion: () => (D.nutricion?.anios ? D.nutricion : null) };
+  const DATOS_TEMA = { gasto: salPres, vigilancia: () => (D.vigilancia?.anios ? D.vigilancia : null), nutricion: () => (D.nutricion?.anios ? D.nutricion : null), defunciones: () => (D.defunciones?.anios ? D.defunciones : null) };
   const conDatos = (t) => !!(DATOS_TEMA[t.id] && DATOS_TEMA[t.id]());
   const pasosDe = (t) => (conDatos(t) && !t.manual ? Math.max(t.pasos, 3) : t.pasos);
   const estadoTema = (t) => (conDatos(t) ? (pasosDe(t) >= 4 ? "Con datos" : "Con datos · en validación") : "En verificación");
@@ -1144,7 +1146,37 @@
       </div>
       ${pie()}`;
   }
-  const VISTAS_TEMA = { gasto: vGastoSalud, vigilancia: vVigilancia, nutricion: vNutricion };
+  const stDef = { anio: null };
+  function vDefunciones(t) {
+    const F = D.defunciones, anios = Object.keys(F.anios).map(Number).sort((x, y) => x - y), ultA = anios[anios.length - 1];
+    const sel = anios.includes(Number(stDef.anio)) ? Number(stDef.anio) : ultA, d = F.anios[sel];
+    const may = (d.edad["60 a 79 años"] || 0) + (d.edad["80 años a más"] || 0), parcial = sel === new Date().getFullYear();
+    const ultMes = d.meses.reduce((m, v, i) => (v > 0 ? i : m), 0);
+    return `
+      ${encabezado(t.titulo, "Fallecimientos de personas que vivían en el distrito de Independencia, registrados en el SINADEF.")}
+      <div class="filters"><label class="field">Año<select data-f="anio">${anios.slice().reverse().map((x) => `<option value="${x}" ${x === sel ? "selected" : ""}>${x}</option>`).join("")}</select></label></div>
+      ${parcial ? `<p class="sub" style="margin:-4px 0 14px">${ico("reloj")} ${sel} aún está en curso: hay registros hasta <b>${MESES_LARGOS[ultMes]}</b> y los últimos meses suelen completarse con retraso.</p>` : ""}
+      <div class="grid grid-4">
+        ${cifra({ label: `Defunciones en ${sel}`, valor: num(d.total), nota: parcial ? "año en curso" : "año completo", icono: "reloj", p: 100, color: "#38bdf8", i: 0 })}
+        ${cifra({ label: "De 60 años a más", valor: pct(d.total ? (may / d.total) * 100 : 0, 0), nota: `${num(may)} personas`, icono: "personas", p: d.total ? (may / d.total) * 100 : 0, color: C.morado, i: 1 })}
+        ${cifra({ label: "Menores de 5 años", valor: num((d.edad["Menores de 1 año"] || 0) + (d.edad["1 a 4 años"] || 0)), nota: `${num(d.edad["Menores de 1 año"] || 0)} menores de 1 año`, icono: "corazon", p: 100, color: C.ambar, i: 2 })}
+        ${cifra({ label: "Por causas externas", valor: num(d.violentas), nota: "accidentes, violencia u otras", icono: "alerta", p: 100, color: C.azul, i: 3 })}
+      </div>
+      <div class="grid grid-2 section">
+        <div class="card"><h2>${ico("personas")} Por grupo de edad · ${sel}</h2>
+          ${progresos(Object.entries(d.edad).map(([n, v]) => ({ nombre: n, valor: v, etiqueta: num(v) })))}</div>
+        <div class="card"><h2>${ico("personas")} Por sexo · ${sel}</h2>
+          ${dona(Object.entries(d.sexo).map(([n, v], i) => ({ nombre: n, valor: v, color: ["#38bdf8", C.morado, C.ambar][i] })), { centro: num(d.total), sub: "defunciones" })}</div>
+      </div>
+      <div class="card section"><h2>${ico("barras")} Defunciones por año</h2>
+        ${grafico({ datos: anios.map((x) => ({ etiqueta: String(x) + (x === new Date().getFullYear() ? "*" : ""), etiquetaLarga: String(x), valor: F.anios[x].total })), formato: num, formatoEje: num, colEtiqueta: "Año", colValor: "Defunciones", aria: "Defunciones por año", ejeAncho: 40, alto: 200 })}
+        <p class="sub">* Año en curso, incompleto.</p>
+      </div>
+      ${bloqueQuien(t)}
+      ${bloqueVerificacion(t)}
+      ${pie()}`;
+  }
+  const VISTAS_TEMA = { gasto: vGastoSalud, vigilancia: vVigilancia, nutricion: vNutricion, defunciones: vDefunciones };
 
   const LEER = [
     ["personas", "Atendidos no es lo mismo que vecinos", "Muchos datos de salud se cuentan en el establecimiento: vienen de quienes se atendieron ahí, que pueden ser de Huaraz u otros distritos. Y no incluyen a los vecinos que se atienden en EsSalud, en clínicas o que no van al centro de salud."],
@@ -1251,7 +1283,7 @@
     contrataciones: [vContrataciones, stCont], indicadores: [vIndicadores, null], verificalo: [vVerificalo, null], glosario: [vGlosario, stGlos],
   };
   const TITULOS = { inicio: "Inicio", gestion: "Gestión municipal", salud: "Independencia Salud", "salud-anemia": "Anemia infantil", "salud-establecimientos": "Establecimientos de salud", "salud-glosario": "Glosario de salud", "salud-fuentes": "Fuentes de salud", "salud-temas": "Temas de salud", "salud-leer": "Cómo leer los datos", presupuesto: "Presupuesto", proyectos: "Proyectos", obras: "Obras", contrataciones: "Contrataciones", indicadores: "Indicadores", verificalo: "Verifícalo", glosario: "Glosario" };
-  const ST_TEMA = { gasto: stGastoS, vigilancia: stVig, nutricion: stNut };
+  const ST_TEMA = { gasto: stGastoS, vigilancia: stVig, nutricion: stNut, defunciones: stDef };
   TEMAS_SALUD.forEach((t) => { RUTAS[`salud-tema-${t.id}`] = [() => vTema(t.id), ST_TEMA[t.id] || null]; TITULOS[`salud-tema-${t.id}`] = t.titulo; });
   const rutaActual = () => (location.hash.slice(1) in RUTAS ? location.hash.slice(1) : "inicio");
 
