@@ -778,7 +778,8 @@
       mide: "Nacimientos registrados con el Certificado de Nacido Vivo (CNV) y niños menores de 6 años inscritos en el Padrón Nominal del distrito.",
       importa: "El Padrón Nominal es la lista que usa la municipalidad para programar visitas, vacunas y controles; si un niño no está, puede quedarse sin atención.",
       quien: "Muchos bebés de Independencia nacen en hospitales de Huaraz: hay que fijarse si el dato va por lugar de nacimiento o por domicilio de la madre. El Padrón depende de que las familias actualicen su dirección.",
-      fuente: "MINSA – CNV en línea y Padrón Nominal (REUNIS)", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Mensual", pasos: 1 },
+      nota: "El MINSA solo muestra los nacimientos (CNV) y el Padrón Nominal en tableros y consultas en pantalla, sin archivo descargable por distrito.",
+      fuente: "MINSA – Tablero CNV en línea y Padrón Nominal (REUNIS)", url: "https://www.minsa.gob.pe/reunis/?op=1&niv=1", frecuencia: "Mensual", pasos: 1 },
     { id: "sis", ic: "personas", titulo: "Asegurados al SIS", corto: "Personas del distrito con Seguro Integral de Salud.",
       mide: "Número de personas afiliadas al Seguro Integral de Salud (SIS), por grupo de edad.",
       importa: "Indica cuántos vecinos pueden atenderse gratis en los establecimientos públicos.",
@@ -794,7 +795,8 @@
       mide: "Las enfermedades y motivos de consulta más frecuentes en los establecimientos del distrito (morbilidad en consulta externa).",
       importa: "Muestra qué problemas de salud llevan más a la gente al centro de salud.",
       quien: "Son atenciones, no personas: una misma persona puede contarse varias veces. Incluye pacientes que vienen de otros distritos.",
-      fuente: "MINSA – REUNIS, morbilidad en consulta externa", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Anual", pasos: 1 },
+      nota: "La morbilidad por establecimiento del distrito solo aparece en tableros del REUNIS; no hay un archivo público por distrito para descargar.",
+      fuente: "MINSA – REUNIS, prestaciones (tableros)", url: "https://www.minsa.gob.pe/reunis/", frecuencia: "Anual", pasos: 1 },
   ];
   const temaPorId = (id) => TEMAS_SALUD.find((t) => t.id === id);
   // Datos ya conectados por tema (null si aún no llegan)
@@ -1242,15 +1244,17 @@
     const F = [
       { ic: "corazon", nombre: "Resultados del Programa de Incentivos – indicador 1.1 (MEF/MINSA)", url: an?.enlace || "https://www.mef.gob.pe/", que: "Niños de 6 a 12 meses sin anemia, por municipalidad. Se publica una vez al año.", estado: "Conectado · anual" },
       { ic: "casa", nombre: "MINSA – IPRESS (datos de SUSALUD)", url: "https://www.datosabiertos.gob.pe/dataset/minsa-ipress", que: "Registro de establecimientos de salud con su categoría, institución, dirección y coordenadas.", estado: "Conectado · se revisa cada semana" },
-      { ic: "personas", nombre: "SIS – Estadísticas de asegurados", url: "https://www.gob.pe/institucion/sis/colecciones/informes-publicaciones", que: "Asegurados por mes, edad y distrito.", estado: "En verificación" },
-      { ic: "check", nombre: "MINSA – REUNIS", url: "https://www.minsa.gob.pe/reunis/", que: "Tableros de nutrición (SIEN-HIS), vacunación, nacimientos, defunciones (SINADEF) y morbilidad.", estado: "En verificación" },
-      { ic: "alerta", nombre: "MINSA – CDC, vigilancia de IRA (datos abiertos)", url: "https://www.datosabiertos.gob.pe/dataset/vigilancia-epidemiologica-de-infecciones-respiratorias-agudas-ira", que: "Casos notificados de infecciones respiratorias por semana, edad y distrito.", estado: "En verificación" },
-      { ic: "billetera", nombre: "MEF – Consulta Amigable (función Salud)", url: "https://apps5.mineco.gob.pe/transparencia/Navegador/default.aspx", que: "Presupuesto y gasto de la municipalidad en la función Salud.", estado: "En verificación" },
+      { ic: "billetera", nombre: "MEF – Consulta Amigable (función Salud)", url: "https://apps5.mineco.gob.pe/transparencia/Navegador/default.aspx", que: "Presupuesto y gasto de la municipalidad en la función Salud.", estado: "Validado" },
+      { ic: "alerta", nombre: "MINSA – CDC, vigilancia de IRA (datos abiertos)", url: "https://www.datosabiertos.gob.pe/dataset/vigilancia-epidemiologica-de-infecciones-respiratorias-agudas-ira", que: "Casos notificados de infecciones respiratorias por semana y distrito (archivo hasta 2025).", estado: "Conectado" },
+      { ic: "corazon", nombre: "INS – SIEN-HIS, Excel «Indicadores Niños»", url: "https://www.gob.pe/institucion/ins/informes-publicaciones", que: "Desnutrición, sobrepeso y anemia de niños atendidos, por distrito del establecimiento. Se carga a mano cada mes.", estado: "Conectado" },
+      { ic: "reloj", nombre: "MINSA – SINADEF (datos abiertos)", url: "https://www.datosabiertos.gob.pe/dataset/informaci%C3%B3n-de-fallecidos-del-sistema-inform%C3%A1tico-nacional-de-defunciones-sinadef-ministerio", que: "Defunciones por domicilio (archivo hasta mayo de 2024). Se carga a mano: el servidor del MINSA no permite la descarga desde GitHub.", estado: "Conectado" },
+      { ic: "check", nombre: "MINSA – REUNIS (tableros)", url: "https://www.minsa.gob.pe/reunis/", que: "Vacunación (esquema regular), nacimientos (CNV), Padrón Nominal y morbilidad: solo tableros para ver en pantalla, sin archivo por distrito.", estado: "Solo tablero" },
+      { ic: "personas", nombre: "SIS – Estadísticas de asegurados", url: "https://www.gob.pe/institucion/sis/colecciones/informes-publicaciones", que: "Asegurados por distrito: publicado solo hasta diciembre de 2022.", estado: "Desactualizado" },
     ];
     return `
       ${encabezado("Fuentes de salud", "De dónde sale cada dato de esta sección. Todo es información pública del Estado peruano.")}
       <div class="grid grid-2">
-        ${F.map((e) => `<div class="card link-card card-salud"><h2>${ico(e.ic)} ${esc(e.nombre)}</h2><p class="what">${esc(e.que)}</p><div class="tags" style="margin-top:0"><span class="tag ${e.estado.startsWith("Conectado") ? "tag-real" : ""}">${esc(e.estado)}</span></div><a class="btn btn-c" href="${esc(e.url)}" target="_blank" rel="noopener">Abrir fuente oficial ${ico("enlace")}</a></div>`).join("")}
+        ${F.map((e) => `<div class="card link-card card-salud"><h2>${ico(e.ic)} ${esc(e.nombre)}</h2><p class="what">${esc(e.que)}</p><div class="tags" style="margin-top:0"><span class="tag ${/^(Conectado|Validado)/.test(e.estado) ? "tag-real" : ""}">${esc(e.estado)}</span></div><a class="btn btn-c" href="${esc(e.url)}" target="_blank" rel="noopener">Abrir fuente oficial ${ico("enlace")}</a></div>`).join("")}
       </div>
       ${pie()}`;
   }
