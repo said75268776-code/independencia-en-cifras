@@ -1149,15 +1149,17 @@
   const stDef = { anio: null };
   function vDefunciones(t) {
     const F = D.defunciones, anios = Object.keys(F.anios).map(Number).sort((x, y) => x - y), ultA = anios[anios.length - 1];
-    const sel = anios.includes(Number(stDef.anio)) ? Number(stDef.anio) : ultA, d = F.anios[sel];
-    const may = (d.edad["60 a 79 años"] || 0) + (d.edad["80 años a más"] || 0), parcial = sel === new Date().getFullYear();
-    const ultMes = d.meses.reduce((m, v, i) => (v > 0 ? i : m), 0);
+    const ultMesDe = (x) => F.anios[x].meses.reduce((m, v, i) => (v > 0 ? i : m), 0);
+    const finA = ultMesDe(ultA), incompleto = (x) => x === ultA && finA < 11;
+    const porDefecto = incompleto(ultA) && anios.length > 1 ? anios[anios.length - 2] : ultA;
+    const sel = anios.includes(Number(stDef.anio)) ? Number(stDef.anio) : porDefecto, d = F.anios[sel];
+    const may = (d.edad["60 a 79 años"] || 0) + (d.edad["80 años a más"] || 0), parcial = incompleto(sel);
     return `
       ${encabezado(t.titulo, "Fallecimientos de personas que vivían en el distrito de Independencia, registrados en el SINADEF.")}
       <div class="filters"><label class="field">Año<select data-f="anio">${anios.slice().reverse().map((x) => `<option value="${x}" ${x === sel ? "selected" : ""}>${x}</option>`).join("")}</select></label></div>
-      ${parcial ? `<p class="sub" style="margin:-4px 0 14px">${ico("reloj")} ${sel} aún está en curso: hay registros hasta <b>${MESES_LARGOS[ultMes]}</b> y los últimos meses suelen completarse con retraso.</p>` : ""}
+      <p class="sub" style="margin:-4px 0 14px">${ico("reloj")} El último archivo publicado por el MINSA llega hasta <b>${MESES_LARGOS[finA]} de ${ultA}</b>.${parcial ? ` Por eso ${sel} está incompleto.` : ""} Cuando publique datos más recientes, se actualizará aquí.</p>
       <div class="grid grid-4">
-        ${cifra({ label: `Defunciones en ${sel}`, valor: num(d.total), nota: parcial ? "año en curso" : "año completo", icono: "reloj", p: 100, color: "#38bdf8", i: 0 })}
+        ${cifra({ label: `Defunciones en ${sel}`, valor: num(d.total), nota: parcial ? `solo hasta ${MESES_LARGOS[finA]}` : "año completo", icono: "reloj", p: 100, color: "#38bdf8", i: 0 })}
         ${cifra({ label: "De 60 años a más", valor: pct(d.total ? (may / d.total) * 100 : 0, 0), nota: `${num(may)} personas`, icono: "personas", p: d.total ? (may / d.total) * 100 : 0, color: C.morado, i: 1 })}
         ${cifra({ label: "Menores de 5 años", valor: num((d.edad["Menores de 1 año"] || 0) + (d.edad["1 a 4 años"] || 0)), nota: `${num(d.edad["Menores de 1 año"] || 0)} menores de 1 año`, icono: "corazon", p: 100, color: C.ambar, i: 2 })}
         ${cifra({ label: "Por causas externas", valor: num(d.violentas), nota: "accidentes, violencia u otras", icono: "alerta", p: 100, color: C.azul, i: 3 })}
@@ -1169,8 +1171,8 @@
           ${dona(Object.entries(d.sexo).map(([n, v], i) => ({ nombre: n, valor: v, color: ["#38bdf8", C.morado, C.ambar][i] })), { centro: num(d.total), sub: "defunciones" })}</div>
       </div>
       <div class="card section"><h2>${ico("barras")} Defunciones por año</h2>
-        ${grafico({ datos: anios.map((x) => ({ etiqueta: String(x) + (x === new Date().getFullYear() ? "*" : ""), etiquetaLarga: String(x), valor: F.anios[x].total })), formato: num, formatoEje: num, colEtiqueta: "Año", colValor: "Defunciones", aria: "Defunciones por año", ejeAncho: 40, alto: 200 })}
-        <p class="sub">* Año en curso, incompleto.</p>
+        ${grafico({ datos: anios.map((x) => ({ etiqueta: String(x) + (incompleto(x) ? "*" : ""), etiquetaLarga: String(x), valor: F.anios[x].total })), formato: num, formatoEje: num, colEtiqueta: "Año", colValor: "Defunciones", aria: "Defunciones por año", ejeAncho: 40, alto: 200 })}
+        ${finA < 11 ? `<p class="sub">* ${ultA}: solo hasta ${MESES_LARGOS[finA]}.</p>` : ""}
       </div>
       ${bloqueQuien(t)}
       ${bloqueVerificacion(t)}

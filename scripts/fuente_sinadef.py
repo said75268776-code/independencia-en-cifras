@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import csv
 import io
+import json
 import os
 import re
 import sys
@@ -27,6 +28,7 @@ from fuente_mef import _norm  # noqa: E402
 
 URL = "https://drive.minsa.gob.pe/s/PigmdwnCGEdyqos/download"
 UA = {"User-Agent": "Independencia-en-cifras/1.0 (demo academica UNASAM)"}
+CACHE = Path(__file__).resolve().parent.parent / "data" / "fuentes" / "sinadef.json"
 DESDE = 2018
 GRUPOS = [("Menores de 1 año", 0, 0), ("1 a 4 años", 1, 4), ("5 a 14 años", 5, 14), ("15 a 29 años", 15, 29),
           ("30 a 59 años", 30, 59), ("60 a 79 años", 60, 79), ("80 años a más", 80, 200)]
@@ -129,47 +131,70 @@ def leer_lineas(lineas, log=print) -> dict:
     return anios
 
 
+def leer_archivo(ruta, log=print) -> dict:
+    """Lee el archivo del SINADEF (CSV o ZIP con CSV) ya descargado."""
+    es_zip = zipfile.is_zipfile(ruta)
+    nombres = []
+    if es_zip:
+        z = zipfile.ZipFile(ruta)
+        log(f"  ZIP con: {z.namelist()[:10]}")
+        nombres = [n for n in z.namelist() if n.lower().endswith((".csv", ".txt"))]
+        if not nombres:
+            raise RuntimeError("El ZIP no trae CSV")
+    abrir = (lambda: zipfile.ZipFile(ruta).open(nombres[0])) if es_zip else (lambda: open(ruta, "rb"))
+    with abrir() as crudo:
+        muestra = crudo.read(200000)
+    try:
+        muestra.decode("utf-8")
+        cod = "utf-8"
+    except UnicodeDecodeError:
+        cod = "latin-1"
+    with abrir() as crudo:
+        return leer_lineas(io.TextIOWrapper(crudo, encoding=cod, errors="replace", newline=""), log)
+
+
+def _paquete(anios, origen):
+    return {"tipo": "real", "fuente": "MINSA – SINADEF (datos abiertos)", "url": URL, "origen": origen,
+            "nota": "Defunciones de personas con domicilio en el distrito de Independencia (Huaraz).", "anios": anios}
+
+
 def sincronizar(log=print) -> dict:
+    """Intenta la descarga directa; si el MINSA la rechaza, usa data/fuentes/sinadef.json (procesado a mano)."""
     import requests
     log(f"  descargando {URL}")
     tmp = tempfile.NamedTemporaryFile(delete=False, suffix=".bin")
+    tmp.close()
     try:
         with requests.get(URL, headers=UA, stream=True, timeout=(30, 1800)) as r:
-            r.raise_for_status()
-            log(f"  tipo: {r.headers.get('Content-Type')} · {r.headers.get('Content-Disposition')}")
-            for trozo in r.iter_content(1 << 20):
-                tmp.write(trozo)
-        tmp.close()
-        log(f"  {os.path.getsize(tmp.name) / 1e6:.0f} MB descargados")
-        if zipfile.is_zipfile(tmp.name):
-            z = zipfile.ZipFile(tmp.name)
-            nombres = [n for n in z.namelist() if n.lower().endswith((".csv", ".txt"))]
-            log(f"  ZIP con: {z.namelist()[:10]}")
-            if not nombres:
-                raise RuntimeError("El ZIP no trae CSV")
-            crudo = z.open(nombres[0])
-        else:
-            crudo = open(tmp.name, "rb")
-        muestra = crudo.read(200000)
-        try:
-            muestra.decode("utf-8")
-            cod = "utf-8"
-        except UnicodeDecodeError:
-            cod = "latin-1"
-        crudo.close()
-        crudo = zipfile.ZipFile(tmp.name).open(nombres[0]) if zipfile.is_zipfile(tmp.name) else open(tmp.name, "rb")
-        anios = leer_lineas(io.TextIOWrapper(crudo, encoding=cod, errors="replace", newline=""), log)
+            log(f"  respuesta: HTTP {r.status_code} · {r.headers.get('Content-Type')}")
+            if r.status_code == 200:
+                with open(tmp.name, "wb") as f:
+                    for trozo in r.iter_content(1 << 20):
+                        f.write(trozo)
+                log(f"  {os.path.getsize(tmp.name) / 1e6:.0f} MB descargados")
+                anios = leer_archivo(tmp.name, log)
+                if anios:
+                    datos = _paquete(anios, "descarga automática")
+                    CACHE.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
+                    return datos
     finally:
         try:
             os.unlink(tmp.name)
         except OSError:
             pass
-    if not anios:
-        raise RuntimeError("No se encontraron defunciones de Independencia (Huaraz)")
-    return {"tipo": "real", "fuente": "MINSA – SINADEF (datos abiertos)", "url": URL,
-            "nota": "Defunciones de personas con domicilio en el distrito de Independencia (Huaraz).", "anios": anios}
+    if CACHE.exists():
+        log("  No se pudo descargar desde GitHub; se usa data/fuentes/sinadef.json (procesado a mano)")
+        return json.loads(CACHE.read_text(encoding="utf-8"))
+    raise RuntimeError("El MINSA no permitió la descarga y aún no existe data/fuentes/sinadef.json. "
+                       "Descarga el archivo en tu PC y corre: python scripts/fuente_sinadef.py ruta/al/archivo")
 
 
 if __name__ == "__main__":
-    import json
-    print(json.dumps(sincronizar(), ensure_ascii=False)[:3000])
+    # Uso manual: python scripts/fuente_sinadef.py ruta/al/archivo(.csv o .zip)
+    if len(sys.argv) > 1:
+        datos = _paquete(leer_archivo(sys.argv[1]), f"procesado a mano: {Path(sys.argv[1]).name}")
+        CACHE.parent.mkdir(parents=True, exist_ok=True)
+        CACHE.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"guardado {CACHE}")
+    else:
+        print(json.dumps(sincronizar(), ensure_ascii=False)[:3000])
