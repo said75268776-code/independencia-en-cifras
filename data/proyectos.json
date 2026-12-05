@@ -113,10 +113,10 @@
    "anio": 2026,
    "fase": "Ejecución",
    "costo": 2515060.54,
-   "devengadoAcum": 125214.76,
-   "avanceFinanciero": 5.0,
+   "devengadoAcum": 243674.0,
+   "avanceFinanciero": 9.7,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 125214.76,
+   "devengadoAnio": 243674.0,
    "beneficiarios": 332
   },
   {
@@ -139,10 +139,10 @@
    "anio": 2026,
    "fase": "Ejecución",
    "costo": 2484645.26,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
+   "devengadoAcum": 36000.0,
+   "avanceFinanciero": 1.4,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 36000.0,
    "beneficiarios": 1125
   },
   {
@@ -542,10 +542,10 @@
    "anio": 2026,
    "fase": "Ejecución",
    "costo": 547849.26,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
+   "devengadoAcum": 26000.0,
+   "avanceFinanciero": 4.7,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 26000.0,
    "beneficiarios": 0
   },
   {
@@ -1023,10 +1023,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 1210342.47,
-   "devengadoAcum": 300063.3,
-   "avanceFinanciero": 24.8,
+   "devengadoAcum": 304063.3,
+   "avanceFinanciero": 25.1,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 300063.3,
+   "devengadoAnio": 304063.3,
    "beneficiarios": 1030
   },
   {
@@ -1231,10 +1231,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 339800.61,
-   "devengadoAcum": 141191.63,
-   "avanceFinanciero": 41.6,
+   "devengadoAcum": 294586.92,
+   "avanceFinanciero": 86.7,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 141191.63,
+   "devengadoAnio": 294586.92,
    "beneficiarios": 0
   },
   {
@@ -1270,10 +1270,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 15113632.57,
-   "devengadoAcum": 13758086.5,
-   "avanceFinanciero": 91.0,
+   "devengadoAcum": 13762086.5,
+   "avanceFinanciero": 91.1,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 8863157.22,
+   "devengadoAnio": 8867157.22,
    "beneficiarios": 442
   },
   {
@@ -1309,10 +1309,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 10510790.42,
-   "devengadoAcum": 5050683.1,
-   "avanceFinanciero": 48.1,
+   "devengadoAcum": 5071683.1,
+   "avanceFinanciero": 48.3,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 5042683.1,
+   "devengadoAnio": 5063683.1,
    "beneficiarios": 0
   },
   {
@@ -1725,10 +1725,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 2218849.46,
-   "devengadoAcum": 1124993.09,
-   "avanceFinanciero": 50.7,
+   "devengadoAcum": 1139945.09,
+   "avanceFinanciero": 51.4,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1124993.09,
+   "devengadoAnio": 1139945.09,
    "beneficiarios": 617
   },
   {
@@ -1751,10 +1751,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 2136361.59,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
+   "devengadoAcum": 39000.0,
+   "avanceFinanciero": 1.8,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 39000.0,
    "beneficiarios": 703
   },
   {
@@ -1894,10 +1894,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 1521975.65,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
+   "devengadoAcum": 27500.0,
+   "avanceFinanciero": 1.8,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 27500.0,
    "beneficiarios": 435
   },
   {
@@ -2037,10 +2037,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 1145426.6,
-   "devengadoAcum": 670573.68,
-   "avanceFinanciero": 58.5,
+   "devengadoAcum": 920519.34,
+   "avanceFinanciero": 80.4,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 670573.68,
+   "devengadoAnio": 920519.34,
    "beneficiarios": 154
   },
   {
@@ -2167,10 +2167,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 862564.8,
-   "devengadoAcum": 667552.71,
-   "avanceFinanciero": 77.4,
+   "devengadoAcum": 761659.6,
+   "avanceFinanciero": 88.3,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 174702.78,
+   "devengadoAnio": 268809.67,
    "beneficiarios": 0
   },
   {
@@ -2232,10 +2232,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 564093.0,
-   "devengadoAcum": 364750.91,
-   "avanceFinanciero": 64.7,
+   "devengadoAcum": 370750.91,
+   "avanceFinanciero": 65.7,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 364750.91,
+   "devengadoAnio": 370750.91,
    "beneficiarios": 0
   },
   {
@@ -2271,10 +2271,10 @@
    "anio": 2024,
    "fase": "Funcionamiento",
    "costo": 514341.08,
-   "devengadoAcum": 470520.17,
-   "avanceFinanciero": 91.5,
+   "devengadoAcum": 474060.85,
+   "avanceFinanciero": 92.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 429920.17,
+   "devengadoAnio": 433460.85,
    "beneficiarios": 245
   },
   {
@@ -2427,10 +2427,10 @@
    "anio": 2023,
    "fase": "Ejecución",
    "costo": 2002841.64,
-   "devengadoAcum": 511864.84,
-   "avanceFinanciero": 25.6,
+   "devengadoAcum": 544349.46,
+   "avanceFinanciero": 27.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 511864.84,
+   "devengadoAnio": 544349.46,
    "beneficiarios": 524
   },
   {
@@ -2464,7 +2464,7 @@
    "nombre": "CREACION DEL SERVICIO DE PRÁCTICA DEPORTIVA Y/O RECREATIVA EN EL CAMPO DEPORTIVO DEL SECTOR SANTIAGO ANTUNEZ DE MAYOLO DEL C.P DE PACCHA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
    "funcion": "Cultura y deporte",
    "anio": 2023,
-   "fase": "Ejecución",
+   "fase": "Funcionamiento",
    "costo": 1811345.16,
    "devengadoAcum": 1703961.33,
    "avanceFinanciero": 94.1,
@@ -3025,10 +3025,10 @@
    "anio": 2021,
    "fase": "Ejecución",
    "costo": 5794795.99,
-   "devengadoAcum": 2745232.04,
-   "avanceFinanciero": 47.4,
+   "devengadoAcum": 3412642.43,
+   "avanceFinanciero": 58.9,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 928420.32,
+   "devengadoAnio": 1595830.71,
    "beneficiarios": 596
   },
   {
@@ -3805,10 +3805,10 @@
    "anio": 2016,
    "fase": "Ejecución",
    "costo": 43357826.78,
-   "devengadoAcum": 30460976.05,
+   "devengadoAcum": 30493656.0,
    "avanceFinanciero": 70.3,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 11795127.7,
+   "devengadoAnio": 11827807.65,
    "beneficiarios": 3475
   },
   {
@@ -3816,12 +3816,12 @@
    "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL EN EL PASAJE NIÑO JESUS, JR LLANGANUCO, JIRON PUSACCOCHA EN EL BARRIO DE CHUA Y PICUP, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
    "funcion": "Transporte",
    "anio": 2016,
-   "fase": "Ejecución",
+   "fase": "Funcionamiento",
    "costo": 8427958.04,
-   "devengadoAcum": 1520976.72,
-   "avanceFinanciero": 18.0,
+   "devengadoAcum": 1557008.24,
+   "avanceFinanciero": 18.5,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 1485976.72,
+   "devengadoAnio": 1522008.24,
    "beneficiarios": 1708
   },
   {
@@ -3844,10 +3844,10 @@
    "anio": 2016,
    "fase": "Ejecución",
    "costo": 5585500.91,
-   "devengadoAcum": 2711546.5,
-   "avanceFinanciero": 48.5,
+   "devengadoAcum": 2729546.5,
+   "avanceFinanciero": 48.9,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 255155.9,
+   "devengadoAnio": 273155.9,
    "beneficiarios": 430
   },
   {

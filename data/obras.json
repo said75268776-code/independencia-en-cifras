@@ -7,12 +7,36 @@
    "cui": "2321543",
    "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL EN EL PASAJE NIÑO JESUS, JR LLANGANUCO, JIRON PUSACCOCHA EN EL BARRIO DE CHUA Y PICUP, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
    "anio": 2026,
-   "estado": "En ejecución",
+   "estado": "Culminada",
    "modalidad": "Administración indirecta - por contrata",
    "monto": 8427958.04,
-   "avanceFisico": 60.4,
-   "inicio": "2026-04-04",
-   "fin": "2031-09-25"
+   "avanceFisico": 100.0,
+   "inicio": "2026-08-17",
+   "fin": "2026-10-31"
+  },
+  {
+   "codigo": "2695382",
+   "cui": "2695382",
+   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VÍAS LOCALES DE CENTRO POBLADO SANTA CASA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "anio": 2026,
+   "estado": "En ejecución",
+   "modalidad": "Administración indirecta - por contrata",
+   "monto": 8296705.69,
+   "avanceFisico": 35.7,
+   "inicio": "2026-10-13",
+   "fin": "2027-03-13"
+  },
+  {
+   "codigo": "2663852",
+   "cui": "2663852",
+   "nombre": "MEJORAMIENTO DEL SERVICIO DE EDUCACION PRIMARIA EN I.E. 86889 DE CENTRO POBLADO LLUPA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "anio": 2026,
+   "estado": "En ejecución",
+   "modalidad": "Administración indirecta - por contrata",
+   "monto": 4639610.64,
+   "avanceFisico": 45.1,
+   "inicio": "2026-10-12",
+   "fin": "2026-12-25"
   },
   {
    "codigo": "2666447",
@@ -51,14 +75,38 @@
    "fin": "2026-11-24"
   },
   {
+   "codigo": "2662236",
+   "cui": "2662236",
+   "nombre": "CREACION DEL SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN LA PLAZUELA DE CENTRO POBLADO UNCHUS DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "anio": 2026,
+   "estado": "En ejecución",
+   "modalidad": "Administración indirecta - por contrata",
+   "monto": 2218849.46,
+   "avanceFisico": 31.9,
+   "inicio": "2026-08-24",
+   "fin": "2026-12-31"
+  },
+  {
+   "codigo": "2624576",
+   "cui": "2624576",
+   "nombre": "AMPLIACION DEL SERVICIO DE MOVILIDAD URBANA EN LOS PJES. LA RECOLETA, FONTANA, BUENAVENTURA, MARIANO RAMÍREZ, CESAR CANEVARO, PITÁGORAS, DEMOCRITO Y EUCLIDES EN EL BARRIO DE ANTAOCO DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "anio": 2026,
+   "estado": "En ejecución",
+   "modalidad": "Administración indirecta - por contrata",
+   "monto": 2002841.64,
+   "avanceFisico": 18.1,
+   "inicio": "2026-10-10",
+   "fin": "2027-02-07"
+  },
+  {
    "codigo": "2577450",
    "cui": "2577450",
    "nombre": "CREACION DEL SERVICIO DE PRÁCTICA DEPORTIVA Y/O RECREATIVA EN EL CAMPO DEPORTIVO DEL SECTOR SANTIAGO ANTUNEZ DE MAYOLO DEL C.P DE PACCHA DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
    "anio": 2026,
-   "estado": "En ejecución",
+   "estado": "Culminada",
    "modalidad": "Administración indirecta - por contrata",
    "monto": 1811345.16,
-   "avanceFisico": 65.4,
+   "avanceFisico": 100.0,
    "inicio": "2026-08-20",
    "fin": "2027-01-13"
   },
@@ -109,6 +157,30 @@
    "avanceFisico": 100.0,
    "inicio": "2026-02-16",
    "fin": "2026-08-20"
+  },
+  {
+   "codigo": "2701655",
+   "cui": "2701655",
+   "nombre": "CREACION DE LOS SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN LA PLAZUELA DEL CENTRO POBLADO HUAUYAHUILLCA, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "anio": 2026,
+   "estado": "En ejecución",
+   "modalidad": "Administración indirecta - por contrata",
+   "monto": 1210342.47,
+   "avanceFisico": 1.0,
+   "inicio": "2026-09-02",
+   "fin": "2027-01-04"
+  },
+  {
+   "codigo": "2648065",
+   "cui": "2648065",
+   "nombre": "MEJORAMIENTO DEL SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN EL PARQUE VIRGEN DEL ROSARIO DEL BARRIO DE NICRUPAMPA, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "anio": 2026,
+   "estado": "Plazo vencido",
+   "modalidad": "Administración indirecta - por contrata",
+   "monto": 1145426.6,
+   "avanceFisico": 85.0,
+   "inicio": "2026-08-24",
+   "fin": "2026-11-21"
   },
   {
    "codigo": "2564173",
@@ -192,7 +264,7 @@
    "monto": 638110.45,
    "avanceFisico": 100.0,
    "inicio": "2026-08-03",
-   "fin": "2026-10-05"
+   "fin": "2023-10-13"
   },
   {
    "codigo": "2659889",
@@ -219,6 +291,18 @@
    "fin": "2026-08-08"
   },
   {
+   "codigo": "2631950",
+   "cui": "2631950",
+   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL EN EL BARRIO DE WILLCAHUAIN DEL CENTRO POBLADO DE PARIA WILLCAHUAIN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "anio": 2026,
+   "estado": "Plazo vencido",
+   "modalidad": "Administración indirecta - por contrata",
+   "monto": 545384.82,
+   "avanceFisico": 13.2,
+   "inicio": "2026-09-22",
+   "fin": "2026-11-22"
+  },
+  {
    "codigo": "2649784",
    "cui": "2649784",
    "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE URBANO Y CREACION DEL SERVICIO DE ALCANTARILLADO EN LA URBANIZACÓN VIRGEN DE ASUNCIÓN DEL SECTOR HUACRAJIRCA-SHANCAYAN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARA",
@@ -229,6 +313,18 @@
    "avanceFisico": 100.0,
    "inicio": "2026-01-13",
    "fin": "2026-06-15"
+  },
+  {
+   "codigo": "2704169",
+   "cui": "2704169",
+   "nombre": "CONSTRUCCION DE COLECTOR PRIMARIO, CONEXION DOMICILIARIA DE ALCANTARILLADO Y BUZON EN EL(LA) LA AV. MANCO CAPAC, ENTRE EL JR. BOTON DE ORO HASTA EL JR. PALMA REAL, DE LA URB. NUEVA ESPERANZA DEL BARRIO DE NICRUPAMPA, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
+   "anio": 2026,
+   "estado": "Plazo vencido",
+   "modalidad": "Administración indirecta - por contrata",
+   "monto": 339800.61,
+   "avanceFisico": 93.6,
+   "inicio": "2026-09-07",
+   "fin": "2026-11-05"
   },
   {
    "codigo": "2642602",
@@ -387,18 +483,6 @@
    "fin": "2026-04-24"
   },
   {
-   "codigo": "2662236",
-   "cui": "2662236",
-   "nombre": "CREACION DEL SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN LA PLAZUELA DE CENTRO POBLADO UNCHUS DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 2218849.46,
-   "avanceFisico": 19.4,
-   "inicio": "2025-08-13",
-   "fin": "2027-08-03"
-  },
-  {
    "codigo": "2650203",
    "cui": "2650203",
    "nombre": "ADQUISICION DE EQUIPO DE VIDEO VIGILANCIA, EQUIPO DE CENTRO DE CONTROL Y MONITOREO Y EQUIPO TACTICO DE SEGURIDAD PERSONAL EN EL(LA) SEGURIDAD CIUDADANA DE INDEPENDENCIA DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
@@ -445,18 +529,6 @@
    "avanceFisico": 100.0,
    "inicio": "2025-09-10",
    "fin": "2026-04-10"
-  },
-  {
-   "codigo": "2701655",
-   "cui": "2701655",
-   "nombre": "CREACION DE LOS SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN LA PLAZUELA DEL CENTRO POBLADO HUAUYAHUILLCA, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2025,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1210342.47,
-   "avanceFisico": 1.0,
-   "inicio": "2025-02-04",
-   "fin": "2026-12-24"
   },
   {
    "codigo": "2686276",
@@ -663,18 +735,6 @@
    "fin": "2027-02-19"
   },
   {
-   "codigo": "2648065",
-   "cui": "2648065",
-   "nombre": "MEJORAMIENTO DEL SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN EL PARQUE VIRGEN DEL ROSARIO DEL BARRIO DE NICRUPAMPA, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 1145426.6,
-   "avanceFisico": 60.6,
-   "inicio": "2024-08-01",
-   "fin": "2026-12-29"
-  },
-  {
    "codigo": "2470244",
    "cui": "2470244",
    "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE DESAGÜE DEL SECTOR UCUSHPAMPA EN EL CASERÍO DE CANTU DEL CENTRO POBLADO DE MARIAN DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
@@ -697,18 +757,6 @@
    "avanceFisico": 12.0,
    "inicio": "2024-12-03",
    "fin": "2025-02-15"
-  },
-  {
-   "codigo": "2631950",
-   "cui": "2631950",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL EN EL BARRIO DE WILLCAHUAIN DEL CENTRO POBLADO DE PARIA WILLCAHUAIN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "anio": 2024,
-   "estado": "En ejecución",
-   "modalidad": "Administración indirecta - por contrata",
-   "monto": 545384.82,
-   "avanceFisico": 1.0,
-   "inicio": "2024-06-01",
-   "fin": "2029-09-27"
   },
   {
    "codigo": "2595374",
