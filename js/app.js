@@ -768,19 +768,19 @@
       importa: "La desnutrición y la anemia en los primeros años dejan secuelas en el crecimiento y el aprendizaje que no se recuperan después.",
       quien: "Son niños atendidos en los establecimientos del MINSA del distrito. Puede incluir a vecinos de Huaraz u otros distritos y no incluye a quienes se atienden en EsSalud o en clínicas.",
       fuente: "INS – SIEN-HIS, Excel «Indicadores Niños» (Base de Datos HIS-Minsa)", url: "https://www.gob.pe/institucion/ins/informes-publicaciones", frecuencia: "Mensual (acumulado del año)", pasos: 2, manual: true },
-    { id: "vacunas", ic: "check", titulo: "Vacunación", corto: "Niños con el esquema regular de vacunas completo.",
+    { id: "vacunas", sinArchivo: "Solo tablero", ic: "check", titulo: "Vacunación", corto: "Niños con el esquema regular de vacunas completo.",
       mide: "Porcentaje de niños que recibieron todas las vacunas que les tocan para su edad (esquema regular).",
       importa: "Una cobertura baja deja al distrito expuesto a brotes de sarampión, tos convulsiva u otras enfermedades prevenibles.",
       nota: "El MINSA solo la muestra en un tablero para ver en pantalla, sin archivo descargable. Por eso aún no podemos traer las cifras automáticamente.",
       quien: "Se cuentan las vacunas puestas en cada establecimiento, frente a una población estimada. Por eso a veces el porcentaje pasa del 100 %: llegan niños de otros distritos.",
       fuente: "MINSA – REUNIS, inmunizaciones: esquema regular (tablero)", url: "https://www.minsa.gob.pe/reunis/?op=2&niv=9", frecuencia: "Mensual", pasos: 1 },
-    { id: "nacimientos", ic: "personas", titulo: "Nacimientos y niños registrados", corto: "Bebés nacidos y niños menores de 6 años en el Padrón Nominal.",
+    { id: "nacimientos", sinArchivo: "Solo tablero", ic: "personas", titulo: "Nacimientos y niños registrados", corto: "Bebés nacidos y niños menores de 6 años en el Padrón Nominal.",
       mide: "Nacimientos registrados con el Certificado de Nacido Vivo (CNV) y niños menores de 6 años inscritos en el Padrón Nominal del distrito.",
       importa: "El Padrón Nominal es la lista que usa la municipalidad para programar visitas, vacunas y controles; si un niño no está, puede quedarse sin atención.",
       quien: "Muchos bebés de Independencia nacen en hospitales de Huaraz: hay que fijarse si el dato va por lugar de nacimiento o por domicilio de la madre. El Padrón depende de que las familias actualicen su dirección.",
       nota: "El MINSA solo muestra los nacimientos (CNV) y el Padrón Nominal en tableros y consultas en pantalla, sin archivo descargable por distrito.",
       fuente: "MINSA – Tablero CNV en línea y Padrón Nominal (REUNIS)", url: "https://www.minsa.gob.pe/reunis/?op=1&niv=1", frecuencia: "Mensual", pasos: 1 },
-    { id: "sis", ic: "personas", titulo: "Asegurados al SIS", corto: "Personas del distrito con Seguro Integral de Salud.",
+    { id: "sis", sinArchivo: "Sin datos recientes", ic: "personas", titulo: "Asegurados al SIS", corto: "Personas del distrito con Seguro Integral de Salud.",
       mide: "Número de personas afiliadas al Seguro Integral de Salud (SIS), por grupo de edad.",
       importa: "Indica cuántos vecinos pueden atenderse gratis en los establecimientos públicos.",
       quien: "Se cuenta según el distrito que figura en la afiliación (la dirección declarada), que puede estar desactualizada.",
@@ -791,7 +791,7 @@
       importa: "Ayuda a ver a qué edad fallece la población, cuántas muertes son por causas externas (accidentes, violencia) y a detectar aumentos inusuales.",
       quien: "Se cuenta por el domicilio de la persona fallecida, aunque haya muerto en un hospital de Huaraz u otro lugar. Solo incluye defunciones con certificado en el SINADEF; los últimos meses se completan con retraso.",
       fuente: "MINSA – SINADEF (datos abiertos)", url: "https://www.datosabiertos.gob.pe/dataset/informaci%C3%B3n-de-fallecidos-del-sistema-inform%C3%A1tico-nacional-de-defunciones-sinadef-ministerio", frecuencia: "Mensual (se toma semanal)", pasos: 2 },
-    { id: "atenciones", ic: "barras", titulo: "Atenciones y enfermedades frecuentes", corto: "Principales motivos de consulta.",
+    { id: "atenciones", sinArchivo: "Solo tablero", ic: "barras", titulo: "Atenciones y enfermedades frecuentes", corto: "Principales motivos de consulta.",
       mide: "Las enfermedades y motivos de consulta más frecuentes en los establecimientos del distrito (morbilidad en consulta externa).",
       importa: "Muestra qué problemas de salud llevan más a la gente al centro de salud.",
       quien: "Son atenciones, no personas: una misma persona puede contarse varias veces. Incluye pacientes que vienen de otros distritos.",
@@ -811,7 +811,8 @@
   const DATOS_TEMA = { gasto: salPres, vigilancia: () => (D.vigilancia?.anios ? D.vigilancia : null), nutricion: () => (D.nutricion?.anios ? D.nutricion : null), defunciones: () => (D.defunciones?.anios ? D.defunciones : null) };
   const conDatos = (t) => !!(DATOS_TEMA[t.id] && DATOS_TEMA[t.id]());
   const pasosDe = (t) => (conDatos(t) && !t.manual ? Math.max(t.pasos, 3) : t.pasos);
-  const estadoTema = (t) => (conDatos(t) ? (pasosDe(t) >= 4 ? "Con datos" : "Con datos · en validación") : "En verificación");
+  // Sin datos: "Solo tablero" (el Estado no publica archivo por distrito) o el estado propio del tema
+  const estadoTema = (t) => (conDatos(t) ? (pasosDe(t) >= 4 ? "Con datos" : "Con datos · en validación") : t.sinArchivo || "En verificación");
   function temaCard(t) {
     return `<a class="card prox prox-link" href="#salud-tema-${t.id}"><span class="q-ico">${ico(t.ic)}</span><div><h2>${esc(t.titulo)} <span class="tag ${conDatos(t) ? "tag-real" : ""}">${estadoTema(t)}</span></h2><p class="sub" style="margin:4px 0 0">${esc(t.corto)}</p><div class="fuente-line" style="margin-top:8px">Fuente: ${esc(t.fuente)}</div><span class="prox-ir">Ver módulo →</span></div></a>`;
   }
@@ -1007,7 +1008,8 @@
         <a class="card card-salud prox prox-link" href="#salud-establecimientos"><span class="q-ico">${ico("casa")}</span><div><h2>Establecimientos de salud <span class="tag ${n ? "tag-real" : ""}">${n ? "Con datos" : "En la próxima actualización"}</span></h2><p class="sub" style="margin:4px 0 0">${n ? `${num(n)} establecimientos registrados, en un mapa.` : "Postas, centros de salud y clínicas en un mapa."}</p><div class="fuente-line" style="margin-top:8px">Fuente: MINSA – IPRESS (SUSALUD)</div><span class="prox-ir">Ver módulo →</span></div></a>
         ${TEMAS_SALUD.filter(conDatos).map(temaCard).join("")}
       </div>
-      <h2 class="seccion-titulo">En verificación</h2>
+      <h2 class="seccion-titulo">Sin archivo descargable por distrito</h2>
+      <p class="sub" style="margin:-6px 0 12px">El Estado solo los muestra en tableros para ver en pantalla, o dejó de publicarlos por distrito. Cada módulo enlaza a la fuente oficial.</p>
       <div class="grid grid-3">${TEMAS_SALUD.filter((t) => !conDatos(t)).map(temaCard).join("") || '<p class="empty">Todos los temas ya tienen datos.</p>'}</div>
       <div class="info section"><div>¿Por qué no todos tienen números todavía? Porque solo mostramos cifras <b>descargadas de la fuente oficial y revisadas</b>. Si una fuente solo tiene un tablero para ver en pantalla, el módulo lo indica y enlaza a ella. <a href="#salud-leer">Cómo leer los datos →</a></div></div>
       ${pie()}`;
