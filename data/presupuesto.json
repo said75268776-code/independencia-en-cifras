@@ -1044,7 +1044,7 @@
   "2026": {
    "pia": 91479379.0,
    "pim": 161290107.0,
-   "devengado": 97545698.31,
+   "devengado": 97545693.31,
    "meses": [
     1745703.91,
     5071728.48,
@@ -1057,7 +1057,7 @@
     9258698.9,
     16244417.0,
     12330133.4,
-    2361397.01
+    2361392.01
    ],
    "porGenerica": [
     {
@@ -1073,7 +1073,7 @@
     {
      "nombre": "Bienes y servicios",
      "pim": 35220221.0,
-     "devengado": 25459832.85
+     "devengado": 25459827.85
     },
     {
      "nombre": "Donaciones y transferencias",
@@ -1100,7 +1100,7 @@
     {
      "nombre": "Planeamiento, gestion y reserva de contingencia",
      "pim": 30869469.0,
-     "devengado": 23565064.12
+     "devengado": 23565059.12
     },
     {
      "nombre": "Saneamiento",
