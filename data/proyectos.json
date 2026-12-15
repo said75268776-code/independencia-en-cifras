@@ -113,10 +113,10 @@
    "anio": 2026,
    "fase": "Ejecución",
    "costo": 2515060.54,
-   "devengadoAcum": 243674.0,
-   "avanceFinanciero": 9.7,
+   "devengadoAcum": 363511.8,
+   "avanceFinanciero": 14.5,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 243674.0,
+   "devengadoAnio": 363511.8,
    "beneficiarios": 332
   },
   {
@@ -295,10 +295,10 @@
    "anio": 2026,
    "fase": "Ejecución",
    "costo": 1195459.17,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
+   "devengadoAcum": 43000.0,
+   "avanceFinanciero": 3.6,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 43000.0,
    "beneficiarios": 245
   },
   {
@@ -672,10 +672,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 8296705.69,
-   "devengadoAcum": 1298317.69,
-   "avanceFinanciero": 15.6,
+   "devengadoAcum": 2658386.26,
+   "avanceFinanciero": 32.0,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1298317.69,
+   "devengadoAnio": 2658386.26,
    "beneficiarios": 320
   },
   {
@@ -750,10 +750,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 3551961.66,
-   "devengadoAcum": 1527632.41,
-   "avanceFinanciero": 43.0,
+   "devengadoAcum": 2331277.94,
+   "avanceFinanciero": 65.6,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1485632.41,
+   "devengadoAnio": 2289277.94,
    "beneficiarios": 290
   },
   {
@@ -763,10 +763,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 3055227.69,
-   "devengadoAcum": 445209.98,
-   "avanceFinanciero": 14.6,
+   "devengadoAcum": 988524.42,
+   "avanceFinanciero": 32.4,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 445209.98,
+   "devengadoAnio": 988524.42,
    "beneficiarios": 510
   },
   {
@@ -1023,10 +1023,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 1210342.47,
-   "devengadoAcum": 304063.3,
-   "avanceFinanciero": 25.1,
+   "devengadoAcum": 308063.3,
+   "avanceFinanciero": 25.5,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 304063.3,
+   "devengadoAnio": 308063.3,
    "beneficiarios": 1030
   },
   {
@@ -1725,10 +1725,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 2218849.46,
-   "devengadoAcum": 1139945.09,
-   "avanceFinanciero": 51.4,
+   "devengadoAcum": 1141945.09,
+   "avanceFinanciero": 51.5,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1139945.09,
+   "devengadoAnio": 1141945.09,
    "beneficiarios": 617
   },
   {
@@ -1816,10 +1816,10 @@
    "anio": 2024,
    "fase": "Funcionamiento",
    "costo": 1772480.0,
-   "devengadoAcum": 1696004.03,
-   "avanceFinanciero": 95.7,
+   "devengadoAcum": 1709225.28,
+   "avanceFinanciero": 96.4,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 1590254.03,
+   "devengadoAnio": 1603475.28,
    "beneficiarios": 0
   },
   {
@@ -2165,7 +2165,7 @@
    "nombre": "CONSTRUCCION DE RED DE ALCANTARILLADO, BUZON Y CONEXION DOMICILIARIA DE ALCANTARILLADO EN EL(LA) ALCANTARILLARILLADO SANITARIO EN EL PSJ. DE LA CDRA. 18 DE LA AV. CONFRAT. INTER. ESTE, PSJ. MONSEÑOR EMILIO VALLEBUONA MEREA Y PSJ. SANTA BEATRIZ (NORTE), DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DE",
    "funcion": "Saneamiento",
    "anio": 2024,
-   "fase": "Ejecución",
+   "fase": "Funcionamiento",
    "costo": 862564.8,
    "devengadoAcum": 761659.6,
    "avanceFinanciero": 88.3,
@@ -2804,10 +2804,10 @@
    "anio": 2022,
    "fase": "Ejecución",
    "costo": 1722185.66,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
+   "devengadoAcum": 8000.0,
+   "avanceFinanciero": 0.5,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 8000.0,
    "beneficiarios": 516
   },
   {
@@ -2895,10 +2895,10 @@
    "anio": 2022,
    "fase": "Funcionamiento",
    "costo": 1130426.22,
-   "devengadoAcum": 1094423.94,
-   "avanceFinanciero": 96.8,
+   "devengadoAcum": 1103425.05,
+   "avanceFinanciero": 97.6,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1058771.94,
+   "devengadoAnio": 1067773.05,
    "beneficiarios": 172
   },
   {
@@ -3558,10 +3558,10 @@
    "anio": 2019,
    "fase": "Funcionamiento",
    "costo": 1284040.56,
-   "devengadoAcum": 1160724.17,
-   "avanceFinanciero": 90.4,
+   "devengadoAcum": 1211536.67,
+   "avanceFinanciero": 94.4,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 173965.02,
+   "devengadoAnio": 224777.52,
    "beneficiarios": 1926
   },
   {
@@ -3688,10 +3688,10 @@
    "anio": 2018,
    "fase": "Ejecución",
    "costo": 3957098.68,
-   "devengadoAcum": 431472.11,
-   "avanceFinanciero": 10.9,
+   "devengadoAcum": 434472.11,
+   "avanceFinanciero": 11.0,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 379472.11,
+   "devengadoAnio": 382472.11,
    "beneficiarios": 114
   },
   {
@@ -3805,10 +3805,10 @@
    "anio": 2016,
    "fase": "Ejecución",
    "costo": 43357826.78,
-   "devengadoAcum": 30493656.0,
+   "devengadoAcum": 30497156.0,
    "avanceFinanciero": 70.3,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 11827807.65,
+   "devengadoAnio": 11831307.65,
    "beneficiarios": 3475
   },
   {
@@ -3831,10 +3831,10 @@
    "anio": 2016,
    "fase": "Ejecución",
    "costo": 7502737.17,
-   "devengadoAcum": 1072881.32,
-   "avanceFinanciero": 14.3,
+   "devengadoAcum": 1899271.79,
+   "avanceFinanciero": 25.3,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 1043881.32,
+   "devengadoAnio": 1870271.79,
    "beneficiarios": 1708
   },
   {
@@ -3974,10 +3974,10 @@
    "anio": 2014,
    "fase": "Funcionamiento",
    "costo": 7427211.5,
-   "devengadoAcum": 5737018.29,
-   "avanceFinanciero": 77.2,
+   "devengadoAcum": 5741207.09,
+   "avanceFinanciero": 77.3,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 1798164.02,
+   "devengadoAnio": 1802352.82,
    "beneficiarios": 160
   },
   {
@@ -4247,10 +4247,10 @@
    "anio": 2010,
    "fase": "Funcionamiento",
    "costo": 3866397.22,
-   "devengadoAcum": 3812643.06,
-   "avanceFinanciero": 98.6,
+   "devengadoAcum": 3806713.17,
+   "avanceFinanciero": 98.5,
    "tipo": "Pip menor (snip)",
-   "devengadoAnio": 3213817.84,
+   "devengadoAnio": 3207887.95,
    "beneficiarios": 425
   },
   {
@@ -4403,10 +4403,10 @@
    "anio": 2007,
    "fase": "Ejecución",
    "costo": 5319718.48,
-   "devengadoAcum": 3480085.08,
-   "avanceFinanciero": 65.4,
+   "devengadoAcum": 3484751.75,
+   "avanceFinanciero": 65.5,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 2833556.28,
+   "devengadoAnio": 2838222.95,
    "beneficiarios": 569
   },
   {

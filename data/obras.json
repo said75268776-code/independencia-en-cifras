@@ -190,7 +190,7 @@
    "estado": "Culminada",
    "modalidad": "Administración indirecta - por contrata",
    "monto": 1130426.22,
-   "avanceFisico": 40.2,
+   "avanceFisico": 100.0,
    "inicio": "2026-07-13",
    "fin": "2026-10-13"
   },
@@ -547,12 +547,12 @@
    "cui": "2632755",
    "nombre": "CONSTRUCCION DE RED DE ALCANTARILLADO, BUZON Y CONEXION DOMICILIARIA DE ALCANTARILLADO EN EL(LA) ALCANTARILLARILLADO SANITARIO EN EL PSJ. DE LA CDRA. 18 DE LA AV. CONFRAT. INTER. ESTE, PSJ. MONSEÑOR EMILIO VALLEBUONA MEREA Y PSJ. SANTA BEATRIZ (NORTE), DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DE",
    "anio": 2025,
-   "estado": "Plazo vencido",
+   "estado": "Culminada",
    "modalidad": "Administración indirecta - por contrata",
    "monto": 862564.8,
-   "avanceFisico": 87.1,
+   "avanceFisico": 100.0,
    "inicio": "2025-09-01",
-   "fin": "2026-04-30"
+   "fin": "2026-07-10"
   },
   {
    "codigo": "2615502",
@@ -648,7 +648,7 @@
    "monto": 4997340.7,
    "avanceFisico": 99.0,
    "inicio": "2024-08-01",
-   "fin": "2025-08-08"
+   "fin": "2026-04-20"
   },
   {
    "codigo": "2478957",
