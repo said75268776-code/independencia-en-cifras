@@ -29,6 +29,45 @@
    "beneficiarios": 1629
   },
   {
+   "cui": "2747653",
+   "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE SANEAMIENTO - ALCANTARILLADO SANITARIO RURAL EN LOS SECTORES HUANCAPAMPA, BARRIO SAN ISIDRO, SECTOR BELLAVISTA, SECTOR PROGRESO, LA ZONA URBANA DE MARIAN Y ANEXO CACHIPAMPA, DEL CENTRO POBLADO DE",
+   "funcion": "Saneamiento",
+   "anio": 2026,
+   "fase": "Formulación y evaluación",
+   "costo": 24117131.37,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 3556
+  },
+  {
+   "cui": "2747827",
+   "nombre": "MEJORAMIENTO DEL SERVICIO DE PROVISIÓN DE AGUA PARA RIEGO EN LOS CASERIOS DE UCRU Y PACUASH DEL CENTRO POBLADO DE JATUN PONGOR DEL DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "funcion": "Agropecuaria",
+   "anio": 2026,
+   "fase": "Formulación y evaluación",
+   "costo": 11562577.31,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 450
+  },
+  {
+   "cui": "2747480",
+   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LA URBANIZACIÓN DE NUEVA ESPERANZA ALTA DEL BARRIO DE SHANCAYAN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "funcion": "Transporte",
+   "anio": 2026,
+   "fase": "Formulación y evaluación",
+   "costo": 3986973.53,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 340
+  },
+  {
    "cui": "2733688",
    "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL CASERIO DE JINUA DEL CENTRO POBLADO DE PARIA WILCAHUAIN DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ",
    "funcion": "Saneamiento",
@@ -113,10 +152,10 @@
    "anio": 2026,
    "fase": "Ejecución",
    "costo": 2515060.54,
-   "devengadoAcum": 363511.8,
-   "avanceFinanciero": 14.5,
+   "devengadoAcum": 413272.8,
+   "avanceFinanciero": 16.4,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 363511.8,
+   "devengadoAnio": 413272.8,
    "beneficiarios": 332
   },
   {
@@ -139,10 +178,10 @@
    "anio": 2026,
    "fase": "Ejecución",
    "costo": 2484645.26,
-   "devengadoAcum": 36000.0,
-   "avanceFinanciero": 1.4,
+   "devengadoAcum": 33500.0,
+   "avanceFinanciero": 1.3,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 36000.0,
+   "devengadoAnio": 33500.0,
    "beneficiarios": 1125
   },
   {
@@ -237,6 +276,19 @@
    "beneficiarios": 0
   },
   {
+   "cui": "2746768",
+   "nombre": "MEJORAMIENTO DE LOS SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN LA PLAZA CENTRAL DEL CASERIO DE CHINCAY DEL CENTRO POBLADO DE ATIPAYAN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "funcion": "Vivienda y desarrollo urbano",
+   "anio": 2026,
+   "fase": "Formulación y evaluación",
+   "costo": 1522742.04,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 143
+  },
+  {
    "cui": "2742171",
    "nombre": "MEJORAMIENTO DEL SERVICIO DE PRÁCTICA DEPORTIVA Y/O RECREATIVA EN EL CAMPO DEPORTIVO DEL CASERIO DE ESLABON DEL CENTRO POBLADO DE ATIPAYAN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
    "funcion": "Cultura y deporte",
@@ -289,6 +341,19 @@
    "beneficiarios": 133
   },
   {
+   "cui": "2747652",
+   "nombre": "CREACION DEL SERVICIO DE SUMINISTRO ELÉCTRICO DOMICILIARIO EN ZONAS RURALES EN EL SECTOR HUELLAP DEL CASERIO DE UCRU DEL CENTRO POBLADO DE JATUN PONGOR, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "funcion": "Energía",
+   "anio": 2026,
+   "fase": "Formulación y evaluación",
+   "costo": 1228182.58,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 330
+  },
+  {
    "cui": "2721989",
    "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE AGUA POTABLE URBANO Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE ALCANTARILLADO EN EL PJE. LAS FLORES, PJE. LAS ROSAS, PJE. LAS MARGARITAS Y PJE. LOS CLAVELES DEL SECTOR EMILIANO SALAZAR DEL BARRIO CHEQUIO, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ ",
    "funcion": "Saneamiento",
@@ -339,6 +404,19 @@
    "tipo": "Proyecto de inversion",
    "devengadoAnio": 0.0,
    "beneficiarios": 147
+  },
+  {
+   "cui": "2740933",
+   "nombre": "CREACION DEL SERVICIO DE SUMINISTRO ELÉCTRICO DOMICILIARIO EN ZONAS RURALES EN EL SISTEMA DE ENERGIA ELECTRICO DE LA URB. LOS PORTALES DE MISHKY HUARAC DEL CASERIO DE UQUIA DEL CENTRO POBLADO DE PARIA - WILLCAHUAIN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "funcion": "Energía",
+   "anio": 2026,
+   "fase": "Ejecución",
+   "costo": 1067256.23,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 128
   },
   {
    "cui": "2734111",
@@ -419,6 +497,19 @@
    "beneficiarios": 0
   },
   {
+   "cui": "2741060",
+   "nombre": "AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y AMPLIACION DEL SERVICIO DE SANEAMIENTO - ALCANTARILLADO SANITARIO RURAL EN EL SISTEMA DE SANEAMIENTO BASICO DE LA URB. LOS PORTALES DE MISHKY HUARAC DEL CASERIO DE UQUIA DEL CENTRO POBLADO DE PARIA - WILLCAHUAIN, DISTRITO DE INDEPENDENCIA DE LA PROVINC",
+   "funcion": "Saneamiento",
+   "anio": 2026,
+   "fase": "Ejecución",
+   "costo": 855135.07,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 129
+  },
+  {
    "cui": "2728935",
    "nombre": "MEJORAMIENTO DE LOS SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN EN EL PARQUE EL PINAL DEL BARRIO DE SHANCAYAN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
    "funcion": "Vivienda y desarrollo urbano",
@@ -456,19 +547,6 @@
    "tipo": "Proyecto de inversion",
    "devengadoAnio": 0.0,
    "beneficiarios": 115
-  },
-  {
-   "cui": "2741060",
-   "nombre": "AMPLIACION DEL SERVICIO DE AGUA POTABLE RURAL Y AMPLIACION DEL SERVICIO DE SANEAMIENTO - ALCANTARILLADO SANITARIO RURAL EN EL SISTEMA DE SANEAMIENTO BASICO DE LA URB. LOS PORTALES DE MISHKY HUARAC DEL CASERIO DE UQUIA DEL CENTRO POBLADO DE PARIA - WILLCAHUAIN, DISTRITO DE INDEPENDENCIA DE LA PROVINC",
-   "funcion": "Saneamiento",
-   "anio": 2026,
-   "fase": "Ejecución",
-   "costo": 768351.71,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
-   "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
-   "beneficiarios": 129
   },
   {
    "cui": "2731947",
@@ -547,19 +625,6 @@
    "tipo": "Inversiones ioarr",
    "devengadoAnio": 26000.0,
    "beneficiarios": 0
-  },
-  {
-   "cui": "2740933",
-   "nombre": "CREACION DEL SERVICIO DE SUMINISTRO ELÉCTRICO DOMICILIARIO EN ZONAS RURALES EN EL SISTEMA DE ENERGIA ELECTRICO DE LA URB. LOS PORTALES DE MISHKY HUARAC DEL CASERIO DE UQUIA DEL CENTRO POBLADO DE PARIA - WILLCAHUAIN, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "funcion": "Energía",
-   "anio": 2026,
-   "fase": "Formulación y evaluación",
-   "costo": 541114.42,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
-   "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
-   "beneficiarios": 128
   },
   {
    "cui": "2732883",
@@ -672,10 +737,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 8296705.69,
-   "devengadoAcum": 2658386.26,
-   "avanceFinanciero": 32.0,
+   "devengadoAcum": 2662386.26,
+   "avanceFinanciero": 32.1,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 2658386.26,
+   "devengadoAnio": 2662386.26,
    "beneficiarios": 320
   },
   {
@@ -750,10 +815,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 3551961.66,
-   "devengadoAcum": 2331277.94,
-   "avanceFinanciero": 65.6,
+   "devengadoAcum": 2349804.03,
+   "avanceFinanciero": 66.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 2289277.94,
+   "devengadoAnio": 2307804.03,
    "beneficiarios": 290
   },
   {
@@ -763,10 +828,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 3055227.69,
-   "devengadoAcum": 988524.42,
-   "avanceFinanciero": 32.4,
+   "devengadoAcum": 1026623.36,
+   "avanceFinanciero": 33.6,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 988524.42,
+   "devengadoAnio": 1026623.36,
    "beneficiarios": 510
   },
   {
@@ -1023,10 +1088,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 1210342.47,
-   "devengadoAcum": 308063.3,
-   "avanceFinanciero": 25.5,
+   "devengadoAcum": 324249.18,
+   "avanceFinanciero": 26.8,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 308063.3,
+   "devengadoAnio": 324249.18,
    "beneficiarios": 1030
   },
   {
@@ -1231,10 +1296,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 339800.61,
-   "devengadoAcum": 294586.92,
-   "avanceFinanciero": 86.7,
+   "devengadoAcum": 313342.86,
+   "avanceFinanciero": 92.2,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 294586.92,
+   "devengadoAnio": 313342.86,
    "beneficiarios": 0
   },
   {
@@ -1270,10 +1335,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 15113632.57,
-   "devengadoAcum": 13762086.5,
-   "avanceFinanciero": 91.1,
+   "devengadoAcum": 13876104.59,
+   "avanceFinanciero": 91.8,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 8867157.22,
+   "devengadoAnio": 8981175.31,
    "beneficiarios": 442
   },
   {
@@ -1478,10 +1543,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 4639610.64,
-   "devengadoAcum": 298471.88,
-   "avanceFinanciero": 6.4,
+   "devengadoAcum": 550433.13,
+   "avanceFinanciero": 11.9,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 298471.88,
+   "devengadoAnio": 550433.13,
    "beneficiarios": 6
   },
   {
@@ -1725,10 +1790,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 2218849.46,
-   "devengadoAcum": 1141945.09,
-   "avanceFinanciero": 51.5,
+   "devengadoAcum": 1145945.09,
+   "avanceFinanciero": 51.6,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1141945.09,
+   "devengadoAnio": 1145945.09,
    "beneficiarios": 617
   },
   {
@@ -1790,10 +1855,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 1926581.28,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
+   "devengadoAcum": 10000.0,
+   "avanceFinanciero": 0.5,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 10000.0,
    "beneficiarios": 364
   },
   {
@@ -1894,10 +1959,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 1521975.65,
-   "devengadoAcum": 27500.0,
-   "avanceFinanciero": 1.8,
+   "devengadoAcum": 33500.0,
+   "avanceFinanciero": 2.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 27500.0,
+   "devengadoAnio": 33500.0,
    "beneficiarios": 435
   },
   {
@@ -2076,10 +2141,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 1049940.44,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
+   "devengadoAcum": 6450.0,
+   "avanceFinanciero": 0.6,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 6450.0,
    "beneficiarios": 180
   },
   {
@@ -2230,12 +2295,12 @@
    "nombre": "REPARACION DE DRENAJE LONGITUDINAL EN EL(LA) EN LA AV. CONFRATERNIDAD INTERNACIONAL ESTE CON LA AV. CENTENARIO DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
    "funcion": "Saneamiento",
    "anio": 2024,
-   "fase": "Ejecución",
+   "fase": "Funcionamiento",
    "costo": 564093.0,
-   "devengadoAcum": 370750.91,
-   "avanceFinanciero": 65.7,
+   "devengadoAcum": 537723.88,
+   "avanceFinanciero": 95.3,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 370750.91,
+   "devengadoAnio": 537723.88,
    "beneficiarios": 0
   },
   {
@@ -2258,10 +2323,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 545384.82,
-   "devengadoAcum": 455955.71,
-   "avanceFinanciero": 83.6,
+   "devengadoAcum": 464669.7,
+   "avanceFinanciero": 85.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 427955.71,
+   "devengadoAnio": 436669.7,
    "beneficiarios": 211
   },
   {
@@ -2401,10 +2466,10 @@
    "anio": 2023,
    "fase": "Ejecución",
    "costo": 2433964.16,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
+   "devengadoAcum": 29800.0,
+   "avanceFinanciero": 1.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 29800.0,
    "beneficiarios": 191
   },
   {
@@ -2466,10 +2531,10 @@
    "anio": 2023,
    "fase": "Funcionamiento",
    "costo": 1811345.16,
-   "devengadoAcum": 1703961.33,
-   "avanceFinanciero": 94.1,
+   "devengadoAcum": 1726292.82,
+   "avanceFinanciero": 95.3,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1673061.33,
+   "devengadoAnio": 1695392.82,
    "beneficiarios": 10
   },
   {
@@ -2856,10 +2921,10 @@
    "anio": 2022,
    "fase": "Funcionamiento",
    "costo": 1413184.74,
-   "devengadoAcum": 1337622.8,
-   "avanceFinanciero": 94.7,
+   "devengadoAcum": 1341722.8,
+   "avanceFinanciero": 94.9,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 48370.38,
+   "devengadoAnio": 52470.38,
    "beneficiarios": 1669
   },
   {
@@ -3023,7 +3088,7 @@
    "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL DEL PSJ. URANIO, PSJ. PIRITAS, PSJ.TOPAZIO, PSJ. VENUS, PSJ. LOS RUBIS Y EL JR. LAS ESMERALDAS, JR. LOS CUARCITOS DEL BARRIO DE PALMIRA DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
    "funcion": "Transporte",
    "anio": 2021,
-   "fase": "Ejecución",
+   "fase": "Funcionamiento",
    "costo": 5794795.99,
    "devengadoAcum": 3412642.43,
    "avanceFinanciero": 58.9,
@@ -3123,6 +3188,19 @@
    "beneficiarios": 180
   },
   {
+   "cui": "2529069",
+   "nombre": "CREACION DEL SERVCIO DE MOVILIDAD URBANA DEL PASAJE SANTA BEATRIZ SUR DEL BARRIO ACOVICHAY, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
+   "funcion": "Transporte",
+   "anio": 2021,
+   "fase": "Ejecución",
+   "costo": 2441303.21,
+   "devengadoAcum": 2123672.04,
+   "avanceFinanciero": 87.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 87
+  },
+  {
    "cui": "2509203",
    "nombre": "MEJORAMIENTO Y AMPLIACION DEL SERVICIO DEL SISTEMA DE AGUA POTABLE Y ALCANTARILLADO U OTRAS FORMAS DE DISPOSICIÓN SANITARIA DE EXCRETAS EN EL CASERÍO DE UCRU Y PACUASH DEL CENTRO POBLADO DE PONGOR DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
    "funcion": "Saneamiento",
@@ -3168,24 +3246,11 @@
    "anio": 2021,
    "fase": "Ejecución",
    "costo": 2260462.47,
-   "devengadoAcum": 1469357.25,
-   "avanceFinanciero": 65.0,
+   "devengadoAcum": 1789810.03,
+   "avanceFinanciero": 79.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1427357.25,
+   "devengadoAnio": 1747810.03,
    "beneficiarios": 56
-  },
-  {
-   "cui": "2529069",
-   "nombre": "CREACION DEL SERVCIO DE MOVILIDAD URBANA DEL PASAJE SANTA BEATRIZ SUR DEL BARRIO ACOVICHAY, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "funcion": "Transporte",
-   "anio": 2021,
-   "fase": "Funcionamiento",
-   "costo": 2196738.04,
-   "devengadoAcum": 2123672.04,
-   "avanceFinanciero": 96.7,
-   "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
-   "beneficiarios": 87
   },
   {
    "cui": "2533290",
@@ -3337,10 +3402,10 @@
    "anio": 2020,
    "fase": "Funcionamiento",
    "costo": 5992764.65,
-   "devengadoAcum": 5250413.25,
-   "avanceFinanciero": 87.6,
+   "devengadoAcum": 5284147.66,
+   "avanceFinanciero": 88.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 748820.49,
+   "devengadoAnio": 782554.9,
    "beneficiarios": 1796
   },
   {
@@ -3519,11 +3584,24 @@
    "anio": 2019,
    "fase": "Funcionamiento",
    "costo": 1429133.65,
-   "devengadoAcum": 1422133.65,
-   "avanceFinanciero": 99.5,
+   "devengadoAcum": 1423166.65,
+   "avanceFinanciero": 99.6,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 45287.0,
+   "devengadoAnio": 46320.0,
    "beneficiarios": 589
+  },
+  {
+   "cui": "2470769",
+   "nombre": "MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS DE AGUA POTABLE Y DESAGÜE EN EL BARRIO DE CANCARIACO DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
+   "funcion": "Saneamiento",
+   "anio": 2019,
+   "fase": "Funcionamiento",
+   "costo": 1409491.6,
+   "devengadoAcum": 1211536.67,
+   "avanceFinanciero": 86.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 224777.52,
+   "beneficiarios": 1926
   },
   {
    "cui": "2471772",
@@ -3550,19 +3628,6 @@
    "tipo": "Intervenciones iri",
    "devengadoAnio": 0.0,
    "beneficiarios": 0
-  },
-  {
-   "cui": "2470769",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS DE AGUA POTABLE Y DESAGÜE EN EL BARRIO DE CANCARIACO DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "funcion": "Saneamiento",
-   "anio": 2019,
-   "fase": "Funcionamiento",
-   "costo": 1284040.56,
-   "devengadoAcum": 1211536.67,
-   "avanceFinanciero": 94.4,
-   "tipo": "Proyecto de inversion",
-   "devengadoAnio": 224777.52,
-   "beneficiarios": 1926
   },
   {
    "cui": "2470244",
@@ -3804,9 +3869,9 @@
    "funcion": "Transporte",
    "anio": 2016,
    "fase": "Ejecución",
-   "costo": 43357826.78,
+   "costo": 43593301.88,
    "devengadoAcum": 30497156.0,
-   "avanceFinanciero": 70.3,
+   "avanceFinanciero": 70.0,
    "tipo": "Pip mayor (snip)",
    "devengadoAnio": 11831307.65,
    "beneficiarios": 3475
@@ -3831,10 +3896,10 @@
    "anio": 2016,
    "fase": "Ejecución",
    "costo": 7502737.17,
-   "devengadoAcum": 1899271.79,
-   "avanceFinanciero": 25.3,
+   "devengadoAcum": 1906157.23,
+   "avanceFinanciero": 25.4,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 1870271.79,
+   "devengadoAnio": 1877157.23,
    "beneficiarios": 1708
   },
   {
@@ -3974,10 +4039,10 @@
    "anio": 2014,
    "fase": "Funcionamiento",
    "costo": 7427211.5,
-   "devengadoAcum": 5741207.09,
-   "avanceFinanciero": 77.3,
+   "devengadoAcum": 6594282.58,
+   "avanceFinanciero": 88.8,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 1802352.82,
+   "devengadoAnio": 2655428.31,
    "beneficiarios": 160
   },
   {
@@ -4038,9 +4103,9 @@
    "funcion": "Salud",
    "anio": 2013,
    "fase": "Funcionamiento",
-   "costo": 12601203.87,
+   "costo": 12676140.92,
    "devengadoAcum": 12599703.87,
-   "avanceFinanciero": 100.0,
+   "avanceFinanciero": 99.4,
    "tipo": "Pip mayor (snip)",
    "devengadoAnio": 0.0,
    "beneficiarios": 24378
@@ -4247,10 +4312,10 @@
    "anio": 2010,
    "fase": "Funcionamiento",
    "costo": 3866397.22,
-   "devengadoAcum": 3806713.17,
-   "avanceFinanciero": 98.5,
+   "devengadoAcum": 3813158.7,
+   "avanceFinanciero": 98.6,
    "tipo": "Pip menor (snip)",
-   "devengadoAnio": 3207887.95,
+   "devengadoAnio": 3214333.48,
    "beneficiarios": 425
   },
   {
@@ -4403,10 +4468,10 @@
    "anio": 2007,
    "fase": "Ejecución",
    "costo": 5319718.48,
-   "devengadoAcum": 3484751.75,
-   "avanceFinanciero": 65.5,
+   "devengadoAcum": 4876358.23,
+   "avanceFinanciero": 91.7,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 2838222.95,
+   "devengadoAnio": 4229829.43,
    "beneficiarios": 569
   },
   {

@@ -1043,8 +1043,8 @@
   },
   "2026": {
    "pia": 91479379.0,
-   "pim": 161314857.0,
-   "devengado": 102499895.17,
+   "pim": 161535159.0,
+   "devengado": 106637153.43,
    "meses": [
     1745703.91,
     5071728.48,
@@ -1057,13 +1057,13 @@
     9258698.9,
     16244417.0,
     12330133.4,
-    7315593.87
+    11452852.13
    ],
    "porGenerica": [
     {
      "nombre": "Personal y obligaciones sociales",
-     "pim": 22045098.0,
-     "devengado": 16006340.68
+     "pim": 22061289.0,
+     "devengado": 17031898.96
     },
     {
      "nombre": "Pensiones y otras prestaciones sociales",
@@ -1072,80 +1072,80 @@
     },
     {
      "nombre": "Bienes y servicios",
-     "pim": 35220221.0,
-     "devengado": 26087069.64
+     "pim": 35398580.0,
+     "devengado": 27128874.9
     },
     {
      "nombre": "Donaciones y transferencias",
      "pim": 1922952.0,
-     "devengado": 1579687.0
+     "devengado": 1625732.0
     },
     {
      "nombre": "Otros gastos",
-     "pim": 274061.0,
-     "devengado": 260899.83
+     "pim": 299813.0,
+     "devengado": 281702.35
     },
     {
      "nombre": "Adquisición de activos no financieros",
      "pim": 101071730.0,
-     "devengado": 57959294.61
+     "devengado": 59962341.81
     }
    ],
    "porFuncion": [
     {
      "nombre": "Transporte",
-     "pim": 37101121.0,
-     "devengado": 23706687.79
+     "pim": 37125042.0,
+     "devengado": 24182638.73
     },
     {
      "nombre": "Planeamiento, gestion y reserva de contingencia",
-     "pim": 31122479.0,
-     "devengado": 23823311.35
+     "pim": 30906244.0,
+     "devengado": 24729958.79
     },
     {
      "nombre": "Saneamiento",
-     "pim": 27456623.0,
-     "devengado": 11428000.61
+     "pim": 27552312.0,
+     "devengado": 11863286.87
     },
     {
      "nombre": "Educacion",
-     "pim": 17630388.0,
-     "devengado": 9724183.21
+     "pim": 17672388.0,
+     "devengado": 11185918.26
     },
     {
      "nombre": "Ambiente",
-     "pim": 13412313.0,
-     "devengado": 8359680.32
+     "pim": 13204273.0,
+     "devengado": 8728590.01
     },
     {
      "nombre": "Vivienda y desarrollo urbano",
-     "pim": 7631030.0,
-     "devengado": 5125294.29
+     "pim": 7646857.0,
+     "devengado": 5232041.18
     },
     {
      "nombre": "Cultura y deporte",
-     "pim": 7623223.0,
-     "devengado": 5969384.08
+     "pim": 7630182.0,
+     "devengado": 5991715.57
     },
     {
      "nombre": "Orden publico y seguridad",
-     "pim": 7324744.0,
-     "devengado": 5569690.36
+     "pim": 7590448.0,
+     "devengado": 5747060.92
     },
     {
      "nombre": "Agropecuaria",
-     "pim": 4376670.0,
-     "devengado": 3131127.44
+     "pim": 4507661.0,
+     "devengado": 3142707.44
     },
     {
      "nombre": "Proteccion social",
-     "pim": 4194774.0,
-     "devengado": 3274122.94
+     "pim": 4185435.0,
+     "devengado": 3399099.92
     },
     {
      "nombre": "Salud",
-     "pim": 1356409.0,
-     "devengado": 1191854.95
+     "pim": 1432426.0,
+     "devengado": 1207214.0
     },
     {
      "nombre": "Energia",
@@ -1154,13 +1154,13 @@
     },
     {
      "nombre": "Turismo",
-     "pim": 427252.0,
-     "devengado": 346842.88
+     "pim": 424256.0,
+     "devengado": 362387.27
     },
     {
      "nombre": "Trabajo",
-     "pim": 399839.0,
-     "devengado": 332926.76
+     "pim": 399643.0,
+     "devengado": 347746.28
     },
     {
      "nombre": "Industria",

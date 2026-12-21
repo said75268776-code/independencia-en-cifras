@@ -58,7 +58,7 @@
    "estado": "En ejecución",
    "modalidad": "Administración directa",
    "monto": 2515060.54,
-   "avanceFisico": 1.0,
+   "avanceFisico": 90.0,
    "inicio": "2026-08-01",
    "fin": "2030-05-15"
   },
@@ -108,7 +108,7 @@
    "monto": 1811345.16,
    "avanceFisico": 100.0,
    "inicio": "2026-08-20",
-   "fin": "2027-01-13"
+   "fin": "2026-11-27"
   },
   {
    "codigo": "2640110",
@@ -204,7 +204,7 @@
    "monto": 1106362.73,
    "avanceFisico": 96.6,
    "inicio": "2026-06-13",
-   "fin": "2026-08-13"
+   "fin": "2026-09-30"
   },
   {
    "codigo": "2692113",
@@ -228,7 +228,7 @@
    "monto": 726591.87,
    "avanceFisico": 100.0,
    "inicio": "2026-02-09",
-   "fin": "2026-09-18"
+   "fin": "2026-10-20"
   },
   {
    "codigo": "2664140",
@@ -271,7 +271,7 @@
    "cui": "2659889",
    "nombre": "REPARACION DE DRENAJE LONGITUDINAL EN EL(LA) EN LA AV. CONFRATERNIDAD INTERNACIONAL ESTE CON LA AV. CENTENARIO DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
    "anio": 2026,
-   "estado": "En ejecución",
+   "estado": "Culminada",
    "modalidad": "Administración indirecta - por contrata",
    "monto": 564093.0,
    "avanceFisico": 1.0,
@@ -288,7 +288,7 @@
    "monto": 562535.0,
    "avanceFisico": 100.0,
    "inicio": "2026-06-10",
-   "fin": "2026-08-08"
+   "fin": "2026-09-25"
   },
   {
    "codigo": "2631950",
@@ -367,10 +367,10 @@
    "cui": "2509171",
    "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL DEL PSJ. URANIO, PSJ. PIRITAS, PSJ.TOPAZIO, PSJ. VENUS, PSJ. LOS RUBIS Y EL JR. LAS ESMERALDAS, JR. LOS CUARCITOS DEL BARRIO DE PALMIRA DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
    "anio": 2025,
-   "estado": "Plazo vencido",
+   "estado": "Culminada",
    "modalidad": "Administración indirecta - por contrata,administración directa",
    "monto": 5794795.99,
-   "avanceFisico": 66.5,
+   "avanceFisico": 100.0,
    "inicio": "2025-05-22",
    "fin": "2026-08-03"
   },
@@ -512,7 +512,7 @@
    "nombre": "MEJORAMIENTO DEL SERVICIO DE ENERGIA ELÉCTRICA EN EL CASERIO DE JINUA, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
    "anio": 2025,
    "estado": "Culminada",
-   "modalidad": "Administración indirecta - por contrata,administración directa",
+   "modalidad": "Administración directa,administración indirecta - por contrata",
    "monto": 1439619.94,
    "avanceFisico": 100.0,
    "inicio": "2025-05-19",
@@ -622,7 +622,7 @@
    "estado": "En ejecución",
    "modalidad": "Administración indirecta - por contrata",
    "monto": 10510790.42,
-   "avanceFisico": 34.1,
+   "avanceFisico": 80.0,
    "inicio": "2024-11-01",
    "fin": "2030-11-13"
   },
@@ -768,7 +768,7 @@
    "monto": 518804.4,
    "avanceFisico": 94.0,
    "inicio": "2024-09-05",
-   "fin": "2028-01-06"
+   "fin": "2028-08-17"
   },
   {
    "codigo": "2654021",
@@ -811,9 +811,9 @@
    "cui": "2529069",
    "nombre": "CREACION DEL SERVCIO DE MOVILIDAD URBANA DEL PASAJE SANTA BEATRIZ SUR DEL BARRIO ACOVICHAY, DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
    "anio": 2023,
-   "estado": "Culminada",
+   "estado": "Plazo vencido",
    "modalidad": "Administración directa,administración indirecta - por contrata",
-   "monto": 2196738.04,
+   "monto": 2441303.21,
    "avanceFisico": 95.0,
    "inicio": "2023-09-24",
    "fin": "2025-09-10"
@@ -859,12 +859,12 @@
    "cui": "2337392",
    "nombre": "MEJORAMIENTO DEL SERVICIO DE TRANSITABILIDAD VEHICULAR Y PEATONAL EN EL TRAMO HUARAZ- PARIA WILCAHUAIN, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
    "anio": 2022,
-   "estado": "Plazo vencido",
+   "estado": "En ejecución",
    "modalidad": "Administración indirecta - por contrata",
-   "monto": 43357826.78,
+   "monto": 43593301.88,
    "avanceFisico": 69.9,
    "inicio": "2022-12-23",
-   "fin": "2026-11-30"
+   "fin": "2026-12-30"
   },
   {
    "codigo": "2504118",
@@ -897,7 +897,7 @@
    "anio": 2022,
    "estado": "Culminada",
    "modalidad": "Administración indirecta - por contrata",
-   "monto": 1284040.56,
+   "monto": 1409491.6,
    "avanceFisico": 100.0,
    "inicio": "2022-04-18",
    "fin": "2025-12-02"
@@ -1143,18 +1143,6 @@
    "fin": "2024-12-30"
   },
   {
-   "codigo": "2382665",
-   "cui": "2382665",
-   "nombre": "MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS DE ENERGIA ELÉCTRICA EN EL CASERIO DE CHURAP DEL C.P. DE MONTERREY DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "anio": 2019,
-   "estado": "Culminada",
-   "modalidad": "Administración directa,administración indirecta - por contrata",
-   "monto": 747916.73,
-   "avanceFisico": 100.0,
-   "inicio": "2019-08-01",
-   "fin": "2020-04-30"
-  },
-  {
    "codigo": "2426839",
    "cui": "2426839",
    "nombre": "MEJORAMIENTO DEL SERVICIO VIAL INTERURBANO DEL CASERÍO DE SAN MIGUEL Y SECSEPAMPA EN EL CENTRO POBLADO DE MONTERREY DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
@@ -1191,18 +1179,6 @@
    "fin": "2026-03-15"
   },
   {
-   "codigo": "2321747",
-   "cui": "2321747",
-   "nombre": "AMPLIACION Y MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE Y SANEAMIENTO DEL CASERIO DE MARCAC, SANTA CASA Y CUTA MARCAC DEL CENTRO POBLADO DE MARCAC, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
-   "anio": 2018,
-   "estado": "En ejecución",
-   "modalidad": "Administración directa",
-   "monto": 4193230.21,
-   "avanceFisico": 50.1,
-   "inicio": "2018-08-01",
-   "fin": "2027-11-17"
-  },
-  {
    "codigo": "2385729",
    "cui": "2385729",
    "nombre": "CREACION DE LOS SERVICIOS DE INHUMACION EN EL CEMENTERIO MUNICIPAL DE INDEPENDENCIA DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
@@ -1227,13 +1203,25 @@
    "fin": "2025-08-01"
   },
   {
+   "codigo": "2382665",
+   "cui": "2382665",
+   "nombre": "MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS DE ENERGIA ELÉCTRICA EN EL CASERIO DE CHURAP DEL C.P. DE MONTERREY DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
+   "anio": 2018,
+   "estado": "Culminada",
+   "modalidad": "Administración directa,administración indirecta - por contrata",
+   "monto": 747916.73,
+   "avanceFisico": 100.0,
+   "inicio": "2018-10-01",
+   "fin": "2020-04-30"
+  },
+  {
    "codigo": "2192425",
    "cui": "2192425",
    "nombre": "MEJORAMIENTO Y AMPLIACION DE LOS SERVICIOS DE SALUD EN LA MICRORED PALMIRA, DISTRITO DE INDEPENDENCIA - HUARAZ - ANCASH",
    "anio": 2014,
    "estado": "Culminada",
    "modalidad": "Administración indirecta - ley 29230 (obras por impuestos)",
-   "monto": 12601203.87,
+   "monto": 12676140.92,
    "avanceFisico": 99.0,
    "inicio": "2014-11-22",
    "fin": "2026-02-03"
