@@ -70,7 +70,6 @@ python -m http.server 8000
 
 Para traer datos nuevos en local: `python scripts/sync.py` (todas las fuentes) o `python scripts/sync.py presupuesto` (solo una).
 
-> `scripts/generar_ejemplo.py` crea datos **inventados** solo para probar el diseño. No ejecutarlo en el repositorio publicado: sobrescribe `data/`.
 
 ## Estructura
 
