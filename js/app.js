@@ -418,7 +418,37 @@
   }
 
   /* ======================= MÓDULO: Proyectos ======================= */
-  const stProy = { desde: 2017, hasta: ANIO_ACTUAL, fase: "", q: "", ver: 10 };
+  /* ======================= paginación de listas ======================= */
+  const TAMANOS = [10, 15, 25, 50];
+  const pagina = (lista, st) => {
+    const total = Math.max(1, Math.ceil(lista.length / st.tam));
+    if (st.pag > total) st.pag = total;
+    if (st.pag < 1) st.pag = 1;
+    return lista.slice((st.pag - 1) * st.tam, st.pag * st.tam);
+  };
+  function paginador(lista, st, clave) {
+    const n = lista.length;
+    if (!n) return "";
+    const total = Math.ceil(n / st.tam), a = st.pag;
+    const ini = (a - 1) * st.tam + 1, fin = Math.min(a * st.tam, n);
+    const nums = [...new Set([1, a - 2, a - 1, a, a + 1, a + 2, total])].filter((x) => x >= 1 && x <= total).sort((x, y) => x - y);
+    let botones = "", prev = 0;
+    for (const x of nums) {
+      if (x - prev > 1) botones += '<span class="pag-sep" aria-hidden="true">…</span>';
+      botones += `<button class="pag-num${x === a ? " activo" : ""}" data-pag="${x}" data-lista="${clave}" ${x === a ? 'aria-current="page"' : ""} aria-label="Página ${x}">${x}</button>`;
+      prev = x;
+    }
+    return `<div class="pager" data-pager="${clave}">
+        <span class="pag-info">Mostrando <b>${num(ini)}–${num(fin)}</b> de <b>${num(n)}</b></span>
+        <div class="pag-botones">
+          <button class="pag-num" data-pag="${a - 1}" data-lista="${clave}" ${a === 1 ? "disabled" : ""} aria-label="Página anterior">‹ Anterior</button>
+          ${botones}
+          <button class="pag-num" data-pag="${a + 1}" data-lista="${clave}" ${a === total ? "disabled" : ""} aria-label="Página siguiente">Siguiente ›</button>
+        </div>
+        <label class="field pag-tam">Por página<select data-f="tam">${TAMANOS.map((t) => `<option value="${t}" ${t === st.tam ? "selected" : ""}>${t}</option>`).join("")}</select></label>
+      </div>`;
+  }
+  const stProy = { desde: 2017, hasta: ANIO_ACTUAL, fase: "", q: "", pag: 1, tam: 10 };
   const FASES = [
     { n: "Formulación y evaluación", corto: "En estudio", color: C.ambar, est: "warn" },
     { n: "Ejecución", corto: "En ejecución", color: C.morado, est: "neutral" },
@@ -476,7 +506,7 @@
         <h2>${ico("carpeta")} Lista de proyectos</h2>
         <p class="sub">${num(lista.length)} resultado(s). La barra muestra cuánto del costo ya se gastó.</p>
         <div class="list">
-          ${lista.slice(0, stProy.ver).map((p) => { const f = fase(p.fase); return `
+          ${pagina(lista, stProy).map((p) => { const f = fase(p.fase); return `
             <div class="item">
               <span class="item-ico" style="color:${f.color};border-color:${f.color}55">${ico("carpeta")}</span>
               <div><div class="item-title">${esc(p.nombre)}</div><div class="item-meta"><span>CUI ${esc(p.cui)}</span><span>${esc(p.funcion)}</span><span>Registrado en ${p.anio}</span></div></div>
@@ -484,7 +514,7 @@
               <div class="prog-row"><div class="prog-track"><div class="prog-fill ${p.fase === "Ejecución" ? "p" : ""}" style="width:${p.avanceFinanciero}%"></div></div><span>${pct(p.avanceFinanciero)}</span></div>
             </div>`; }).join("") || '<p class="empty">No hay proyectos con esos filtros.</p>'}
         </div>
-        ${lista.length > stProy.ver ? `<div class="more"><button class="btn" data-accion="mas-proy">Ver 10 más (${num(lista.length - stProy.ver)} restantes)</button></div>` : ""}
+        ${paginador(lista, stProy, "proy")}
         <div class="tags">${tagTipo(D.proyectos.tipo)}</div>
         ${fuente("proyectos")}
       </div>
@@ -492,7 +522,7 @@
   }
 
   /* ======================= MÓDULO: Obras ======================= */
-  const stObras = { desde: 2017, hasta: ANIO_ACTUAL, estado: "", q: "", ver: 10 };
+  const stObras = { desde: 2017, hasta: ANIO_ACTUAL, estado: "", q: "", pag: 1, tam: 10 };
   const ESTADOS_OBRA = [
     { n: "En ejecución", color: C.azul, est: "neutral", ic: "obra" },
     { n: "Plazo vencido", color: C.crit, est: "crit", ic: "reloj" },
@@ -541,7 +571,7 @@
         <h2>${ico("obra")} Lista de obras</h2>
         <p class="sub">La barra muestra el avance físico: cuánto de la obra está construido.</p>
         <div class="list">
-          ${lista.slice(0, stObras.ver).map((o) => {
+          ${pagina(lista, stObras).map((o) => {
             const e = ESTADOS_OBRA.find((x) => x.n === o.estado) || ESTADOS_OBRA[0];
             const dias = o.fin ? diasEntre(o.fin, hoyISO()) : 0;
             return `<div class="item">
@@ -553,14 +583,14 @@
             </div>`;
           }).join("") || '<p class="empty">No hay obras con esos filtros.</p>'}
         </div>
-        ${lista.length > stObras.ver ? `<div class="more"><button class="btn" data-accion="mas-obras">Ver 10 más (${num(lista.length - stObras.ver)} restantes)</button></div>` : ""}
+        ${paginador(lista, stObras, "obras")}
         ${fuente("obras")}
       </div>
       ${pie()}`;
   }
 
   /* ======================= MÓDULO: Contrataciones ======================= */
-  const stCont = { desde: 2018, hasta: ANIO_ACTUAL, objeto: "", q: "", ver: 15 };
+  const stCont = { desde: 2018, hasta: ANIO_ACTUAL, objeto: "", q: "", pag: 1, tam: 15 };
   const COLOR_OBJETO = { "Bien": C.verde, "Servicio": C.morado, "Obra": C.ambar, "Consultoría de obra": C.azul };
   function vContrataciones() {
     const [d, h] = rangoEfectivo("contrataciones", stCont);
@@ -616,9 +646,9 @@
           <p class="sub">Los más recientes primero.</p>
           <div class="tbl-wrap"><table class="tabla-procesos">
             <thead><tr><th>Fecha</th><th>Qué se contrató</th><th>Tipo</th><th>Estado</th><th class="num">Monto</th></tr></thead>
-            <tbody>${lista.slice(0, stCont.ver).map((c) => `<tr data-tip="${esc(`${c.objeto} · ${c.proveedor}`)}"><td style="white-space:nowrap">${fechaCorta(c.fecha)}</td><td><span class="clamp3" title="${esc(c.descripcion)}">${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.descripcion)}</a>` : esc(c.descripcion)}</span><div class="item-meta">${esc(c.proveedor)}</div></td><td>${esc(c.objeto)}</td><td>${estadoChip(c.estado === "Desierto" || c.estado === "Sin resultado publicado" ? "warn" : c.estado === "Contratado" ? "ok" : "neutral", c.estado)}</td><td class="num">${c.monto ? soles(c.monto) : '<span class="item-meta">Por definir</span>'}</td></tr>`).join("") || '<tr><td colspan="5" class="empty">Sin procesos con esos filtros.</td></tr>'}</tbody>
+            <tbody>${pagina(lista, stCont).map((c) => `<tr data-tip="${esc(`${c.objeto} · ${c.proveedor}`)}"><td style="white-space:nowrap">${fechaCorta(c.fecha)}</td><td><span class="clamp3" title="${esc(c.descripcion)}">${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.descripcion)}</a>` : esc(c.descripcion)}</span><div class="item-meta">${esc(c.proveedor)}</div></td><td>${esc(c.objeto)}</td><td>${estadoChip(c.estado === "Desierto" || c.estado === "Sin resultado publicado" ? "warn" : c.estado === "Contratado" ? "ok" : "neutral", c.estado)}</td><td class="num">${c.monto ? soles(c.monto) : '<span class="item-meta">Por definir</span>'}</td></tr>`).join("") || '<tr><td colspan="5" class="empty">Sin procesos con esos filtros.</td></tr>'}</tbody>
           </table></div>
-          ${lista.length > stCont.ver ? `<div class="more"><button class="btn" data-accion="mas-cont">Ver 15 más (${num(lista.length - stCont.ver)} restantes)</button></div>` : ""}
+          ${paginador(lista, stCont, "cont")}
         </div>
       </div>
       <div class="tags">${tagTipo(D.contrataciones.tipo)}</div>
@@ -1336,20 +1366,25 @@
     const f = e.target.dataset.f, st = RUTAS[rutaActual()][1];
     if (!f || !st) return;
     const v = e.target.value;
-    st[f] = ["desde", "hasta", "anio"].includes(f) ? Number(v) : v;
+    st[f] = ["desde", "hasta", "anio", "tam"].includes(f) ? Number(v) : v;
     if (f === "desde" && st.hasta < st.desde) st.hasta = st.desde;
     if (f === "hasta" && st.desde > st.hasta) st.desde = st.hasta;
-    if ("ver" in st) st.ver = st === stCont ? 15 : 10;
+    if ("pag" in st) st.pag = 1;
     if (e.target.type === "search") { clearTimeout(tBusq); tBusq = setTimeout(() => render({ mantenerFoco: true }), 200); } else render({ mantenerFoco: true });
   });
   vista.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
-    if (b.dataset.estado != null) { stObras.estado = b.dataset.estado; stObras.ver = 10; render(); }
+    if (b.dataset.estado != null) { stObras.estado = b.dataset.estado; stObras.pag = 1; render(); }
     const acc = b.dataset.accion;
-    if (acc === "mas-proy") { stProy.ver += 10; render(); }
-    if (acc === "mas-obras") { stObras.ver += 10; render(); }
-    if (acc === "mas-cont") { stCont.ver += 15; render(); }
+    if (b.dataset.pag && !b.disabled) {
+      const st = { proy: stProy, obras: stObras, cont: stCont }[b.dataset.lista];
+      if (st) {
+        st.pag = Number(b.dataset.pag); render();
+        const caja = vista.querySelector(`[data-pager="${b.dataset.lista}"]`)?.closest(".card");
+        if (caja) caja.scrollIntoView({ behavior: reducirMovimiento ? "auto" : "smooth", block: "start" });
+      }
+    }
     if (b.dataset.ver && mapa) { const [la, lo] = b.dataset.ver.split(",").map(Number); mapa.setView([la, lo], 17); document.getElementById("mapa").scrollIntoView({ behavior: reducirMovimiento ? "auto" : "smooth", block: "center" }); mapa.eachLayer((l) => { if (l.getLatLng && Math.abs(l.getLatLng().lat - la) < 1e-7 && Math.abs(l.getLatLng().lng - lo) < 1e-7) l.openPopup(); }); }
   });
   window.addEventListener("hashchange", () => { cerrarMenu(); render({ animar: true }); window.scrollTo(0, 0); vista.focus({ preventScroll: true }); });
