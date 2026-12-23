@@ -1,45 +1,91 @@
-# Independencia en cifras (demo académica)
+# Independencia en cifras
 
-Página pública que resume, en lenguaje simple, el presupuesto, los proyectos, las obras y las contrataciones de la Municipalidad Distrital de Independencia (Huaraz, Áncash), con datos de portales públicos del Estado. **No es un sitio oficial.**
+Portal ciudadano que muestra, en un solo lugar y en lenguaje simple, la **gestión** y la **salud** del distrito de Independencia (Huaraz, Áncash; ubigeo 020105), con datos abiertos del Estado peruano.
+
+- Sitio publicado: https://independencia-en-cifras.vercel.app/
+- Desarrollado en la Dirección de Innovación y Transferencia Tecnológica (DITT) de la UNASAM.
+- **No es un sitio oficial de la municipalidad**: solo reúne y explica datos públicos, con su fuente y su fecha.
 
 ## Cómo funciona
 
 ```
-Portales públicos (MEF, OECE, Contraloría)
-        │  una vez por semana, automático (GitHub Actions)
+Datos abiertos del Estado (MEF, OECE, MINSA, INS)
+        │  cada lunes, automático (GitHub Actions)
         ▼
 scripts/sync.py ──► data/*.json ──► git push ──► Vercel publica la página
 ```
 
-- La página **no tiene botón "actualizar"**: muestra "Datos al …" y "Próxima actualización: …" (lo lee de `data/meta.json`).
-- Si una fuente falla, se conserva su último archivo bueno y su fecha de corte.
-- Cada dato se marca como **real** o **de ejemplo**.
-- Si el usuario elige un año anterior al que tiene la fuente (por ejemplo, 2017 en contrataciones, que empieza en 2018), la página muestra una nota informativa y usa los datos desde el primer año disponible.
+- No hay servidor ni base de datos: la página es HTML, CSS y JavaScript que lee los archivos de `data/`.
+- No hay botón "actualizar": cada página muestra "Datos al …" y la próxima actualización (sale de `data/meta.json`).
+- Si una fuente falla, se conserva su último dato bueno y su fecha de corte; las demás se actualizan igual.
+- **No se necesita ninguna contraseña ni clave**: todas las fuentes son públicas.
 
-## Estructura
+## Secciones
 
-| Ruta | Qué es |
-|---|---|
-| `index.html`, `css/`, `js/app.js` | La página (HTML, CSS y JS sin librerías) |
-| `data/*.json` | Datos que lee la página |
-| `scripts/sync.py` | Trae los datos públicos (se ejecuta cada semana) |
-| `scripts/generar_ejemplo.py` | Crea datos de ejemplo para probar la interfaz |
-| `.github/workflows/sync.yml` | Programa la actualización semanal |
+**Gestión municipal:** Resumen · Presupuesto y gasto · Proyectos de inversión · Obras · Contrataciones · Indicadores (KPI-01 a KPI-04) · Verifícalo tú mismo · Glosario.
 
-## Probar en tu computadora (VS Code)
+**Independencia Salud:** Resumen · Anemia infantil · Establecimientos de salud (mapa) · Gasto municipal en salud · Infecciones respiratorias · Nutrición infantil · Defunciones · Temas de salud · Cómo leer los datos · Fuentes · Glosario.
+
+## Fuentes
+
+| Dato | Fuente | Cómo llega | Script |
+|---|---|---|---|
+| Presupuesto y gasto (desde 2018) | MEF – Consulta Amigable (datos abiertos) | Automática | `scripts/fuente_mef.py` |
+| Proyectos y obras | MEF – Banco de Inversiones (Invierte.pe) | Automática | `scripts/fuente_invierte.py` |
+| Contrataciones | OECE – SEACE, estándar OCDS (vía Open Contracting Partnership) | Automática | `scripts/fuente_oece.py` |
+| Establecimientos de salud | MINSA – IPRESS (SUSALUD) | Automática | `scripts/fuente_ipress.py` |
+| Infecciones respiratorias (IRA) | MINSA – CDC | Automática | `scripts/fuente_iras.py` |
+| Gasto municipal en salud | MEF – función Salud del presupuesto | Automática | (sale de presupuesto) |
+| Indicadores KPI-02 a KPI-04 | MEF – Programa de Incentivos | Manual, una vez al año | `data/fuentes/pi_AAAA.json` |
+| Nutrición infantil | INS – SIEN-HIS, Excel "Indicadores Niños" | **Manual, cada mes** | `scripts/fuente_sien.py` |
+| Defunciones | MINSA – SINADEF | **Manual, cuando se actualice** | `scripts/fuente_sinadef.py` |
+
+Hay otros distritos llamados Independencia (Lima, Ica, Ayacucho): los scripts filtran por ubigeo o por Áncash/Huaraz para no mezclarlos.
+
+## Mantenimiento
+
+**Cada semana:** nada. La actualización corre sola los lunes. Para revisarla: pestaña **Actions** del repositorio → "Actualizar datos (semanal)" debe salir en verde. Para forzarla: **Run workflow**.
+
+**Cada mes – nutrición (INS):** el INS cambia el enlace cada mes, por eso se carga a mano.
+1. Descargar de gob.pe el Excel "Indicadores Niños – <mes> <año> (Base de Datos HIS-Minsa)".
+2. Guardarlo en la carpeta `insumos/` (no se sube a GitHub).
+3. Ejecutar `python scripts/fuente_sien.py insumos/archivo.xlsx` y luego `python scripts/sync.py`.
+4. Subir los cambios (`git add data/ && git commit -m "Nutrición <mes>" && git push`).
+
+**Defunciones (SINADEF):** el MINSA bloquea la descarga desde servidores fuera del Perú.
+1. Descargar el archivo del SINADEF desde la Plataforma Nacional de Datos Abiertos en una computadora local.
+2. Guardarlo en `insumos/` y ejecutar `python scripts/fuente_sinadef.py insumos/archivo.csv`, luego `python scripts/sync.py`.
+3. Subir los cambios como en el paso anterior.
+
+**Si algo falla:** abrir la ejecución en Actions; el registro indica qué fuente falló y por qué. La página sigue mostrando el último dato bueno.
+
+## Probar en tu computadora
 
 ```bash
+pip install requests beautifulsoup4
 python -m http.server 8000
 # abrir http://localhost:8000
 ```
 (Con doble clic en `index.html` no carga: el navegador bloquea la lectura de los JSON.)
 
-## Módulos
+Para traer datos nuevos en local: `python scripts/sync.py` (todas las fuentes) o `python scripts/sync.py presupuesto` (solo una).
 
-Inicio · Presupuesto y gasto · Proyectos de inversión · Obras · Contrataciones · Indicadores (KPI-01 a KPI-04; en `data/indicadores.json` el campo `antes` dice su código en el tablero anterior) · Verifícalo tú mismo · Glosario
+> `scripts/generar_ejemplo.py` crea datos **inventados** solo para probar el diseño. No ejecutarlo en el repositorio publicado: sobrescribe `data/`.
+
+## Estructura
+
+| Ruta | Qué es |
+|---|---|
+| `index.html`, `css/`, `js/app.js` | La página (sin librerías, salvo Leaflet para el mapa) |
+| `data/*.json` | Datos que lee la página |
+| `data/fuentes/` | Datos intermedios por año y cargas manuales |
+| `scripts/` | Scripts que traen y procesan cada fuente |
+| `.github/workflows/sync.yml` | Programa la actualización semanal |
+| `insumos/` | Archivos descargados a mano (ignorado por git) |
 
 ## Pendiente
 
-- [ ] Implementar cada fuente en `scripts/sync.py` (ver la lista al inicio del archivo).
-- [ ] Confirmar el ubigeo y desde qué año tiene datos cada fuente (`data/meta.json` → `desde`).
-- [ ] Verificar los enlaces de "Verifícalo tú mismo" para que lleguen directo a Independencia.
+- [ ] Contrastar con su tablero oficial: infecciones respiratorias 2024, anemia de 6 a 35 meses 2026 y defunciones 2023.
+- [ ] Confirmar con la municipalidad las metas de los KPI-01 y KPI-02.
+- [ ] Dominio propio institucional y registro del software en Indecopi.
+- [ ] Nuevos temas cuando el Estado publique datos por distrito (vacunación, nacimientos, atenciones).
