@@ -59,6 +59,23 @@ Hay otros distritos llamados Independencia (Lima, Ica, Ayacucho): los scripts fi
 
 **Si algo falla:** abrir la ejecución en Actions; el registro indica qué fuente falló y por qué. La página sigue mostrando el último dato bueno.
 
+## Traspaso a otra cuenta
+
+**1. GitHub (lo hace el dueño actual del repositorio)**
+1. Si el destino es una organización, el dueño actual debe ser miembro de ella con permiso para crear repositorios.
+2. En el repositorio: **Settings** → al final de la página, **Danger zone** → **Transfer ownership**.
+3. Escribir el nombre de la cuenta u organización de destino y confirmar. Si el destino es una cuenta personal, esa cuenta acepta la transferencia desde el correo que le llega.
+4. En la pestaña **Actions** del repositorio ya transferido, abrir "Actualizar datos (semanal)" y pulsar **Run workflow** para probar. Si Actions aparece desactivado, activarlo ahí mismo.
+
+El código, los datos, el historial y la actualización semanal se transfieren juntos. No hay contraseñas ni claves que entregar.
+
+**2. Vercel (lo hace la nueva cuenta)**
+1. Entrar a https://vercel.com con la cuenta de GitHub que recibió el repositorio.
+2. **Add New…** → **Project** → elegir `independencia-en-cifras` → **Deploy**. No hay que configurar nada: es una página estática.
+3. Vercel da una dirección propia en un minuto. Un dominio propio se agrega en **Settings → Domains** del proyecto.
+4. Desde ese momento, cada actualización de los lunes se publica sola.
+5. El dueño anterior elimina su proyecto en Vercel para que no queden dos versiones publicadas.
+
 ## Probar en tu computadora
 
 ```bash
