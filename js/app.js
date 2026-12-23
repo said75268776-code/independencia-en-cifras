@@ -705,6 +705,10 @@
 
   /* ======================= MÓDULO: Glosario ======================= */
   const GLOSARIO = [
+    ["MEF (Ministerio de Economía y Finanzas)", "El ministerio que administra el presupuesto del Estado. Publica cuánto tiene y cuánto gasta cada municipalidad, sus proyectos de inversión y el Programa de Incentivos."],
+    ["Consulta Amigable", "Herramienta del MEF para ver el presupuesto y el gasto de cualquier entidad pública, día a día. De ahí sale el módulo de Presupuesto."],
+    ["Invierte.pe", "Sistema del MEF donde se registran todos los proyectos de inversión pública, con su costo, su estado y su avance. De ahí salen los módulos de Proyectos y Obras."],
+    ["Ubigeo", "Código del INEI que identifica cada lugar del Perú. El del distrito de Independencia (Huaraz) es 020105; con él se filtran los datos para no mezclarlos con otros distritos del mismo nombre."],
     ["PIA (Presupuesto Institucional de Apertura)", "Es el presupuesto con el que la municipalidad empieza el año, aprobado antes del 1 de enero.", "Es como el sueldo que sabes que vas a recibir al inicio del año."],
     ["PIM (Presupuesto Institucional Modificado)", "Es el presupuesto actualizado: el PIA más las transferencias y cambios que llegan durante el año. Con él se mide cuánto se ha gastado.", "Si a tu sueldo le sumas un bono, el total es tu PIM."],
     ["Devengado", "Es el gasto ya realizado: la municipalidad recibió el bien, el servicio o el avance de obra y reconoce que debe pagarlo. Es la cifra que se usa para decir «cuánto se gastó».", "Compraste algo y ya te lo entregaron, aunque el pago salga después."],
@@ -1212,6 +1216,10 @@
   }
 
   const GLOSARIO_SALUD = [
+    ["MINSA (Ministerio de Salud)", "El ministerio que dirige la salud pública en el país. Publica en datos abiertos los establecimientos, las defunciones y la vigilancia de enfermedades."],
+    ["INS (Instituto Nacional de Salud)", "Organismo del MINSA que, entre otras tareas, vigila el estado nutricional de niños y gestantes. Publica cada cierto tiempo el Excel de nutrición y anemia por distrito."],
+    ["CDC (Centro Nacional de Epidemiología)", "Centro Nacional de Epidemiología, Prevención y Control de Enfermedades del MINSA. Registra cada semana los casos de enfermedades como las infecciones respiratorias."],
+    ["SUSALUD", "Superintendencia Nacional de Salud: supervisa a los establecimientos y lleva el registro oficial de IPRESS que usa el mapa."],
     ["Anemia", "Falta de hemoglobina en la sangre. En bebés afecta el crecimiento, la energía y el aprendizaje.", "Por eso se da hierro (gotas o jarabe) desde los 4 meses."],
     ["Hemoglobina", "Proteína de la sangre que lleva el oxígeno. Si está baja, hay anemia."],
     ["Tamizaje de hemoglobina", "Análisis rápido (una gota de sangre del dedo o talón) que se hace en el centro de salud para saber si el niño tiene anemia."],
