@@ -85,7 +85,7 @@ Para traer datos nuevos en local: `python scripts/sync.py` (todas las fuentes) o
 
 ## Pendiente
 
-- [ ] Contrastar con su tablero oficial: infecciones respiratorias 2024, anemia de 6 a 35 meses 2026 y defunciones 2023.
+- [x] Cifras de salud recontadas con los archivos oficiales el 23 de diciembre de 2026: infecciones respiratorias (2018–2025), nutrición y anemia (septiembre de 2026) y defunciones (2018–2024). Todas coinciden.
 - [ ] Confirmar con la municipalidad las metas de los KPI-01 y KPI-02.
 - [ ] Dominio propio institucional y registro del software en Indecopi.
 - [ ] Nuevos temas cuando el Estado publique datos por distrito (vacunación, nacimientos, atenciones).

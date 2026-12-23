@@ -762,12 +762,13 @@
       mide: "Casos notificados de infecciones respiratorias agudas (IRA) y de neumonías en menores de 5 años y mayores de 60, por semana epidemiológica.",
       importa: "Sirve como alerta temprana, por ejemplo en temporada de heladas o de lluvias, cuando suben los casos en niños y adultos mayores.",
       quien: "Solo cuenta a quienes llegaron a atenderse y fueron notificados. El distrito registrado es el «lugar probable de infección», que no siempre coincide con donde vive la persona.",
-      fuente: "MINSA – CDC, datos abiertos de vigilancia de IRA", url: "https://www.datosabiertos.gob.pe/dataset/vigilancia-epidemiologica-de-infecciones-respiratorias-agudas-ira", frecuencia: "Semanal", pasos: 2 },
+      fuente: "MINSA – CDC, datos abiertos de vigilancia de IRA", url: "https://www.datosabiertos.gob.pe/dataset/vigilancia-epidemiologica-de-infecciones-respiratorias-agudas-ira", frecuencia: "Semanal", pasos: 2, validado: true,
+      verificado: "Recontado el 23 de diciembre de 2026 con el archivo oficial del CDC (datos_abiertos_vigilancia_iras_2000_2025.csv): coinciden, año por año de 2018 a 2025, los casos de IRA, las neumonías y las defunciones del ubigeo 020105." },
     { id: "nutricion", ic: "corazon", titulo: "Nutrición infantil", corto: "Desnutrición crónica, anemia y sobrepeso en menores de 5 años.",
       mide: "Porcentaje de niños menores de 5 años con desnutrición crónica (talla baja para su edad), desnutrición aguda, sobrepeso y anemia.",
       importa: "La desnutrición y la anemia en los primeros años dejan secuelas en el crecimiento y el aprendizaje que no se recuperan después.",
       quien: "Son niños atendidos en los establecimientos del MINSA del distrito. Puede incluir a vecinos de Huaraz u otros distritos y no incluye a quienes se atienden en EsSalud o en clínicas.",
-      fuente: "INS – SIEN-HIS, Excel «Indicadores Niños» (Base de Datos HIS-Minsa)", url: "https://www.gob.pe/institucion/ins/informes-publicaciones", frecuencia: "Mensual (acumulado del año)", pasos: 2, manual: true },
+      fuente: "INS – SIEN-HIS, Excel «Indicadores Niños» (Base de Datos HIS-Minsa)", url: "https://www.gob.pe/institucion/ins/informes-publicaciones", frecuencia: "Mensual (acumulado del año)", pasos: 2, manual: true, validado: true },
     { id: "vacunas", sinArchivo: "Solo tablero", ic: "check", titulo: "Vacunación", corto: "Niños con el esquema regular de vacunas completo.",
       mide: "Porcentaje de niños que recibieron todas las vacunas que les tocan para su edad (esquema regular).",
       importa: "Una cobertura baja deja al distrito expuesto a brotes de sarampión, tos convulsiva u otras enfermedades prevenibles.",
@@ -790,7 +791,8 @@
       mide: "Número de fallecimientos de personas que vivían en el distrito, registrados con certificado de defunción, por año, sexo y grupo de edad.",
       importa: "Ayuda a ver a qué edad fallece la población, cuántas muertes son por causas externas (accidentes, violencia) y a detectar aumentos inusuales.",
       quien: "Se cuenta por el domicilio de la persona fallecida, aunque haya muerto en un hospital de Huaraz u otro lugar. Solo incluye defunciones con certificado en el SINADEF; los últimos meses se completan con retraso.",
-      fuente: "MINSA – SINADEF (datos abiertos)", url: "https://www.datosabiertos.gob.pe/dataset/informaci%C3%B3n-de-fallecidos-del-sistema-inform%C3%A1tico-nacional-de-defunciones-sinadef-ministerio", frecuencia: "Mensual (se toma semanal)", pasos: 2 },
+      fuente: "MINSA – SINADEF (datos abiertos)", url: "https://www.datosabiertos.gob.pe/dataset/informaci%C3%B3n-de-fallecidos-del-sistema-inform%C3%A1tico-nacional-de-defunciones-sinadef-ministerio", frecuencia: "Mensual (se toma semanal)", pasos: 2, validado: true,
+      verificado: "Recontado el 23 de diciembre de 2026 con el archivo oficial del SINADEF: coinciden, año por año de 2018 a 2024, las defunciones de personas con domicilio en el distrito." },
     { id: "atenciones", sinArchivo: "Solo tablero", ic: "barras", titulo: "Atenciones y enfermedades frecuentes", corto: "Principales motivos de consulta.",
       mide: "Las enfermedades y motivos de consulta más frecuentes en los establecimientos del distrito (morbilidad en consulta externa).",
       importa: "Muestra qué problemas de salud llevan más a la gente al centro de salud.",
@@ -811,8 +813,11 @@
   const DATOS_TEMA = { gasto: salPres, vigilancia: () => (D.vigilancia?.anios ? D.vigilancia : null), nutricion: () => (D.nutricion?.anios ? D.nutricion : null), defunciones: () => (D.defunciones?.anios ? D.defunciones : null) };
   const conDatos = (t) => !!(DATOS_TEMA[t.id] && DATOS_TEMA[t.id]());
   const pasosDe = (t) => (conDatos(t) && !t.manual ? Math.max(t.pasos, 3) : t.pasos);
+  // "validado": las cifras ya se compararon con la fuente oficial (último paso), aunque la carga sea manual
+  const hecho = (t, i) => i < pasosDe(t) || (!!t.validado && conDatos(t) && i === PASOS.length - 1);
+  const hechos = (t) => PASOS.filter((_, i) => hecho(t, i)).length;
   // Sin datos: "Solo tablero" (el Estado no publica archivo por distrito) o el estado propio del tema
-  const estadoTema = (t) => (conDatos(t) ? (pasosDe(t) >= 4 ? "Con datos" : "Con datos · en validación") : t.sinArchivo || "En verificación");
+  const estadoTema = (t) => (conDatos(t) ? (pasosDe(t) >= 4 || (t.validado && conDatos(t)) ? "Con datos" : "Con datos · en validación") : t.sinArchivo || "En verificación");
   function temaCard(t) {
     return `<a class="card prox prox-link" href="#salud-tema-${t.id}"><span class="q-ico">${ico(t.ic)}</span><div><h2>${esc(t.titulo)} <span class="tag ${conDatos(t) ? "tag-real" : ""}">${estadoTema(t)}</span></h2><p class="sub" style="margin:4px 0 0">${esc(t.corto)}</p><div class="fuente-line" style="margin-top:8px">Fuente: ${esc(t.fuente)}</div><span class="prox-ir">Ver módulo →</span></div></a>`;
   }
@@ -1024,7 +1029,7 @@
       <div class="grid grid-hero">
         <div class="card card-salud">
           <div class="hero">
-            ${anillo({ pct: (pasosDe(t) / PASOS.length) * 100, tam: 150, grosor: 10, color: "#38bdf8", dentro: `<span class="big" style="font-size:26px">${pasosDe(t)}/${PASOS.length}</span><span class="small">pasos</span>`, etiqueta: `${pasosDe(t)} de ${PASOS.length} pasos de conexión` })}
+            ${anillo({ pct: (hechos(t) / PASOS.length) * 100, tam: 150, grosor: 10, color: "#38bdf8", dentro: `<span class="big" style="font-size:26px">${hechos(t)}/${PASOS.length}</span><span class="small">pasos</span>`, etiqueta: `${hechos(t)} de ${PASOS.length} pasos de conexión` })}
             <div>
               <p class="plain"><b class="c">¿Qué mide?</b> ${esc(t.mide)}</p>
               <p class="sub" style="margin-top:8px"><b>¿Por qué importa?</b> ${esc(t.importa)}</p>
@@ -1048,7 +1053,7 @@
       ${pie()}`;
   }
 
-  const pasosLista = (t) => `<ul class="pasos">${PASOS.map((p, i) => `<li class="${i < pasosDe(t) ? "hecho" : ""}"><span class="paso-ico" aria-hidden="true">${i < pasosDe(t) ? "✓" : i + 1}</span>${esc(p)}<span class="sr-only">${i < pasosDe(t) ? " (hecho)" : " (pendiente)"}</span></li>`).join("")}</ul>`;
+  const pasosLista = (t) => `<ul class="pasos">${PASOS.map((p, i) => `<li class="${hecho(t, i) ? "hecho" : ""}"><span class="paso-ico" aria-hidden="true">${hecho(t, i) ? "✓" : i + 1}</span>${esc(p)}<span class="sr-only">${hecho(t, i) ? " (hecho)" : " (pendiente)"}</span></li>`).join("")}</ul>`;
   const bloqueQuien = (t, extra = "") => `<div class="info section"><div><b>¿De quién son estos datos?</b><br>${esc(t.quien)} ${extra}<a href="#salud-leer">Más sobre cómo leerlos →</a></div></div>`;
   const bloqueVerificacion = (t) => `<div class="grid grid-2 section">
         <div class="card"><h2>${ico("check")} Avance de la verificación</h2>${pasosLista(t)}<p class="sub" style="margin-top:10px">${t.verificado ? esc(t.verificado) : "Falta comparar estas cifras con la fuente oficial. Si encuentras una diferencia, avísanos."}</p></div>
@@ -1145,7 +1150,7 @@
       </div>
       ${bloqueQuien(t, "Se cuenta por el distrito del establecimiento de salud, no por el domicilio del niño. ")}
       <div class="grid grid-2 section">
-        <div class="card"><h2>${ico("check")} Avance de la verificación</h2>${pasosLista(t)}<p class="sub" style="margin-top:10px">Las cifras salen del Excel oficial del INS (${esc(d.archivo || "Indicadores Niños")}). Aún no se descarga sola: cuando el INS publique un mes nuevo, se procesa con <code>scripts/fuente_sien.py</code>.</p></div>
+        <div class="card"><h2>${ico("check")} Avance de la verificación</h2>${pasosLista(t)}<p class="sub" style="margin-top:10px">Las cifras salen del Excel oficial del INS (${esc(d.archivo || "Indicadores Niños")}). El 23 de diciembre de 2026 se revisaron fila por fila con el Excel de septiembre de 2026 y coinciden la anemia y la desnutrición crónica. Aún no se descarga sola: cuando el INS publique un mes nuevo, se procesa con <code>scripts/fuente_sien.py</code>.</p></div>
         <div class="card link-card card-salud"><h2>${ico("enlace")} Verifícalo en la fuente</h2><p class="what">${esc(t.fuente)}. Busca la hoja «Anemia 6-35m x DISTRITO» o «EN 0-59m x DISTRITO» y la fila de ubigeo 20105.</p><a class="btn btn-c" href="${esc(t.url)}" target="_blank" rel="noopener">Abrir publicaciones del INS ${ico("enlace")}</a></div>
       </div>
       ${pie()}`;
