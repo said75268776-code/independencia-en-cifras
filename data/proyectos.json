@@ -81,6 +81,19 @@
    "beneficiarios": 824
   },
   {
+   "cui": "2729213",
+   "nombre": "AMPLIACION DE LOS SERVICIOS DE PROTECCIÓN EN RIBERAS DE RÍO VULNERABLES ANTE EL PELIGRO EN LA MARGEN DERECHA DEL RÍO SANTA DESDE EL JR. LOS LIBERTADORES HASTA EL PASAJE BELÉN EN EL BARRIO PATAY BAJO, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "funcion": "Orden público y seguridad",
+   "anio": 2026,
+   "fase": "Ejecución",
+   "costo": 3481165.74,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 133
+  },
+  {
    "cui": "2733758",
    "nombre": "MEJORAMIENTO DEL SERVICIO DE AGUA POTABLE RURAL Y MEJORAMIENTO Y AMPLIACION DEL SERVICIO DE SANEAMIENTO - ALCANTARILLADO SANITARIO RURAL EN EL CASERIO DE TINYASH CENTRO POBLADO DE CHONTAYOC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
    "funcion": "Saneamiento",
@@ -152,10 +165,10 @@
    "anio": 2026,
    "fase": "Ejecución",
    "costo": 2515060.54,
-   "devengadoAcum": 413272.8,
-   "avanceFinanciero": 16.4,
+   "devengadoAcum": 632398.55,
+   "avanceFinanciero": 25.1,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 413272.8,
+   "devengadoAnio": 632398.55,
    "beneficiarios": 332
   },
   {
@@ -196,6 +209,19 @@
    "tipo": "Proyecto de inversion",
    "devengadoAnio": 0.0,
    "beneficiarios": 73
+  },
+  {
+   "cui": "2747666",
+   "nombre": "AMPLIACION DEL SERVICIO DE MOVILIDAD URBANA EN EL PSJE. VIRGEN DE ASUNCION DEL BARRIO DE COCHAC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "funcion": "Transporte",
+   "anio": 2026,
+   "fase": "Formulación y evaluación",
+   "costo": 2348073.72,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 95504
   },
   {
    "cui": "2731838",
@@ -328,17 +354,17 @@
    "beneficiarios": 0
   },
   {
-   "cui": "2729213",
-   "nombre": "AMPLIACION DE LOS SERVICIOS DE PROTECCIÓN EN RIBERAS DE RÍO VULNERABLES ANTE EL PELIGRO EN LA MARGEN DERECHA DEL RÍO SANTA DESDE EL JR. LOS LIBERTADORES HASTA EL PASAJE BELÉN EN EL BARRIO PATAY BAJO, DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "funcion": "Orden público y seguridad",
+   "cui": "2748514",
+   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN EL PASAJE 15 DE SETIEMBRE DEL CASERIO DE LLACTASH DEL CENTRO POBLADO DE MONTERREY DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "funcion": "Transporte",
    "anio": 2026,
-   "fase": "Ejecución",
-   "costo": 1326437.23,
+   "fase": "Formulación y evaluación",
+   "costo": 1238433.19,
    "devengadoAcum": 0.0,
    "avanceFinanciero": 0.0,
    "tipo": "Proyecto de inversion",
    "devengadoAnio": 0.0,
-   "beneficiarios": 133
+   "beneficiarios": 125
   },
   {
    "cui": "2747652",
@@ -378,6 +404,19 @@
    "tipo": "Proyecto de inversion",
    "devengadoAnio": 0.0,
    "beneficiarios": 248
+  },
+  {
+   "cui": "2747764",
+   "nombre": "CREACION DE LOS SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN EL PARQUE LAS MARGARITAS DEL BARRIO NICRUPAMPA DEL DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "funcion": "Vivienda y desarrollo urbano",
+   "anio": 2026,
+   "fase": "Formulación y evaluación",
+   "costo": 1159686.33,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 95506
   },
   {
    "cui": "2744807",
@@ -432,6 +471,19 @@
    "beneficiarios": 0
   },
   {
+   "cui": "2729731",
+   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VÍAS LOCALES DEL PASAJE ARTESONRAJU, HUAYHUASH Y CHACRARAJU DEL BARRIO LOS OLIVOS DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "funcion": "Transporte",
+   "anio": 2026,
+   "fase": "Ejecución",
+   "costo": 1044647.78,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 122
+  },
+  {
    "cui": "2741360",
    "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VIAS LOCALES DEL SECTOR ASOCIACION DE MORADORES YANOC RURI DEL BARRIO DE CHEQUIO DEL DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
    "funcion": "Transporte",
@@ -443,19 +495,6 @@
    "tipo": "Proyecto de inversion",
    "devengadoAnio": 0.0,
    "beneficiarios": 191
-  },
-  {
-   "cui": "2729731",
-   "nombre": "CREACION DEL SERVICIO DE MOVILIDAD URBANA EN LAS VÍAS LOCALES DEL PASAJE ARTESONRAJU, HUAYHUASH Y CHACRARAJU DEL BARRIO LOS OLIVOS DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "funcion": "Transporte",
-   "anio": 2026,
-   "fase": "Ejecución",
-   "costo": 948916.91,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
-   "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
-   "beneficiarios": 122
   },
   {
    "cui": "2724714",
@@ -737,10 +776,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 8296705.69,
-   "devengadoAcum": 2662386.26,
-   "avanceFinanciero": 32.1,
+   "devengadoAcum": 3388348.32,
+   "avanceFinanciero": 40.8,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 2662386.26,
+   "devengadoAnio": 3388348.32,
    "beneficiarios": 320
   },
   {
@@ -815,10 +854,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 3551961.66,
-   "devengadoAcum": 2349804.03,
-   "avanceFinanciero": 66.2,
+   "devengadoAcum": 2386119.26,
+   "avanceFinanciero": 67.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 2307804.03,
+   "devengadoAnio": 2344119.26,
    "beneficiarios": 290
   },
   {
@@ -828,10 +867,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 3055227.69,
-   "devengadoAcum": 1026623.36,
-   "avanceFinanciero": 33.6,
+   "devengadoAcum": 2564737.67,
+   "avanceFinanciero": 83.9,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1026623.36,
+   "devengadoAnio": 2564737.67,
    "beneficiarios": 510
   },
   {
@@ -846,6 +885,19 @@
    "tipo": "Proyecto de inversion",
    "devengadoAnio": 0.0,
    "beneficiarios": 2736
+  },
+  {
+   "cui": "2710261",
+   "nombre": "CREACION DE LOS SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN LA PLAZA DEL CENTRO POBLADO HUANCHAC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
+   "funcion": "Vivienda y desarrollo urbano",
+   "anio": 2025,
+   "fase": "Ejecución",
+   "costo": 2578423.19,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 2348
   },
   {
    "cui": "2705886",
@@ -872,19 +924,6 @@
    "tipo": "Proyecto de inversion",
    "devengadoAnio": 0.0,
    "beneficiarios": 57
-  },
-  {
-   "cui": "2710261",
-   "nombre": "CREACION DE LOS SERVICIOS DE ESPACIOS PÚBLICOS URBANOS EN LA PLAZA DEL CENTRO POBLADO HUANCHAC DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
-   "funcion": "Vivienda y desarrollo urbano",
-   "anio": 2025,
-   "fase": "Ejecución",
-   "costo": 2110517.72,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
-   "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
-   "beneficiarios": 2348
   },
   {
    "cui": "2715601",
@@ -1088,10 +1127,10 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 1210342.47,
-   "devengadoAcum": 324249.18,
-   "avanceFinanciero": 26.8,
+   "devengadoAcum": 599610.16,
+   "avanceFinanciero": 49.5,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 324249.18,
+   "devengadoAnio": 599610.16,
    "beneficiarios": 1030
   },
   {
@@ -1140,6 +1179,19 @@
    "anio": 2025,
    "fase": "Ejecución",
    "costo": 1180645.15,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Inversiones ioarr",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 0
+  },
+  {
+   "cui": "2701764",
+   "nombre": "CONSTRUCCION DE COBERTURA Y TRIBUNA Y/O PALCO EN EL(LA) LOSA DEPORTIVA MULTIFUNCIONAL DEL CASERÍO CACHIPAMPA SECTOR CENTRAL EN EL C.P. MARIÁN, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
+   "funcion": "Cultura y deporte",
+   "anio": 2025,
+   "fase": "Ejecución",
+   "costo": 1149799.57,
    "devengadoAcum": 0.0,
    "avanceFinanciero": 0.0,
    "tipo": "Inversiones ioarr",
@@ -1251,19 +1303,6 @@
    "beneficiarios": 0
   },
   {
-   "cui": "2701764",
-   "nombre": "CONSTRUCCION DE COBERTURA Y TRIBUNA Y/O PALCO EN EL(LA) LOSA DEPORTIVA MULTIFUNCIONAL DEL CASERÍO CACHIPAMPA SECTOR CENTRAL EN EL C.P. MARIÁN, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
-   "funcion": "Cultura y deporte",
-   "anio": 2025,
-   "fase": "Ejecución",
-   "costo": 869773.39,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
-   "tipo": "Inversiones ioarr",
-   "devengadoAnio": 0.0,
-   "beneficiarios": 0
-  },
-  {
    "cui": "2697363",
    "nombre": "REPARACION DE COLECTOR PRIMARIO Y COLECTOR SECUNDARIO RENOVACION DE BUZON Y PASE AEREO EN TRES SISTEMA DE DISPOSICION SANITARIA DE EXCRETAS DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
    "funcion": "Saneamiento",
@@ -1333,12 +1372,12 @@
    "nombre": "AMPLIACION DEL SERVICIO DE MOVILIDAD URBANA EN LA AV. TUPAC AMARU, PJE. LOS HALCONES Y AV. CONFRATERNIDAD INT. ESTE HASTA LA INTERSECCIÓN CON EL JR. FRANCISCO ARAOZ DEL BARRIO DE SHANCAYAN DISTRITO DE INDEPENDENCIA DE LA PROVINCIA DE HUARAZ DEL DEPARTAMENTO DE ANCASH",
    "funcion": "Transporte",
    "anio": 2024,
-   "fase": "Ejecución",
+   "fase": "Funcionamiento",
    "costo": 15113632.57,
-   "devengadoAcum": 13876104.59,
-   "avanceFinanciero": 91.8,
+   "devengadoAcum": 14490537.13,
+   "avanceFinanciero": 95.9,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 8981175.31,
+   "devengadoAnio": 9595607.85,
    "beneficiarios": 442
   },
   {
@@ -1420,6 +1459,19 @@
    "beneficiarios": 2324
   },
   {
+   "cui": "2659854",
+   "nombre": "MEJORAMIENTO DEL SERVICIO DE EDUCACION INICIAL Y SERVICIO DE EDUCACION PRIMARIA EN I.E. 86032 SAN AGUSTIN DE CENTRO POBLADO DE MARCAC DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
+   "funcion": "Educación",
+   "anio": 2024,
+   "fase": "Ejecución",
+   "costo": 6703146.46,
+   "devengadoAcum": 0.0,
+   "avanceFinanciero": 0.0,
+   "tipo": "Proyecto de inversion",
+   "devengadoAnio": 0.0,
+   "beneficiarios": 77
+  },
+  {
    "cui": "2654130",
    "nombre": "MEJORAMIENTO DEL SERVICIO DE MOVILIDAD URBANA EN LAS VIAS LOCALES DE JR. COMERCIO Y LAS CA. JUAN VELASCO ALVARADO, M. LUZURIAGA, SAN MARTIN, YUNGAY, BOLOGNESI, TUPAC AMARU, GRAU, JOSÉ CARRIÓN, PEDRO PABLO ATUSPARIA, CORDILLERA NEGRA Y JOSÉ OLAYA DE CENTRO POBLADO PACCHA DISTRITO DE INDEPENDENCIA DE ",
    "funcion": "Transporte",
@@ -1470,19 +1522,6 @@
    "tipo": "Proyecto de inversion",
    "devengadoAnio": 0.0,
    "beneficiarios": 200
-  },
-  {
-   "cui": "2659854",
-   "nombre": "MEJORAMIENTO DEL SERVICIO DE EDUCACION INICIAL Y SERVICIO DE EDUCACION PRIMARIA EN I.E. 86032 SAN AGUSTIN DE CENTRO POBLADO DE MARCAC DEL DISTRITO DE INDEPENDENCIA - PROVINCIA DE HUARAZ - DEPARTAMENTO DE ANCASH",
-   "funcion": "Educación",
-   "anio": 2024,
-   "fase": "Ejecución",
-   "costo": 5841784.18,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
-   "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
-   "beneficiarios": 77
   },
   {
    "cui": "2665561",
@@ -1543,10 +1582,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 4639610.64,
-   "devengadoAcum": 550433.13,
-   "avanceFinanciero": 11.9,
+   "devengadoAcum": 651748.36,
+   "avanceFinanciero": 14.0,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 550433.13,
+   "devengadoAnio": 651748.36,
    "beneficiarios": 6
   },
   {
@@ -1569,10 +1608,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 4282424.24,
-   "devengadoAcum": 120000.0,
-   "avanceFinanciero": 2.8,
+   "devengadoAcum": 129000.0,
+   "avanceFinanciero": 3.0,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 120000.0,
+   "devengadoAnio": 129000.0,
    "beneficiarios": 422
   },
   {
@@ -1595,10 +1634,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 3916500.67,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
+   "devengadoAcum": 15000.0,
+   "avanceFinanciero": 0.4,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 15000.0,
    "beneficiarios": 261
   },
   {
@@ -1686,10 +1725,10 @@
    "anio": 2024,
    "fase": "Funcionamiento",
    "costo": 3116397.68,
-   "devengadoAcum": 3064751.39,
-   "avanceFinanciero": 98.3,
+   "devengadoAcum": 3075751.39,
+   "avanceFinanciero": 98.7,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 3023751.39,
+   "devengadoAnio": 3034751.39,
    "beneficiarios": 1500
   },
   {
@@ -1712,10 +1751,10 @@
    "anio": 2024,
    "fase": "Funcionamiento",
    "costo": 3092218.59,
-   "devengadoAcum": 2766484.9,
-   "avanceFinanciero": 89.5,
+   "devengadoAcum": 2776484.9,
+   "avanceFinanciero": 89.8,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 17259.86,
+   "devengadoAnio": 27259.86,
    "beneficiarios": 0
   },
   {
@@ -1790,10 +1829,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 2218849.46,
-   "devengadoAcum": 1145945.09,
-   "avanceFinanciero": 51.6,
+   "devengadoAcum": 1929781.07,
+   "avanceFinanciero": 87.0,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1145945.09,
+   "devengadoAnio": 1929781.07,
    "beneficiarios": 617
   },
   {
@@ -1868,10 +1907,10 @@
    "anio": 2024,
    "fase": "Funcionamiento",
    "costo": 1815759.34,
-   "devengadoAcum": 1694071.33,
-   "avanceFinanciero": 93.3,
+   "devengadoAcum": 1704071.33,
+   "avanceFinanciero": 93.8,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 33495.15,
+   "devengadoAnio": 43495.15,
    "beneficiarios": 0
   },
   {
@@ -1996,12 +2035,12 @@
    "nombre": "RENOVACION DE PUENTE EN EL(LA) PUENTE: RAGACKEY EN EL CENTRO POBLADO MARCAC, DISTRITO DE INDEPENDENCIA, PROVINCIA HUARAZ, DEPARTAMENTO ANCASH",
    "funcion": "Transporte",
    "anio": 2024,
-   "fase": "Funcionamiento",
-   "costo": 1405256.0,
-   "devengadoAcum": 1339484.88,
-   "avanceFinanciero": 95.3,
+   "fase": "Ejecución",
+   "costo": 1432635.43,
+   "devengadoAcum": 1348484.88,
+   "avanceFinanciero": 94.1,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 1257484.88,
+   "devengadoAnio": 1266484.88,
    "beneficiarios": 0
   },
   {
@@ -2323,10 +2362,10 @@
    "anio": 2024,
    "fase": "Ejecución",
    "costo": 545384.82,
-   "devengadoAcum": 464669.7,
-   "avanceFinanciero": 85.2,
+   "devengadoAcum": 508620.98,
+   "avanceFinanciero": 93.3,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 436669.7,
+   "devengadoAnio": 480620.98,
    "beneficiarios": 211
   },
   {
@@ -2388,10 +2427,10 @@
    "anio": 2024,
    "fase": "Funcionamiento",
    "costo": 359356.0,
-   "devengadoAcum": 341103.84,
-   "avanceFinanciero": 94.9,
+   "devengadoAcum": 346103.84,
+   "avanceFinanciero": 96.3,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 52328.44,
+   "devengadoAnio": 57328.44,
    "beneficiarios": 0
   },
   {
@@ -2492,10 +2531,10 @@
    "anio": 2023,
    "fase": "Ejecución",
    "costo": 2002841.64,
-   "devengadoAcum": 544349.46,
-   "avanceFinanciero": 27.2,
+   "devengadoAcum": 1002138.91,
+   "avanceFinanciero": 50.0,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 544349.46,
+   "devengadoAnio": 1002138.91,
    "beneficiarios": 524
   },
   {
@@ -2739,10 +2778,10 @@
    "anio": 2023,
    "fase": "Funcionamiento",
    "costo": 638110.45,
-   "devengadoAcum": 625285.87,
-   "avanceFinanciero": 98.0,
+   "devengadoAcum": 628080.87,
+   "avanceFinanciero": 98.4,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 625285.87,
+   "devengadoAnio": 628080.87,
    "beneficiarios": 167
   },
   {
@@ -2765,10 +2804,10 @@
    "anio": 2023,
    "fase": "Funcionamiento",
    "costo": 575840.98,
-   "devengadoAcum": 549115.34,
-   "avanceFinanciero": 95.4,
+   "devengadoAcum": 555115.34,
+   "avanceFinanciero": 96.4,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 317384.98,
+   "devengadoAnio": 323384.98,
    "beneficiarios": 0
   },
   {
@@ -2843,10 +2882,10 @@
    "anio": 2022,
    "fase": "Ejecución",
    "costo": 3444113.11,
-   "devengadoAcum": 0.0,
-   "avanceFinanciero": 0.0,
+   "devengadoAcum": 42120.1,
+   "avanceFinanciero": 1.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 42120.1,
    "beneficiarios": 138
   },
   {
@@ -2895,10 +2934,10 @@
    "anio": 2022,
    "fase": "Funcionamiento",
    "costo": 1679890.76,
-   "devengadoAcum": 1570645.37,
-   "avanceFinanciero": 93.5,
+   "devengadoAcum": 1580645.37,
+   "avanceFinanciero": 94.1,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1379671.82,
+   "devengadoAnio": 1389671.82,
    "beneficiarios": 71
   },
   {
@@ -2921,10 +2960,10 @@
    "anio": 2022,
    "fase": "Funcionamiento",
    "costo": 1413184.74,
-   "devengadoAcum": 1341722.8,
-   "avanceFinanciero": 94.9,
+   "devengadoAcum": 1350722.8,
+   "avanceFinanciero": 95.6,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 52470.38,
+   "devengadoAnio": 61470.38,
    "beneficiarios": 1669
   },
   {
@@ -3168,10 +3207,10 @@
    "anio": 2021,
    "fase": "Funcionamiento",
    "costo": 3307952.24,
-   "devengadoAcum": 3243429.83,
-   "avanceFinanciero": 98.0,
+   "devengadoAcum": 3283329.83,
+   "avanceFinanciero": 99.3,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 40121.97,
+   "devengadoAnio": 80021.97,
    "beneficiarios": 2345
   },
   {
@@ -3246,10 +3285,10 @@
    "anio": 2021,
    "fase": "Ejecución",
    "costo": 2260462.47,
-   "devengadoAcum": 1789810.03,
-   "avanceFinanciero": 79.2,
+   "devengadoAcum": 1819210.03,
+   "avanceFinanciero": 80.5,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 1747810.03,
+   "devengadoAnio": 1777210.03,
    "beneficiarios": 56
   },
   {
@@ -3285,10 +3324,10 @@
    "anio": 2021,
    "fase": "Funcionamiento",
    "costo": 1774365.67,
-   "devengadoAcum": 1603530.09,
-   "avanceFinanciero": 90.4,
+   "devengadoAcum": 1612530.09,
+   "avanceFinanciero": 90.9,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 4336.2,
+   "devengadoAnio": 13336.2,
    "beneficiarios": 697
   },
   {
@@ -3298,10 +3337,10 @@
    "anio": 2021,
    "fase": "Funcionamiento",
    "costo": 1439619.94,
-   "devengadoAcum": 1346670.32,
-   "avanceFinanciero": 93.5,
+   "devengadoAcum": 1355670.32,
+   "avanceFinanciero": 94.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 169939.13,
+   "devengadoAnio": 178939.13,
    "beneficiarios": 179
   },
   {
@@ -3311,10 +3350,10 @@
    "anio": 2021,
    "fase": "Funcionamiento",
    "costo": 1362876.0,
-   "devengadoAcum": 1202109.09,
-   "avanceFinanciero": 88.2,
+   "devengadoAcum": 1211109.09,
+   "avanceFinanciero": 88.9,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 6000.0,
+   "devengadoAnio": 15000.0,
    "beneficiarios": 176
   },
   {
@@ -3402,10 +3441,10 @@
    "anio": 2020,
    "fase": "Funcionamiento",
    "costo": 5992764.65,
-   "devengadoAcum": 5284147.66,
-   "avanceFinanciero": 88.2,
+   "devengadoAcum": 5340816.98,
+   "avanceFinanciero": 89.1,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 782554.9,
+   "devengadoAnio": 839224.22,
    "beneficiarios": 1796
   },
   {
@@ -3428,10 +3467,10 @@
    "anio": 2020,
    "fase": "Ejecución",
    "costo": 3343114.53,
-   "devengadoAcum": 44830.85,
-   "avanceFinanciero": 1.3,
+   "devengadoAcum": 112077.11,
+   "avanceFinanciero": 3.4,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 44830.85,
+   "devengadoAnio": 112077.11,
    "beneficiarios": 4570
   },
   {
@@ -3454,10 +3493,10 @@
    "anio": 2020,
    "fase": "Funcionamiento",
    "costo": 2868295.0,
-   "devengadoAcum": 2830505.62,
-   "avanceFinanciero": 98.7,
+   "devengadoAcum": 2841505.62,
+   "avanceFinanciero": 99.1,
    "tipo": "Inversiones ioarr",
-   "devengadoAnio": 25811.92,
+   "devengadoAnio": 36811.92,
    "beneficiarios": 0
   },
   {
@@ -3506,10 +3545,10 @@
    "anio": 2020,
    "fase": "Ejecución",
    "costo": 389935.11,
-   "devengadoAcum": 311060.78,
-   "avanceFinanciero": 79.8,
+   "devengadoAcum": 315060.78,
+   "avanceFinanciero": 80.8,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 54125.75,
+   "devengadoAnio": 58125.75,
    "beneficiarios": 88
   },
   {
@@ -3753,10 +3792,10 @@
    "anio": 2018,
    "fase": "Ejecución",
    "costo": 3957098.68,
-   "devengadoAcum": 434472.11,
-   "avanceFinanciero": 11.0,
+   "devengadoAcum": 444472.11,
+   "avanceFinanciero": 11.2,
    "tipo": "Proyecto de inversion",
-   "devengadoAnio": 382472.11,
+   "devengadoAnio": 392472.11,
    "beneficiarios": 114
   },
   {
@@ -3870,10 +3909,10 @@
    "anio": 2016,
    "fase": "Ejecución",
    "costo": 43593301.88,
-   "devengadoAcum": 30497156.0,
-   "avanceFinanciero": 70.0,
+   "devengadoAcum": 30553691.61,
+   "avanceFinanciero": 70.1,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 11831307.65,
+   "devengadoAnio": 11887843.26,
    "beneficiarios": 3475
   },
   {
@@ -3882,9 +3921,9 @@
    "funcion": "Transporte",
    "anio": 2016,
    "fase": "Funcionamiento",
-   "costo": 8427958.04,
+   "costo": 8455923.69,
    "devengadoAcum": 1557008.24,
-   "avanceFinanciero": 18.5,
+   "avanceFinanciero": 18.4,
    "tipo": "Pip mayor (snip)",
    "devengadoAnio": 1522008.24,
    "beneficiarios": 1708
@@ -3896,10 +3935,10 @@
    "anio": 2016,
    "fase": "Ejecución",
    "costo": 7502737.17,
-   "devengadoAcum": 1906157.23,
-   "avanceFinanciero": 25.4,
+   "devengadoAcum": 1910157.23,
+   "avanceFinanciero": 25.5,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 1877157.23,
+   "devengadoAnio": 1881157.23,
    "beneficiarios": 1708
   },
   {
@@ -3909,10 +3948,10 @@
    "anio": 2016,
    "fase": "Ejecución",
    "costo": 5585500.91,
-   "devengadoAcum": 2729546.5,
-   "avanceFinanciero": 48.9,
+   "devengadoAcum": 2739546.5,
+   "avanceFinanciero": 49.0,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 273155.9,
+   "devengadoAnio": 283155.9,
    "beneficiarios": 430
   },
   {
@@ -3987,10 +4026,10 @@
    "anio": 2015,
    "fase": "Ejecución",
    "costo": 8964909.8,
-   "devengadoAcum": 120280.0,
-   "avanceFinanciero": 1.3,
+   "devengadoAcum": 143180.0,
+   "avanceFinanciero": 1.6,
    "tipo": "Pip menor (snip)",
-   "devengadoAnio": 0.0,
+   "devengadoAnio": 22900.0,
    "beneficiarios": 450
   },
   {
@@ -4311,9 +4350,9 @@
    "funcion": "Educación",
    "anio": 2010,
    "fase": "Funcionamiento",
-   "costo": 3866397.22,
+   "costo": 3897801.46,
    "devengadoAcum": 3813158.7,
-   "avanceFinanciero": 98.6,
+   "avanceFinanciero": 97.8,
    "tipo": "Pip menor (snip)",
    "devengadoAnio": 3214333.48,
    "beneficiarios": 425
@@ -4468,10 +4507,10 @@
    "anio": 2007,
    "fase": "Ejecución",
    "costo": 5319718.48,
-   "devengadoAcum": 4876358.23,
-   "avanceFinanciero": 91.7,
+   "devengadoAcum": 4891808.23,
+   "avanceFinanciero": 92.0,
    "tipo": "Pip mayor (snip)",
-   "devengadoAnio": 4229829.43,
+   "devengadoAnio": 4245279.43,
    "beneficiarios": 569
   },
   {
